@@ -275,7 +275,7 @@ export const CONTENT_GROUPS = [
             label: "Category points",
             type: "lines",
             rows: 5,
-            hint: "One point per line, shown as a bullet on the About page.",
+            hint: "One sub-category per line: 'Fresh Fruits — Bananas, Mangoes'. Products appear one per line.",
           },
         ],
         {

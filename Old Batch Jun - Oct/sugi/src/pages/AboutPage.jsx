@@ -10,6 +10,23 @@ import "../styles/aboutPage.css";
 // Admin Panel > Website Content > About Page.
 // ==========================================================================
 
+// Category points are stored as "Sub-category — Product A, Product B" so the
+// admin can edit them as simple lines. Split them here to give each sub-category
+// its own heading and list each product on its own line.
+function splitPoint(point) {
+  const parts = String(point).split(/\s*[—–]\s*/);
+  if (parts.length < 2) return { label: "", products: [String(point)] };
+  return {
+    label: parts[0].trim(),
+    products: parts
+      .slice(1)
+      .join(" — ")
+      .split(",")
+      .map((item) => item.trim())
+      .filter(Boolean),
+  };
+}
+
 export default function AboutPage() {
   useReveal();
   const { content } = useSite();
@@ -62,14 +79,24 @@ export default function AboutPage() {
               {range.groups.map((group, gi) => (
                 <div className="about-range__group reveal" key={`${group.title}-${gi}`}>
                   <h3 className="about-range__group-title">{group.title}</h3>
-                  <ul className="about-range__points">
-                    {(group.items || []).map((item, i) => (
-                      <li key={`${item}-${i}`}>
-                        <span className="about-range__tick" aria-hidden="true">✓</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  {(group.items || []).map((point, pi) => {
+                    const { label, products } = splitPoint(point);
+                    return (
+                      <div className="about-range__subgroup" key={`${point}-${pi}`}>
+                        {label && (
+                          <h4 className="about-range__subgroup-title">{label}</h4>
+                        )}
+                        <ul className="about-range__points">
+                          {products.map((item, i) => (
+                            <li key={`${item}-${i}`}>
+                              <span className="about-range__tick" aria-hidden="true">✓</span>
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    );
+                  })}
                 </div>
               ))}
             </div>

@@ -28,6 +28,8 @@ are credited below; CC0 / public-domain images are listed for completeness.
 | maize | Corn kernels.jpg | Danielgrad | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Corn_kernels.jpg) |
 | semi-husked-coconut | Coconuts - single and cracked open.jpg | Ivar Leidus | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg) |
 | raisins | Raisins (20240207).jpg | Fumikas Sagisavas | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Raisins_(20240207).jpg) |
+| cumin-seeds | Whole Cumin Seeds.jpg | Misterneedlemouse | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Whole_Cumin_Seeds.jpg) |
+| fennel-seeds | Fennel seeds 01.jpg | NanaYawBotar | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fennel_seeds_01.jpg) |
 
 Licence links:
 

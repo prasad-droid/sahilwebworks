@@ -1,0 +1,91 @@
+.buyers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.buyer-card {
+  padding: 32px 28px;
+  background: var(--white);
+  border: 1px solid rgba(24, 63, 50, 0.07);
+  box-shadow: 0 8px 26px rgba(16, 44, 36, 0.04);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.buyer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-soft);
+}
+
+.buyer-card__icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(197, 161, 90, 0.45);
+  color: var(--gold);
+  transition: background-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+
+.buyer-card:hover .buyer-card__icon {
+  background: var(--forest);
+  color: var(--gold-light);
+  border-color: var(--forest);
+}
+
+.buyer-card h3 {
+  margin-bottom: 9px;
+  font-size: 1.25rem;
+  line-height: 1.28;
+}
+
+.buyer-card p {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
+
+.buyers__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  margin-top: 40px;
+  padding: 38px 42px;
+  background: var(--forest);
+  color: var(--white);
+}
+
+.buyers__cta h3 {
+  margin-bottom: 6px;
+  color: var(--white);
+  font-size: 1.75rem;
+}
+
+.buyers__cta p {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.9rem;
+}
+
+.buyers__cta .btn {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .buyers__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .buyers__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .buyers__cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 26px;
+  }
+}

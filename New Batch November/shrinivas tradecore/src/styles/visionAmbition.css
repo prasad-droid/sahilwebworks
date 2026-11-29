@@ -1,0 +1,124 @@
+.vision {
+  position: relative;
+  padding: 124px 0;
+  overflow: hidden;
+  background: var(--deep-2);
+  color: var(--white);
+  isolation: isolate;
+}
+
+.vision__background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.vision__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 32, 26, 0.97) 0%,
+    rgba(10, 32, 26, 0.9) 46%,
+    rgba(16, 44, 36, 0.75) 100%
+  );
+}
+
+.vision__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(48px, 7vw, 110px);
+  align-items: stretch;
+}
+
+.vision__block {
+  padding-right: clamp(0px, 2vw, 40px);
+}
+
+.vision__block--ambition {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 0 48px clamp(32px, 5vw, 70px);
+  border-left: 1px solid rgba(197, 161, 90, 0.4);
+}
+
+.vision .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.vision .eyebrow::before {
+  display: none;
+}
+
+.vision h2 {
+  margin-bottom: 26px;
+  color: var(--white);
+  font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+  line-height: 1.16;
+}
+
+.vision__block blockquote {
+  margin: 0 0 22px;
+  padding-left: 22px;
+  border-left: 2px solid var(--gold);
+  color: var(--white);
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  line-height: 1.45;
+}
+
+.vision__block > p:not(.eyebrow) {
+  max-width: 580px;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.96rem;
+}
+
+.vision__quote {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.vision__quote span {
+  color: var(--gold);
+}
+
+.vision__block--ambition .btn {
+  align-self: flex-start;
+  margin-top: 34px;
+}
+
+@media (max-width: 900px) {
+  .vision {
+    padding: 90px 0;
+  }
+
+  .vision__inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .vision__block--ambition {
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid rgba(197, 161, 90, 0.4);
+  }
+}
+
+@media (max-width: 640px) {
+  .vision {
+    padding: 72px 0;
+  }
+
+  .vision__block blockquote {
+    font-size: 1.25rem;
+  }
+}

@@ -47,6 +47,8 @@ export const INDIAN_GROUPS = [
       "turmeric",
       "black-pepper",
       "red-chilli",
+      "cumin-seeds",
+      "fennel-seeds",
     ],
   },
   {
@@ -92,6 +94,8 @@ const NAMES = {
   turmeric: "Turmeric",
   "black-pepper": "Black Pepper",
   "red-chilli": "Red Chilli",
+  "cumin-seeds": "Cumin Seeds",
+  "fennel-seeds": "Fennel Seeds",
   "sweet-corn": "Sweet Corn",
   maize: "Maize",
   "semi-husked-coconut": "Semi Husked Coconut",

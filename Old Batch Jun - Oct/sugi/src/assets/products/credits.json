@@ -188,5 +188,25 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Raisins_(20240207).jpg",
     "description": "Raisins"
+  },
+  {
+    "slug": "cumin-seeds",
+    "file": "src/assets/products/cumin-seeds/01.jpg",
+    "commonsTitle": "File:Whole Cumin Seeds.jpg",
+    "author": "Misterneedlemouse",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Whole_Cumin_Seeds.jpg",
+    "description": "Whole, dried cumin seeds in a bowl."
+  },
+  {
+    "slug": "fennel-seeds",
+    "file": "src/assets/products/fennel-seeds/01.jpg",
+    "commonsTitle": "File:Fennel seeds 01.jpg",
+    "author": "NanaYawBotar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennel_seeds_01.jpg",
+    "description": "Fennel seeds"
   }
 ]

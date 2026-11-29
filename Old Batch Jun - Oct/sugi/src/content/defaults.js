@@ -70,7 +70,7 @@ const EXPORT_GROUPS = [
     items: [
       "Fresh Vegetables — Onions, Ginger, Green Chilli, Tomatoes, Okra",
       "Fresh Fruits — Bananas, Pomegranates, Mangoes, Grapes",
-      "Other Products — Green Cardamom, Cloves, Cinnamon, Turmeric, Black Pepper, Red Chilli, Sweet Corn, Maize, Semi Husked Coconut, Raisins",
+      "Other Products — Green Cardamom, Cloves, Cinnamon, Turmeric, Black Pepper, Red Chilli, Cumin Seeds, Fennel Seeds, Sweet Corn, Maize, Semi Husked Coconut, Raisins",
     ],
   },
   {

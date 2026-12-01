@@ -4,8 +4,8 @@
 // read from it.
 //
 // `file` points at the downloadable document in public/certificates/.
-// Placeholder PDFs are committed there for now; replace each file (keeping
-// the same name) with the official certificate when it is available.
+// Official PDFs supplied with the certificates are stored there. The Spices
+// Board India PDF is still a placeholder until the official document arrives.
 
 const ASSETS = import.meta.glob("../assets/certifications/*.{png,jpg,jpeg,svg,webp}", {
   eager: true,
@@ -40,5 +40,26 @@ export const CERTIFICATIONS = [
     image: asset("fssai.png"),
     file: "certificates/fssai.pdf",
     downloadName: "FSSAI Certificate.pdf",
+  },
+  {
+    name: "Certificate of Incorporation",
+    description: "Company registration certificate issued by the Registrar of Companies, India",
+    image: asset("incorporation.jpeg"),
+    file: "certificates/incorporation.pdf",
+    downloadName: "Certificate of Incorporation.pdf",
+  },
+  {
+    name: "GST Certificate",
+    description: "Goods and Services Tax (GST) registration certificate",
+    image: asset("GST.jpeg"),
+    file: "certificates/gst.pdf",
+    downloadName: "GST Certificate.pdf",
+  },
+  {
+    name: "Importer Exporter Code (IEC)",
+    description: "Importer Exporter Code issued by the Directorate General of Foreign Trade",
+    image: asset("importExportCode.jpeg"),
+    file: "certificates/importer-exporter-code.pdf",
+    downloadName: "Importer Exporter Code (IEC).pdf",
   },
 ].filter((c) => c.image);

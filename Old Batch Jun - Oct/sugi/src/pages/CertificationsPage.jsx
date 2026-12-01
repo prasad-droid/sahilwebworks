@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import PageHero from "../components/PageHero";
 import useReveal from "../components/useReveal";
 import { Section, useSite } from "../store/SiteContext";
@@ -30,6 +31,40 @@ export default function CertificationsPage() {
   const hero = page.hero || {};
   const quality = page.quality || {};
   const safety = page.safety || {};
+
+  // Image viewer — lets visitors inspect a certificate without downloading it.
+  const [viewer, setViewer] = useState(null);
+  const [zoom, setZoom] = useState(1);
+
+  const openViewer = (cert) => {
+    if (!cert.image) return;
+    setZoom(1);
+    setViewer({ src: cert.image, name: cert.name });
+  };
+
+  const changeZoom = (delta) =>
+    setZoom((current) =>
+      Math.min(4, Math.max(1, Math.round((current + delta) * 10) / 10))
+    );
+
+  useEffect(() => {
+    if (!viewer) return undefined;
+
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setViewer(null);
+      if (event.key === "+" || event.key === "=") changeZoom(0.5);
+      if (event.key === "-" || event.key === "_") changeZoom(-0.5);
+      if (event.key === "0") setZoom(1);
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = "";
+    };
+  }, [viewer]);
 
   // Independent from content.certifications.items (homepage logo slider).
   const documents = page.documents || [];
@@ -75,7 +110,18 @@ export default function CertificationsPage() {
                 >
                   <div className="certs-page__sheet">
                     {cert.image && (
-                      <img src={cert.image} alt={`${cert.name} document`} loading="lazy" />
+                      <button
+                        type="button"
+                        className="certs-page__image-btn"
+                        onClick={() => openViewer(cert)}
+                        tabIndex={cert.isClone ? -1 : undefined}
+                        aria-label={`View ${cert.name} certificate image`}
+                      >
+                        <img src={cert.image} alt={`${cert.name} document`} loading="lazy" />
+                        <span className="certs-page__zoom-hint" aria-hidden="true">
+                          Click to zoom
+                        </span>
+                      </button>
                     )}
                   </div>
                   <h2 className="certs-page__name">{cert.name}</h2>
@@ -175,6 +221,69 @@ export default function CertificationsPage() {
       </section>
 
       <Section id="quoteCta"><QuoteCTA /></Section>
+
+      {viewer && (
+        <div
+          className="cert-viewer"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${viewer.name} certificate viewer`}
+          onClick={() => setViewer(null)}
+        >
+          <div
+            className="cert-viewer__inner"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="cert-viewer__bar">
+              <h2 className="cert-viewer__title">{viewer.name}</h2>
+              <div className="cert-viewer__controls">
+                <button
+                  type="button"
+                  onClick={() => changeZoom(-0.5)}
+                  disabled={zoom <= 1}
+                  aria-label="Zoom out"
+                >
+                  −
+                </button>
+                <span className="cert-viewer__level" aria-live="polite">
+                  {Math.round(zoom * 100)}%
+                </span>
+                <button
+                  type="button"
+                  onClick={() => changeZoom(0.5)}
+                  disabled={zoom >= 4}
+                  aria-label="Zoom in"
+                >
+                  +
+                </button>
+                <button type="button" onClick={() => setZoom(1)}>
+                  Reset
+                </button>
+                <button
+                  type="button"
+                  className="cert-viewer__close"
+                  onClick={() => setViewer(null)}
+                  aria-label="Close viewer"
+                  autoFocus
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            <div className="cert-viewer__stage">
+              <img
+                src={viewer.src}
+                alt={`${viewer.name} certificate`}
+                style={{ width: `${zoom * 100}%` }}
+              />
+            </div>
+            <p className="cert-viewer__hint">
+              Use the buttons to zoom, or press Esc to close.
+            </p>
+          </div>
+        </div>
+      )}
     </>
   );
 }

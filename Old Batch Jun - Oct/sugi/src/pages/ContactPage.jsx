@@ -191,7 +191,7 @@ export default function ContactPage() {
             <p className="contact-partner__text">{partner.text}</p>
           </div>
           <div className="contact-partner__actions">
-            <Link to="/quote" className="btn btn-primary">
+            <Link to="/contact" className="btn btn-primary">
               {partner.primaryLabel}
               <span className="btn-arrow" aria-hidden="true">
                 →

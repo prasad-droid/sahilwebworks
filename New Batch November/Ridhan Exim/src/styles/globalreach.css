@@ -1,0 +1,102 @@
+/* ============================================================
+   Ridhan EXIM — Global Reach Styles
+   ============================================================ */
+
+.network-wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.network-svg {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1000 / 600;
+  margin: 0 auto;
+}
+
+.network-svg svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.85;
+}
+
+.network-labels {
+  position: relative;
+}
+
+.network-dot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.network-dot .dot-label {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(6px);
+  box-shadow: var(--shadow-sm);
+}
+
+.network-dot.accent .dot-label {
+  background: var(--gold);
+  color: #17352a;
+  border-color: rgba(201, 164, 92, 0.9);
+  box-shadow: 0 0 20px rgba(201, 164, 92, 0.45);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+  .network-wrap {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .network-svg {
+    max-width: 480px;
+    aspect-ratio: 1000 / 600;
+  }
+}
+
+@media (max-width: 768px) {
+  .network-wrap {
+    gap: 24px;
+  }
+  .network-svg {
+    max-width: 380px;
+    aspect-ratio: 1000 / 600;
+  }
+  .network-dot {
+    font-size: 0.75rem;
+  }
+  .network-dot .dot-label {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .network-svg {
+    max-width: 300px;
+    aspect-ratio: 1000 / 600;
+  }
+  .network-dot {
+    font-size: 0.7rem;
+  }
+  .network-dot .dot-label {
+    padding: 3px 8px;
+    font-size: 0.7rem;
+  }
+}

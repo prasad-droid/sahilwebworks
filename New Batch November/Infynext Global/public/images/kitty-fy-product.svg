@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Kitty-fy Cat Litter</title>
+  <desc id="dsc">Placeholder pack shot for Kitty-fy Cat Litter by Infynext Global Solutions</desc>
+  <defs>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#fbf6ec"/>
+      <stop offset="1" stop-color="#f0e5d3"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8163"/>
+      <stop offset="1" stop-color="#33604a"/>
+    </linearGradient>
+    <linearGradient id="gusset" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f9c7e"/>
+      <stop offset="1" stop-color="#3e6b50"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efe3"/>
+      <stop offset="1" stop-color="#fbf7ef"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- soft contact shadow -->
+  <ellipse cx="302" cy="646" rx="176" ry="24" fill="#26221e" opacity="0.12"/>
+
+  <!-- bag gusset / folded top -->
+  <path d="M170 108 L430 108 L452 158 L148 158 Z" fill="url(#gusset)"/>
+  <path d="M170 108 L430 108 L434 124 L166 124 Z" fill="#ffffff" opacity="0.22"/>
+
+  <!-- bag body -->
+  <path d="M156 156 L444 156 C460 156 470 167 469 182 L456 596 C455 616 441 630 421 630 L179 630 C159 630 145 616 144 596 L131 182 C130 167 140 156 156 156 Z"
+        fill="url(#bag)" stroke="#e7dcc9" stroke-width="2"/>
+
+  <!-- side shading for depth -->
+  <path d="M444 156 C460 156 470 167 469 182 L456 596 C455 616 441 630 421 630 L394 630 L416 156 Z"
+        fill="#26221e" opacity="0.05"/>
+
+  <!-- label plate -->
+  <rect x="176" y="236" width="248" height="286" rx="28" fill="#ffffff" stroke="#eadcc6" stroke-width="2"/>
+  <rect x="176" y="236" width="248" height="10" rx="5" fill="url(#band)"/>
+
+  <!-- cat mark -->
+  <g transform="translate(300 318)">
+    <path d="M-34 -12 L-24 -40 L-8 -22 Z" fill="#4f8163"/>
+    <path d="M34 -12 L24 -40 L8 -22 Z" fill="#4f8163"/>
+    <circle cx="0" cy="4" r="34" fill="#4f8163"/>
+    <circle cx="-13" cy="0" r="4.6" fill="#fbf7ef"/>
+    <circle cx="13" cy="0" r="4.6" fill="#fbf7ef"/>
+    <path d="M0 10 l-6 6 h12 Z" fill="#fbf7ef"/>
+    <path d="M-46 8 h18 M46 8 h-18 M-44 18 h16 M44 18 h-16" stroke="#4f8163" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="300" y="410" text-anchor="middle" font-family="Outfit, 'Segoe UI', Arial, sans-serif"
+        font-size="54" font-weight="800" fill="#26221e" letter-spacing="-1">Kitty-fy</text>
+  <text x="300" y="446" text-anchor="middle" font-family="Outfit, 'Segoe UI', Arial, sans-serif"
+        font-size="23" font-weight="600" fill="#4f8163" letter-spacing="7">CAT LITTER</text>
+
+  <line x1="236" y1="470" x2="364" y2="470" stroke="#eadcc6" stroke-width="2" stroke-linecap="round"/>
+  <text x="300" y="499" text-anchor="middle" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif"
+        font-size="15" font-weight="500" fill="#7a736a" letter-spacing="1.4">Infynext Global Solutions</text>
+
+  <!-- bottom brand band -->
+  <path d="M141 546 L459 546 L456 596 C455 616 441 630 421 630 L179 630 C159 630 145 616 144 596 Z"
+        fill="url(#band)" opacity="0.95"/>
+  <text x="300" y="596" text-anchor="middle" font-family="Outfit, 'Segoe UI', Arial, sans-serif"
+        font-size="18" font-weight="600" fill="#ffffff" letter-spacing="3.5" opacity="0.92">PET CARE</text>
+
+  <!-- litter granule accents -->
+  <g fill="#d9c9ae">
+    <ellipse cx="96" cy="636" rx="7" ry="5"/>
+    <ellipse cx="118" cy="648" rx="5" ry="4"/>
+    <ellipse cx="492" cy="640" rx="7" ry="5"/>
+    <ellipse cx="470" cy="652" rx="5" ry="4"/>
+    <ellipse cx="516" cy="628" rx="4.5" ry="3.5"/>
+    <ellipse cx="78" cy="652" rx="4.5" ry="3.5"/>
+  </g>
+</svg>

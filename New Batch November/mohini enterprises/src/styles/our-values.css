@@ -1,0 +1,7 @@
+.values__grid > * {
+  display: flex;
+}
+
+.values__grid .value-card {
+  flex: 1;
+}

@@ -5,10 +5,23 @@ import bathMat from '../assets/Bath mat.jpeg';
 import faceTowel from '../assets/Face Towel.jpeg';
 import handTowels from '../assets/Hand Towels.jpeg';
 import bathTowelsColors2 from '../assets/Bath Towels in different colors 2.jpeg';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/products.css';
 
+const productImages = [
+  { image: bathTowel, fallback: bathTowelsColors },
+  { image: bathSheet, fallback: bathTowel },
+  { image: bathMat, fallback: bathTowel },
+  { image: faceTowel, fallback: handTowels },
+  { image: handTowels, fallback: faceTowel },
+  { image: bathTowelsColors2, fallback: bathTowel },
+];
+
 const Products = () => {
-  const handleEnquire = (product) => {
+  const { t } = useLanguage();
+  const products = t('products.items');
+
+  const handleEnquire = () => {
     const element = document.querySelector('#inquiry');
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
@@ -22,63 +35,24 @@ const Products = () => {
     }
   };
 
-  const products = [
-    {
-      name: 'Bath Towel',
-      size: 'Bath 80×150',
-      image: bathTowel,
-      fallback: bathTowelsColors
-    },
-    {
-      name: 'Bath Sheet',
-      size: 'Bath sheet 100×150',
-      image: bathSheet,
-      fallback: bathTowel
-    },
-    {
-      name: 'Bath Mat',
-      size: 'Bath mat 50×70',
-      image: bathMat,
-      fallback: bathTowel
-    },
-    {
-      name: 'Face Towel',
-      size: 'Face 30×30',
-      image: faceTowel,
-      fallback: handTowels
-    },
-    {
-      name: 'Hand Towel',
-      size: 'Hand 40×60',
-      image: handTowels,
-      fallback: faceTowel
-    },
-    {
-      name: 'Kitchen Towel',
-      size: 'Custom sizes available',
-      image: bathTowelsColors2,
-      fallback: bathTowel
-    }
-  ];
-
   return (
     <section id="products" className="products section">
       <div className="container">
         <div className="section-header">
-          <h2>Our Export Products</h2>
-          <p>Premium 100% Cotton Terry Towels - Customizable in GSM range 350-700</p>
+          <h2>{t('products.sectionTitle')}</h2>
+          <p>{t('products.sectionSubtitle')}</p>
         </div>
         <div className="products-grid">
           {products.map((product, index) => (
-            <div key={index} className="product-card">
+            <div key={product.name} className="product-card">
               <div className="product-image-container">
-                <img 
-                  src={product.image} 
-                  alt={`${product.name} - Premium 100% Cotton Terry Towel`} 
+                <img
+                  src={productImages[index].image}
+                  alt={`${product.name} - ${t('products.altSuffix')}`}
                   className="product-image"
                   loading="lazy"
                   onError={(e) => {
-                    e.target.src = product.fallback;
+                    e.target.src = productImages[index].fallback;
                   }}
                 />
               </div>
@@ -86,41 +60,40 @@ const Products = () => {
                 <h3>{product.name}</h3>
                 <span className="product-size">{product.size}</span>
                 <p className="product-description">
-                  Premium 100% cotton terry towel, fully customizable as per your requirements. 
-                  Available in GSM range 350-700.
+                  {t('products.description')}
                 </p>
                 <div className="product-details">
-                  <h4>Specifications:</h4>
+                  <h4>{t('products.specifications')}</h4>
                   <ul>
-                    <li>Size: {product.size}</li>
-                    <li>Material: 100% Cotton</li>
-                    <li>GSM: 350-700 GSM (as per requirement)</li>
-                    <li>Fully customizable</li>
+                    <li>{t('products.sizeLabel')} {product.size}</li>
+                    <li>{t('products.materialLabel')}</li>
+                    <li>{t('products.gsmLabel')}</li>
+                    <li>{t('products.customizable')}</li>
                   </ul>
                 </div>
-                <button 
-                  className="product-btn" 
-                  onClick={() => handleEnquire(product.name)}
+                <button
+                  className="product-btn"
+                  onClick={handleEnquire}
                 >
-                  Enquire About {product.name}
+                  {t('products.enquireAbout', { name: product.name })}
                 </button>
               </div>
             </div>
           ))}
         </div>
         <div style={{ textAlign: 'center', marginTop: '2.5rem', padding: '2rem', backgroundColor: 'var(--soft-ivory)', borderRadius: '12px' }}>
-          <h3 style={{ marginBottom: '0.75rem', color: 'var(--deep-navy)' }}>All Products - Customization Available</h3>
+          <h3 style={{ marginBottom: '0.75rem', color: 'var(--deep-navy)' }}>{t('products.customizationTitle')}</h3>
           <p style={{ color: 'var(--text-light)', marginBottom: '1rem' }}>
-            Material: 100% Cotton | GSM: 350-700 GSM (as per requirement) | Fully customizable products
+            {t('products.customizationLine1')}
           </p>
           <p style={{ color: 'var(--text-light)', marginBottom: '1rem' }}>
-            Sizes: Bath 80×150 | Hand 40×60 | Face 30×30 | Bath sheet 100×150 | Bath mat 50×70
+            {t('products.customizationLine2')}
           </p>
-          <button 
-            className="btn btn-primary" 
-            onClick={() => handleEnquire('Terry Towels')}
+          <button
+            className="btn btn-primary"
+            onClick={handleEnquire}
           >
-            Request Quote for All Products
+            {t('products.requestQuoteAll')}
           </button>
         </div>
       </div>

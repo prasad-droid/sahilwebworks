@@ -1,0 +1,15 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+main {
+  display: block;
+}
+
+/* Keeps every anchored section clear of the sticky navbar. */
+section[id] {
+  scroll-margin-top: var(--nav-height);
+}

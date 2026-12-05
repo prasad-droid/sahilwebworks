@@ -1,0 +1,292 @@
+/* ============================================================
+   Mohini Enterprises – Global Styles
+   ============================================================ */
+
+:root {
+  --forest-green: #254d35;
+  --forest-green-dark: #1b3a28;
+  --olive-green: #687c45;
+  --cream: #faf6eb;
+  --golden-yellow: #d6a746;
+  --soft-beige: #ede2cb;
+  --dark-brown: #392c21;
+  --white: #ffffff;
+  --text-dark: #2b211a;
+  --text-muted: #6f6355;
+  --whatsapp-green: #25d366;
+  --danger: #b3261e;
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --header-height: 88px;
+  --container: 1140px;
+  --radius: 18px;
+  --shadow-sm: 0 6px 18px rgba(57, 44, 33, 0.08);
+  --shadow-md: 0 16px 40px rgba(57, 44, 33, 0.14);
+  --shadow-lg: 0 28px 60px rgba(27, 58, 40, 0.22);
+  --transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-dark);
+  background-color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--forest-green);
+  line-height: 1.16;
+  margin: 0 0 0.55em;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 5.4vw, 4.2rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+}
+
+h4 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--forest-green);
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 110px 0;
+  position: relative;
+}
+
+.section--cream {
+  background-color: var(--cream);
+}
+
+.section--white {
+  background-color: var(--white);
+}
+
+.section--forest {
+  background-color: var(--forest-green);
+}
+
+.section__eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--golden-yellow);
+  margin-bottom: 18px;
+}
+
+.section__title {
+  max-width: 720px;
+}
+
+.section__title.centered {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.section__subtitle {
+  max-width: 620px;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.section__title.centered + .section__subtitle.centered {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1;
+  padding: 16px 34px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.35s var(--transition), box-shadow 0.35s var(--transition),
+    background-color 0.35s var(--transition), color 0.35s var(--transition);
+}
+
+.btn--primary {
+  background-color: var(--forest-green);
+  color: var(--white);
+  box-shadow: 0 14px 30px rgba(37, 77, 53, 0.3);
+}
+
+.btn--primary:hover {
+  background-color: var(--forest-green-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(37, 77, 53, 0.38);
+}
+
+.btn--outline {
+  background-color: transparent;
+  border-color: var(--forest-green);
+  color: var(--forest-green);
+}
+
+.btn--outline:hover {
+  background-color: var(--forest-green);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+
+.btn--white {
+  background-color: var(--white);
+  color: var(--forest-green);
+}
+
+.btn--white:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn--whatsapp {
+  background-color: var(--whatsapp-green);
+  color: var(--white);
+  box-shadow: 0 14px 30px rgba(37, 211, 102, 0.32);
+}
+
+.btn--whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(37, 211, 102, 0.42);
+}
+
+.btn--sm {
+  padding: 12px 24px;
+  font-size: 0.92rem;
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0s);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+}
+
+/* ---------- Section heading shared ---------- */
+.section-heading {
+  margin-bottom: 64px;
+}
+
+.section-heading .eyebrow {
+  color: var(--olive-green);
+}
+
+/* ---------- Accessibility helpers ---------- */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--forest-green);
+  color: var(--white);
+  padding: 12px 20px;
+  z-index: 200;
+  border-radius: 0 0 10px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}

@@ -1,0 +1,71 @@
+/* ============================================================
+   Mohini Enterprises – Brand Highlights
+   ============================================================ */
+
+.highlights {
+  padding: 90px 0 30px;
+}
+
+.highlights__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+.highlights__grid > * {
+  display: flex;
+}
+
+.highlights__grid .highlight-card {
+  flex: 1;
+}
+
+.highlight-card {
+  background-color: var(--white);
+  border: 1px solid var(--soft-beige);
+  border-radius: var(--radius);
+  padding: 38px 28px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.45s var(--transition), box-shadow 0.45s var(--transition);
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+.highlight-card__icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--forest-green), var(--forest-green-dark));
+  color: var(--golden-yellow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.highlight-card h3 {
+  font-size: 1.28rem;
+  margin-bottom: 12px;
+}
+
+.highlight-card p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .highlights__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .highlights__grid {
+    grid-template-columns: 1fr;
+  }
+}

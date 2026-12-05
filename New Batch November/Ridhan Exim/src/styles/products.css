@@ -1,0 +1,225 @@
+/* ============================================================
+   Ridhan EXIM — Products & Services Component Styles
+   ============================================================ */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
+}
+
+.product-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(22, 61, 50, 0.08);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(36, 122, 88, 0.3);
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.1);
+}
+
+.product-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.product-body h3 {
+  font-size: 1.12rem;
+  margin: 0;
+}
+
+.product-body p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+  flex: 1;
+}
+
+.btn-sm {
+  padding: 11px 20px;
+  font-size: 0.88rem;
+}
+
+/* ---------- Shared service section (Vastu / MidBrain / Quantum) ---------- */
+
+.service-section {
+  padding: 96px 0;
+}
+
+.service-section .container {
+  max-width: 1100px;
+}
+
+.service-layout {
+  display: flex;
+  justify-content: center;
+  gap: 56px;
+  align-items: center;
+}
+.service-content{
+  color: var(--emerald);
+  display: grid;
+}
+
+.service-content .eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--emerald);
+  margin-bottom: 14px;
+  display: block;
+}
+
+.service-content h2 {
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  margin-bottom: 18px;
+  color: var(--white);
+}
+
+.service-content p {
+  font-size: 1.08rem;
+  color: var(--white);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.service-image {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background: var(--white);
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.service-image-wrap {
+  width: 100%;
+  height: 380px;
+}
+
+.service-cta-group {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.benefit-chip {
+  background: var(--white);
+  border: 1px solid rgba(36, 122, 88, 0.18);
+  border-radius: 14px;
+  padding: 16px 14px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--forest);
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+  .service-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .service-image-wrap {
+    height: 300px;
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .product-card {
+    height: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-content h2 {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+  .service-image-wrap {
+    height: 280px;
+  }
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .product-image {
+    height: 200px;
+  }
+}
+
+@media (max-width: 640px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-image-wrap {
+    height: 240px;
+  }
+  .product-image {
+    height: 180px;
+  }
+  .form-header h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-content h2 {
+    font-size: clamp(1.5rem, 10vw, 2.2rem);
+  }
+  .product-body {
+    padding: 16px;
+  }
+}

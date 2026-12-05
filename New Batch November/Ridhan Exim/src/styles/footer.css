@@ -1,0 +1,186 @@
+/* ============================================================
+   Ridhan EXIM — Footer Component Styles
+   ============================================================ */
+
+.site-footer {
+  background: var(--forest);
+  color: var(--white);
+  padding-top: 80px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 220px 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.footer-brand .logo-name {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--white);
+  display: block;
+}
+
+.footer-brand .logo-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-top: 2px;
+}
+
+.footer-tagline {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 14px 0 22px;
+  line-height: 1.6;
+}
+
+.footer-social {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav li {
+  list-style: none;
+}
+
+.footer-nav a {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.3s ease, padding-left 0.3s ease;
+  padding-left: 0;
+  white-space: nowrap;
+}
+
+.footer-nav a:hover {
+  color: var(--gold);
+  padding-left: 6px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+  color: var(--gold);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin-top: 64px;
+  padding: 28px 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-legal {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-legal a {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.footer-legal a:hover {
+  color: var(--gold);
+}
+
+.footer-legal span {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  .footer-nav ul {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .footer-bottom-inner {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .footer-legal {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .footer-legal span {
+    display: none;
+  }
+  .footer-nav a {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-brand .logo-name {
+    font-size: 1.4rem;
+  }
+  .footer-tagline {
+    font-size: 0.95rem;
+    margin: 12px 0 18px;
+  }
+  .footer-contact-item {
+    font-size: 0.9rem;
+  }
+  .footer-contact-item svg {
+    width: 18px;
+    height: 18px;
+  }
+  .copyright {
+    font-size: 0.85rem;
+  }
+}

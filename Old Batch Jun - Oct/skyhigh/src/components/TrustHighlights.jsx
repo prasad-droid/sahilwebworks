@@ -1,12 +1,15 @@
 import { CheckCircle, Package, Users, MessageCircle } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/sections.css';
 
 const TrustHighlights = () => {
+  const { t } = useLanguage();
+
   const highlights = [
-    { icon: <CheckCircle size={24} />, text: 'Quality-Focused Product Sourcing' },
-    { icon: <Package size={24} />, text: 'Premium Terry Towels' },
-    { icon: <Users size={24} />, text: 'Customized B2B Export Solutions' },
-    { icon: <MessageCircle size={24} />, text: 'Professional Buyer Communication' },
+    { icon: <CheckCircle size={24} />, text: t('trust.qualitySourcing') },
+    { icon: <Package size={24} />, text: t('trust.premiumTowels') },
+    { icon: <Users size={24} />, text: t('trust.customizedB2b') },
+    { icon: <MessageCircle size={24} />, text: t('trust.buyerCommunication') },
   ];
 
   return (

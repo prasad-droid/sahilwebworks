@@ -1,0 +1,138 @@
+.about {
+  background: var(--cream);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(40px, 6vw, 84px);
+  align-items: center;
+}
+
+/* ===== Media ===== */
+.about__media {
+  position: relative;
+}
+
+.about__media::before {
+  content: '';
+  position: absolute;
+  inset: 20px -18px -18px 20px;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  z-index: 0;
+}
+
+.about__media img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.about__badge {
+  position: absolute;
+  z-index: 2;
+  left: 20px;
+  bottom: 20px;
+  background: var(--green-deep);
+  border-left: 3px solid var(--gold);
+  border-radius: 10px;
+  padding: 12px 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.about__badge strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 17px;
+  color: var(--white);
+}
+
+.about__badge span {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 2px;
+}
+
+/* ===== Body ===== */
+.about__body h2 {
+  font-size: clamp(28px, 3.6vw, 43px);
+  margin: 12px 0 22px;
+}
+
+.about__body > p {
+  color: var(--text-soft);
+  font-size: 16.5px;
+  margin-bottom: 14px;
+}
+
+.about__values {
+  margin-top: 30px;
+}
+
+.about__values li {
+  display: flex;
+  gap: 16px;
+  padding: 17px 0;
+  border-top: 1px solid var(--border);
+}
+
+.about__value-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: var(--beige);
+  border: 1px solid rgba(197, 161, 90, 0.4);
+  border-radius: 50%;
+  color: var(--gold-deep);
+}
+
+.about__values h3 {
+  font-family: var(--font-body);
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--green-deep);
+  margin-bottom: 3px;
+}
+
+.about__values p {
+  font-size: 14.5px;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 940px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__media {
+    max-width: 640px;
+  }
+
+  .about__media::before {
+    inset: 16px -14px -14px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about__media::before {
+    display: none;
+  }
+
+  .about__badge {
+    left: 14px;
+    bottom: 14px;
+    padding: 10px 16px;
+  }
+}

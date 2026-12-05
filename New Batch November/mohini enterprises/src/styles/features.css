@@ -1,0 +1,82 @@
+/* ============================================================
+   Mohini Enterprises – Why Choose Us
+   ============================================================ */
+
+.why {
+  background-color: var(--forest-green);
+  color: var(--cream);
+}
+
+.why .section-title,
+.why h2,
+.why h3 {
+  color: var(--cream);
+}
+
+.why .section__subtitle {
+  color: rgba(250, 246, 235, 0.75);
+}
+
+.why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.why__grid > * {
+  display: flex;
+}
+
+.why__grid .why-card {
+  flex: 1;
+}
+
+.why-card {
+  background-color: rgba(250, 246, 235, 0.07);
+  border: 1px solid rgba(250, 246, 235, 0.16);
+  border-radius: var(--radius);
+  padding: 36px 30px;
+  transition: transform 0.45s var(--transition), background-color 0.45s var(--transition),
+    border-color 0.45s var(--transition);
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  background-color: rgba(250, 246, 235, 0.12);
+  border-color: var(--golden-yellow);
+}
+
+.why-card__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--golden-yellow);
+  color: var(--forest-green-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.why-card h3 {
+  font-size: 1.28rem;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  font-size: 0.94rem;
+  color: rgba(250, 246, 235, 0.78);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .why__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .why__grid {
+    grid-template-columns: 1fr;
+  }
+}

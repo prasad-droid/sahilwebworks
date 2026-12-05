@@ -3,9 +3,12 @@ import bathTowelsColors from '../assets/Bath Towels in different colors.jpeg';
 import bathTowel from '../assets/Bath Towel.jpeg';
 import bathSheet from '../assets/Bath Sheet.jpeg';
 import handTowels from '../assets/Hand Towels.jpeg';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/hero.css';
 
 const Hero = () => {
+  const { t } = useLanguage();
+
   const handleScroll = (href) => {
     const element = document.querySelector(href);
     if (element) {
@@ -17,51 +20,49 @@ const Hero = () => {
     <section id="home" className="hero">
       <div className="hero-container">
         <div className="hero-content">
-          <p className="hero-tagline">India's Quality. Your Global Source</p>
+          <p className="hero-tagline">{t('hero.tagline')}</p>
           <h1 className="hero-title">
-            Reliable Sourcing of Premium 100% Cotton Terry Towels
+            {t('hero.title')}
           </h1>
           <p className="hero-subtitle">
-            Reliable sourcing of premium 100% cotton terry towels from India for businesses across the globe. 
-            Customize your products in GSM range 350-700 as per requirement. Bath Towel, Bath Sheet, Bath Mat, Face Towel, Hand Towel & Kitchen Towel. 
-            We help international buyers connect with Indian textile products through professional communication and export-focused service.
+            {t('hero.subtitle')}
           </p>
           <p className="hero-trust">
-            Indian Sourcing | B2B Export Solutions | Globally Focused Market
+            {t('hero.trust')}
           </p>
           <div className="hero-actions">
-            <button 
-              className="btn btn-primary" 
+            <button
+              className="btn btn-primary"
               onClick={() => handleScroll('#inquiry')}
             >
-              Request a Quote <ArrowRight size={20} />
+              {t('hero.requestQuote')} <ArrowRight size={20} />
             </button>
-            <button 
-              className="btn btn-secondary" 
+            <button
+              className="btn btn-secondary"
               onClick={() => handleScroll('#products')}
             >
-              Explore Our Products
+              {t('hero.exploreProducts')}
             </button>
           </div>
           <div className="hero-scroll" onClick={() => handleScroll('#trust')} style={{ cursor: 'pointer' }}>
             <div className="hero-scroll-line"></div>
-            <span>Scroll to discover</span>
+            <span>{t('hero.scrollToDiscover')}</span>
             <ChevronDown size={18} />
           </div>
         </div>
         <div className="hero-images">
-          <img 
-            src={bathTowelsColors} 
-            alt="Premium terry towels in different colors" 
+          <img
+            src={bathTowelsColors}
+            alt={t('hero.mainImageAlt')}
             className="hero-image-main"
             loading="eager"
             onError={(e) => {
               e.target.src = bathTowel;
             }}
           />
-          <img 
-            src={bathSheet} 
-            alt="Premium bath sheet towels" 
+          <img
+            src={bathSheet}
+            alt={t('hero.secondaryImageAlt')}
             className="hero-image-secondary"
             loading="eager"
             onError={(e) => {

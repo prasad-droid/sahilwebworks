@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import TrustHighlights from './components/TrustHighlights';
+import CurrencySection from './components/CurrencySection';
 import About from './components/About';
 import CompanyValues from './components/CompanyValues';
 import Products from './components/Products';
@@ -12,6 +13,8 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 import BackToTop from './components/BackToTop';
+import { LanguageProvider } from './context/LanguageContext';
+import { CurrencyProvider } from './context/CurrencyContext';
 import './styles/global.css';
 import './styles/navbar.css';
 import './styles/hero.css';
@@ -24,22 +27,27 @@ import './styles/footer.css';
 
 function App() {
   return (
-    <>
-      <Navbar />
-      <Hero />
-      <TrustHighlights />
-      <About />
-      <CompanyValues />
-      <Products />
-      <ExportProcess />
-      <WhyChooseUs />
-      <Testimonials />
-      <InquiryCTA />
-      <Contact />
-      <Footer />
-      <WhatsAppButton />
-      <BackToTop />
-    </>
+    <LanguageProvider>
+      <CurrencyProvider>
+        <>
+          <Navbar />
+          <Hero />
+          <TrustHighlights />
+          <CurrencySection />
+          <About />
+          <CompanyValues />
+          <Products />
+          <ExportProcess />
+          <WhyChooseUs />
+          <Testimonials />
+          <InquiryCTA />
+          <Contact />
+          <Footer />
+          <WhatsAppButton />
+          <BackToTop />
+        </>
+      </CurrencyProvider>
+    </LanguageProvider>
   );
 }
 

@@ -1,0 +1,204 @@
+/* ============================================================
+   Mohini Enterprises – Header / Navigation
+   Desktop-first base styles; mobile panel styles are scoped
+   to the media query so the desktop nav is never affected.
+   ============================================================ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: transparent;
+  transition: background-color 0.45s var(--transition), box-shadow 0.45s var(--transition),
+    backdrop-filter 0.45s var(--transition);
+}
+
+.site-header--solid {
+  background-color: rgba(250, 246, 235, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 6px 24px rgba(57, 44, 33, 0.1);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 88px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo__mark {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.logo__text {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--forest-green);
+  line-height: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo__text small {
+  font-family: var(--font-body);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--olive-green);
+  margin-top: 5px;
+}
+
+/* ---------- Desktop navigation ---------- */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.main-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.main-nav a:not(.btn) {
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--dark-brown);
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:not(.btn)::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--golden-yellow);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--transition);
+}
+
+.main-nav a:not(.btn):hover,
+.main-nav a:not(.btn):focus-visible {
+  color: var(--forest-green);
+}
+
+.main-nav a:not(.btn):hover::after,
+.main-nav a:not(.btn):focus-visible::after {
+  transform: scaleX(1);
+}
+
+.nav-cta {
+  margin-left: 8px;
+}
+
+/* ---------- Hamburger button ---------- */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 48px;
+  height: 48px;
+  background: transparent;
+  border: 2px solid var(--forest-green);
+  border-radius: 12px;
+  cursor: pointer;
+  padding: 12px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--forest-green);
+  border-radius: 2px;
+  transition: transform 0.4s var(--transition), opacity 0.4s var(--transition);
+}
+
+.nav-toggle[aria-expanded='true'] span:nth-child(1) {
+  transform: translateY(4px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded='true'] span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded='true'] span:nth-child(3) {
+  transform: translateY(-4px) rotate(-45deg);
+}
+
+/* ---------- Mobile navigation ---------- */
+@media (max-width: 1024px) {
+  .main-nav {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 24px;
+    right: 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background-color: var(--cream);
+    border: 1px solid var(--soft-beige);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    padding: 20px 20px 24px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-14px);
+    transition: opacity 0.35s ease, transform 0.35s var(--transition), visibility 0.35s;
+  }
+
+  .main-nav--open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    margin-bottom: 16px;
+  }
+
+  .main-nav ul li a {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 1rem;
+  }
+
+  .main-nav ul li a:hover,
+  .main-nav ul li a:focus-visible {
+    background-color: var(--soft-beige);
+    color: var(--forest-green);
+  }
+
+  .main-nav .nav-cta {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+}

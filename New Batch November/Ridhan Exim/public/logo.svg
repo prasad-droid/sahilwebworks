@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" fill="none">
+  <circle cx="30" cy="30" r="30" fill="#163D32"/>
+  <circle cx="30" cy="30" r="26" fill="none" stroke="#C9A45C" stroke-width="1.5"/>
+  <path d="M30 14c0 0-12 6-12 14 0 8 6 11 12 11s12-3 12-11c0-8-12-14-12-14z" fill="#C9A45C"/>
+  <path d="M30 18v12" stroke="#163D32" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M30 24l8 2.6-8 6-8-6 8-2.6z" fill="#247A58"/>
+  <text x="68" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#163D32">Ridhan</text>
+  <text x="68" y="56" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#C9A45C">EXIM</text>
+</svg>

@@ -1,7 +1,9 @@
 import { useState } from 'react';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/inquiry.css';
 
 const InquiryCTA = () => {
+  const { t } = useLanguage();
   const [formData, setFormData] = useState({
     fullName: '',
     companyName: '',
@@ -31,41 +33,38 @@ const InquiryCTA = () => {
 
     // Basic validation
     if (!formData.fullName || !formData.businessEmail || !formData.phone || !formData.productInterest) {
-      setStatus({ type: 'error', message: 'Please fill in all required fields.' });
+      setStatus({ type: 'error', message: t('inquiry.requiredError') });
       setIsSubmitting(false);
       return;
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(formData.businessEmail)) {
-      setStatus({ type: 'error', message: 'Please enter a valid email address.' });
+      setStatus({ type: 'error', message: t('inquiry.emailError') });
       setIsSubmitting(false);
       return;
     }
 
     // Fallback to WhatsApp since no backend configured
-    const message = `Inquiry from SkyHigh RP Website:
-Name: ${formData.fullName}
-Company: ${formData.companyName}
-Email: ${formData.businessEmail}
-Phone: ${formData.phone}
-Product Interest: ${formData.productInterest}
-Quantity: ${formData.estimatedQuantity}
-Destination: ${formData.destinationCountry}
-Specifications: ${formData.productSpecifications}
-Packaging: ${formData.preferredPackaging}
-Additional: ${formData.additionalRequirements}`;
-    
+    const message = `${t('inquiry.whatsappIntro')}
+${t('inquiry.whatsappName')}: ${formData.fullName}
+${t('inquiry.whatsappCompany')}: ${formData.companyName}
+${t('inquiry.whatsappEmail')}: ${formData.businessEmail}
+${t('inquiry.whatsappPhone')}: ${formData.phone}
+${t('inquiry.whatsappProduct')}: ${formData.productInterest}
+${t('inquiry.whatsappQuantity')}: ${formData.estimatedQuantity}
+${t('inquiry.whatsappDestination')}: ${formData.destinationCountry}
+${t('inquiry.whatsappSpecs')}: ${formData.productSpecifications}
+${t('inquiry.whatsappPackaging')}: ${formData.preferredPackaging}
+${t('inquiry.whatsappAdditional')}: ${formData.additionalRequirements}`;
+
     const encodedMessage = encodeURIComponent(message);
-    // Using the phone number from contact - need to verify WhatsApp number
-    // For now using the provided contact number
     const whatsappUrl = `https://wa.me/918177974851?text=${encodedMessage}`;
-    
-    // Simulate submission attempt
+
     setTimeout(() => {
-      setStatus({ 
-        type: 'success', 
-        message: 'Thank you for your inquiry! Redirecting you to WhatsApp to complete your message.' 
+      setStatus({
+        type: 'success',
+        message: t('inquiry.successMessage')
       });
       setTimeout(() => {
         window.open(whatsappUrl, '_blank');
@@ -78,16 +77,15 @@ Additional: ${formData.additionalRequirements}`;
     <section id="inquiry" className="inquiry section">
       <div className="container">
         <div className="section-header">
-          <h2>Let's Discuss Your Export Requirements</h2>
+          <h2>{t('inquiry.sectionTitle')}</h2>
           <p>
-            Looking to source premium terry towels for global markets? 
-            Share your requirements and our team can discuss the next steps with you.
+            {t('inquiry.sectionSubtitle')}
           </p>
         </div>
         <form className="inquiry-form" onSubmit={handleSubmit}>
           <div className="form-grid">
             <div className="form-group">
-              <label htmlFor="fullName">Full Name *</label>
+              <label htmlFor="fullName">{t('inquiry.fullName')}</label>
               <input
                 type="text"
                 id="fullName"
@@ -98,7 +96,7 @@ Additional: ${formData.additionalRequirements}`;
               />
             </div>
             <div className="form-group">
-              <label htmlFor="companyName">Company Name</label>
+              <label htmlFor="companyName">{t('inquiry.companyName')}</label>
               <input
                 type="text"
                 id="companyName"
@@ -108,7 +106,7 @@ Additional: ${formData.additionalRequirements}`;
               />
             </div>
             <div className="form-group">
-              <label htmlFor="businessEmail">Business Email *</label>
+              <label htmlFor="businessEmail">{t('inquiry.businessEmail')}</label>
               <input
                 type="email"
                 id="businessEmail"
@@ -119,7 +117,7 @@ Additional: ${formData.additionalRequirements}`;
               />
             </div>
             <div className="form-group">
-              <label htmlFor="phone">Phone / WhatsApp Number *</label>
+              <label htmlFor="phone">{t('inquiry.phone')}</label>
               <input
                 type="tel"
                 id="phone"
@@ -130,7 +128,7 @@ Additional: ${formData.additionalRequirements}`;
               />
             </div>
             <div className="form-group">
-              <label htmlFor="productInterest">Product Interest *</label>
+              <label htmlFor="productInterest">{t('inquiry.productInterest')}</label>
               <select
                 id="productInterest"
                 name="productInterest"
@@ -138,65 +136,65 @@ Additional: ${formData.additionalRequirements}`;
                 onChange={handleChange}
                 required
               >
-                <option value="">Select Product</option>
-                <option value="Terry Towels">Terry Towels</option>
+                <option value="">{t('inquiry.selectProduct')}</option>
+                <option value="Terry Towels">{t('inquiry.terryTowels')}</option>
               </select>
             </div>
             <div className="form-group">
-              <label htmlFor="estimatedQuantity">Estimated Quantity</label>
+              <label htmlFor="estimatedQuantity">{t('inquiry.estimatedQuantity')}</label>
               <input
                 type="text"
                 id="estimatedQuantity"
                 name="estimatedQuantity"
                 value={formData.estimatedQuantity}
                 onChange={handleChange}
-                placeholder="e.g., 1000 pcs, 20 tons"
+                placeholder={t('inquiry.quantityPlaceholder')}
               />
             </div>
             <div className="form-group full-width">
-              <label htmlFor="destinationCountry">Destination Country</label>
+              <label htmlFor="destinationCountry">{t('inquiry.destinationCountry')}</label>
               <input
                 type="text"
                 id="destinationCountry"
                 name="destinationCountry"
                 value={formData.destinationCountry}
                 onChange={handleChange}
-                placeholder="e.g., United Kingdom, USA, Australia"
+                placeholder={t('inquiry.destinationPlaceholder')}
               />
             </div>
             <div className="form-group full-width">
-              <label htmlFor="productSpecifications">Product Specifications</label>
+              <label htmlFor="productSpecifications">{t('inquiry.productSpecifications')}</label>
               <textarea
                 id="productSpecifications"
                 name="productSpecifications"
                 value={formData.productSpecifications}
                 onChange={handleChange}
-                placeholder="e.g., GSM, size, color for towels or variety for bananas"
+                placeholder={t('inquiry.specificationsPlaceholder')}
               ></textarea>
             </div>
             <div className="form-group full-width">
-              <label htmlFor="preferredPackaging">Preferred Packaging</label>
+              <label htmlFor="preferredPackaging">{t('inquiry.preferredPackaging')}</label>
               <textarea
                 id="preferredPackaging"
                 name="preferredPackaging"
                 value={formData.preferredPackaging}
                 onChange={handleChange}
-                placeholder="e.g., bale packing, carton, specific requirements"
+                placeholder={t('inquiry.packagingPlaceholder')}
               ></textarea>
             </div>
             <div className="form-group full-width">
-              <label htmlFor="additionalRequirements">Additional Requirements</label>
+              <label htmlFor="additionalRequirements">{t('inquiry.additionalRequirements')}</label>
               <textarea
                 id="additionalRequirements"
                 name="additionalRequirements"
                 value={formData.additionalRequirements}
                 onChange={handleChange}
-                placeholder="Any other details or questions"
+                placeholder={t('inquiry.additionalPlaceholder')}
               ></textarea>
             </div>
           </div>
           <button type="submit" className="form-submit" disabled={isSubmitting}>
-            {isSubmitting ? 'Submitting...' : 'Submit Inquiry'}
+            {isSubmitting ? t('inquiry.submitting') : t('inquiry.submit')}
           </button>
           {status.message && (
             <div className={`form-message ${status.type}`}>
@@ -204,8 +202,7 @@ Additional: ${formData.additionalRequirements}`;
             </div>
           )}
           <p className="form-note">
-            Note: This form uses WhatsApp as a fallback since no backend is configured. 
-            Your inquiry will be sent via WhatsApp.
+            {t('inquiry.note')}
           </p>
         </form>
       </div>

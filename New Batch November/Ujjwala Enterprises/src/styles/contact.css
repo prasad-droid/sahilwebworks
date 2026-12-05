@@ -1,0 +1,229 @@
+.contact {
+  background: var(--cream);
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: clamp(26px, 4vw, 44px);
+  align-items: start;
+}
+
+/* ===== Form ===== */
+.contact__form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: clamp(26px, 4vw, 42px);
+  box-shadow: var(--shadow-soft);
+}
+
+.contact__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.field label {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--green-deep);
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  color: var(--text);
+  background: #fdfcf9;
+  border: 1.5px solid #e4e0d3;
+  border-radius: 10px;
+  padding: 13px 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.field select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23244735' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 42px;
+  cursor: pointer;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #a0a69f;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(197, 161, 90, 0.18);
+}
+
+.field input[aria-invalid='true'],
+.field select[aria-invalid='true'] {
+  border-color: #c0563c;
+}
+
+.field__error {
+  font-size: 13px;
+  color: #b04a30;
+}
+
+.contact__submit {
+  margin-top: 4px;
+}
+
+.contact__note {
+  font-size: 13px;
+  color: #7c857e;
+  line-height: 1.6;
+  margin-top: 16px;
+}
+
+.contact__status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.contact__status svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.contact__status--error {
+  background: #fbeee9;
+  border: 1px solid #f0cfc3;
+  color: #a03f28;
+}
+
+.contact__status--info {
+  background: rgba(36, 71, 53, 0.07);
+  border: 1px solid rgba(197, 161, 90, 0.45);
+  color: var(--green-deep);
+}
+
+/* ===== Contact details panel ===== */
+.contact__info {
+  background: var(--green-deep);
+  color: var(--white);
+  border-radius: 20px;
+  padding: clamp(28px, 3.5vw, 40px);
+  position: sticky;
+  top: calc(var(--nav-h) + 20px);
+}
+
+.contact__info h3 {
+  color: var(--white);
+  font-size: 27px;
+}
+
+.contact__tagline {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 8px;
+}
+
+.contact__blurb {
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 16px;
+}
+
+.contact__channels {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact__channels li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact__channel-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: rgba(197, 161, 90, 0.14);
+  border: 1px solid rgba(197, 161, 90, 0.42);
+  border-radius: 50%;
+  color: var(--gold);
+}
+
+.contact__channel-label {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.contact__channels a {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--white);
+  margin-top: 3px;
+  word-break: break-word;
+  transition: color 0.3s ease;
+}
+
+.contact__channels a:hover {
+  color: var(--gold);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 940px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__info {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  .contact__row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact__submit {
+    width: 100%;
+  }
+}

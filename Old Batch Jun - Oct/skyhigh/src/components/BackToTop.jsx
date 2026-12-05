@@ -1,17 +1,15 @@
 import { useState, useEffect } from 'react';
 import { ArrowUp } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/footer.css';
 
 const BackToTop = () => {
+  const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const toggleVisibility = () => {
-      if (window.pageYOffset > 300) {
-        setIsVisible(true);
-      } else {
-        setIsVisible(false);
-      }
+      setIsVisible(window.pageYOffset > 300);
     };
 
     window.addEventListener('scroll', toggleVisibility);
@@ -26,10 +24,10 @@ const BackToTop = () => {
   };
 
   return (
-    <button 
-      className={`back-to-top ${isVisible ? 'visible' : ''}`} 
+    <button
+      className={`back-to-top ${isVisible ? 'visible' : ''}`}
       onClick={scrollToTop}
-      aria-label="Back to top"
+      aria-label={t('backToTop.ariaLabel')}
     >
       <ArrowUp size={24} />
     </button>

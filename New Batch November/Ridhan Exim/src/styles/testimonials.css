@@ -1,0 +1,283 @@
+/* ============================================================
+   Ridhan EXIM — Testimonials Component Styles
+   ============================================================ */
+
+.carousel-wrap {
+  position: relative;
+  overflow: hidden;
+  margin-top: 46px;
+}
+
+.track {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  min-width: 0;
+  will-change: scroll-position;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(22, 61, 50, 0.35) transparent;
+}
+
+.track::-webkit-scrollbar {
+  height: 8px;
+}
+
+.track::-webkit-scrollbar-thumb {
+  background: rgba(22, 61, 50, 0.3);
+  border-radius: 999px;
+}
+
+.track::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.testimonial-card {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 430px;
+  scroll-snap-align: center;
+  background: var(--white);
+  border: 1px solid rgba(22, 61, 50, 0.08);
+  border-radius: 24px;
+  padding: 40px 32px;
+  box-shadow: var(--shadow-sm);
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.5s ease;
+  animation: cardIn 0.55s ease;
+}
+
+@keyframes cardIn {
+  from { opacity: 0.45; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.testimonial-card.active {
+  opacity: 1;
+  transform: scale(1);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(36, 122, 88, 0.3);
+}
+
+.testimonial-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border: 2px solid var(--gold);
+}
+
+.testimonial-avatar-initials {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--emerald);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.5rem;
+  line-height: 52px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.testimonial-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  background: rgba(201, 164, 92, 0.14);
+  border: 1px solid rgba(201, 164, 92, 0.45);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.testimonial-quote {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.quote-mark {
+  position: absolute;
+  top: -14px;
+  left: -6px;
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: rgba(36, 122, 88, 0.18);
+  line-height: 1;
+}
+
+.testimonial-quote p {
+  font-size: 1.05rem;
+  color: var(--charcoal);
+  line-height: 1.75;
+  margin: 0;
+}
+
+.testimonial-meta {
+  border-top: 1px solid rgba(22, 61, 50, 0.08);
+  padding-top: 16px;
+}
+
+.testimonial-meta strong {
+  display: block;
+  font-size: 1.02rem;
+  color: var(--forest);
+}
+
+.testimonial-meta span {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.carousel-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(22, 61, 50, 0.3);
+  background: var(--white);
+  color: var(--forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: var(--white);
+}
+
+.carousel-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Placeholder card */
+.placeholder-card {
+  background: var(--white);
+  border: 2px dashed rgba(22, 61, 50, 0.2);
+  border-radius: 24px;
+  padding: 60px 32px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.placeholder-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(36, 122, 88, 0.1);
+  color: var(--emerald);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.placeholder-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.placeholder-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.placeholder-card p {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+  .carousel-wrap {
+    margin-top: 36px;
+  }
+  .testimonial-card {
+    max-width: 380px;
+    padding: 32px 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .track {
+    gap: 16px;
+  }
+  .testimonial-card {
+    max-width: 340px;
+    padding: 28px 22px;
+  }
+  .testimonial-card h3,
+  .testimonial-card strong {
+    font-size: 1rem;
+  }
+  .testimonial-quote p {
+    font-size: 1rem;
+  }
+  .quote-mark {
+    font-size: 2.5rem;
+    top: -12px;
+    left: -4px;
+  }
+  .carousel-nav {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonial-card {
+    max-width: 100%;
+    padding: 24px 18px;
+  }
+  .testimonial-quote p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .placeholder-card {
+    padding: 40px 24px;
+  }
+  .placeholder-card h3 {
+    font-size: 1.2rem;
+  }
+  .placeholder-card p {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonial-card {
+    padding: 20px 16px;
+  }
+  .quote-mark {
+    font-size: 2rem;
+    top: -10px;
+    left: -2px;
+  }
+  .carousel-btn {
+    width: 40px;
+    height: 40px;
+  }
+}

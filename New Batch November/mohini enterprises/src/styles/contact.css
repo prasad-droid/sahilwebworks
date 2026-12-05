@@ -1,0 +1,218 @@
+/* ============================================================
+   Mohini Enterprises – Contact
+   ============================================================ */
+
+.contact {
+  background:
+    radial-gradient(700px 380px at -8% 8%, rgba(214, 167, 70, 0.16), transparent 60%),
+    var(--cream);
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact__info-card {
+  background-color: var(--forest-green);
+  color: var(--cream);
+  border-radius: 28px;
+  padding: 46px 40px;
+  box-shadow: var(--shadow-lg);
+}
+
+.contact__info-card h3 {
+  color: var(--cream);
+  font-size: 1.7rem;
+}
+
+.contact__info-card > p {
+  color: rgba(250, 246, 235, 0.78);
+  font-size: 0.95rem;
+}
+
+.contact__details {
+  margin: 30px 0 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact__detail {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact__detail-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background-color: rgba(250, 246, 235, 0.12);
+  color: var(--golden-yellow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact__detail strong {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(250, 246, 235, 0.7);
+  font-weight: 500;
+}
+
+.contact__detail span,
+.contact__detail a {
+  font-size: 1.02rem;
+  color: var(--cream);
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contact__actions .btn--white {
+  background-color: var(--white);
+  color: var(--forest-green);
+}
+
+/* ---------- Enquiry form ---------- */
+.enquiry-form-card {
+  background-color: var(--white);
+  border: 1px solid var(--soft-beige);
+  border-radius: 28px;
+  padding: 44px 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.enquiry-form-card h3 {
+  font-size: 1.6rem;
+}
+
+.enquiry-form-card > p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.enquiry-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.enquiry-form .field--full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--forest-green);
+  margin-bottom: 8px;
+}
+
+.field label .required {
+  color: var(--danger);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background-color: var(--cream);
+  border: 1.5px solid var(--soft-beige);
+  border-radius: 12px;
+  padding: 13px 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--forest-green);
+  background-color: var(--white);
+  box-shadow: 0 0 0 4px rgba(37, 77, 53, 0.12);
+}
+
+.field input.field--error,
+.field select.field--error,
+.field textarea.field--error {
+  border-color: var(--danger);
+}
+
+.field .error-text {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--danger);
+}
+
+.field__hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.enquiry-form__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.enquiry-success {
+  grid-column: 1 / -1;
+  text-align: center;
+  background-color: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.4);
+  border-radius: var(--radius);
+  padding: 36px 24px;
+}
+
+.enquiry-success h3 {
+  font-size: 1.5rem;
+}
+
+.enquiry-success p {
+  color: var(--text-muted);
+  max-width: 440px;
+  margin: 0 auto 20px;
+}
+
+@media (max-width: 900px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .enquiry-form {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-form-card,
+  .contact__info-card {
+    padding: 32px 24px;
+  }
+}

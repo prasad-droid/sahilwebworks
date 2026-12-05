@@ -1,0 +1,156 @@
+/* ============================================================
+   Mohini Enterprises – About Us
+   ============================================================ */
+
+.about {
+  background-color: var(--cream);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.about__content .eyebrow {
+  color: var(--olive-green);
+}
+
+.about__content h2 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+}
+
+.about__content > p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.about__story p {
+  color: var(--text-muted);
+}
+
+.about__mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin: 34px 0 8px;
+}
+
+.mission-card {
+  background-color: var(--white);
+  border: 1px solid var(--soft-beige);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.mission-card h3 {
+  font-size: 1.18rem;
+}
+
+.mission-card p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.about__media {
+  position: relative;
+}
+
+.about__image {
+  border-radius: 32px;
+  box-shadow: var(--shadow-lg);
+  background-color: var(--white);
+}
+
+.about__frame {
+  position: absolute;
+  inset: -22px -22px auto auto;
+  height: 90%;
+  border: 2px solid var(--golden-yellow);
+  border-radius: 32px;
+  z-index: -1;
+}
+
+.about__signature {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--forest-green);
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+
+  .about__media {
+    max-width: 560px;
+  }
+}
+
+/* ---------- Our Values ---------- */
+.values {
+  background-color: var(--white);
+  padding: 40px 0 100px;
+}
+
+.values__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+.value-card {
+  background-color: var(--cream);
+  border: 1px solid var(--soft-beige);
+  border-radius: var(--radius);
+  padding: 34px 26px;
+  text-align: center;
+  transition: transform 0.45s var(--transition), box-shadow 0.45s var(--transition),
+    border-color 0.45s var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--golden-yellow);
+}
+
+.value-card__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background-color: rgba(214, 167, 70, 0.16);
+  color: var(--forest-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.value-card h3 {
+  font-size: 1.18rem;
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .values__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .values__grid {
+    grid-template-columns: 1fr;
+  }
+}

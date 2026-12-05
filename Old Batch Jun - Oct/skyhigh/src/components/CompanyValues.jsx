@@ -10,81 +10,49 @@ import {
   CheckCircle,
   Users,
 } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/company.css';
 
-const CompanyValues = () => {
-  const goals = [
-    {
-      icon: <Globe size={28} />,
-      title: 'Expand Global Reach',
-      description: 'Grow our network of importers, wholesalers, hotels, resorts and distributors across international markets.',
-    },
-    {
-      icon: <Award size={28} />,
-      title: 'Deliver Consistent Quality',
-      description: 'Supply quality-assured terry towels that meet agreed specifications, GSM and finishing standards.',
-    },
-    {
-      icon: <Sparkles size={28} />,
-      title: 'Offer Flexible Customisation',
-      description: 'Support buyer-specific sizes, colours, packaging and private labelling requirements.',
-    },
-    {
-      icon: <HeartHandshake size={28} />,
-      title: 'Build Lasting Partnerships',
-      description: 'Support buyers with transparent communication and dependable service from enquiry to repeat orders.',
-    },
-  ];
+const goalIcons = [
+  <Globe key="reach" size={28} />,
+  <Award key="quality" size={28} />,
+  <Sparkles key="customisation" size={28} />,
+  <HeartHandshake key="partnerships" size={28} />,
+];
+const valueIcons = [
+  <ShieldCheck key="quality" size={28} />,
+  <MessageCircle key="transparency" size={28} />,
+  <CheckCircle key="reliability" size={28} />,
+  <Users key="buyer-focus" size={28} />,
+];
 
-  const coreValues = [
-    {
-      icon: <ShieldCheck size={28} />,
-      title: 'Quality First',
-      description: 'Careful sourcing, checking and finishing in every product we supply.',
-    },
-    {
-      icon: <MessageCircle size={28} />,
-      title: 'Trust & Transparency',
-      description: 'Clear, honest and timely communication at every stage of an order.',
-    },
-    {
-      icon: <CheckCircle size={28} />,
-      title: 'Reliability',
-      description: 'Commitments honoured and shipments coordinated with care.',
-    },
-    {
-      icon: <Users size={28} />,
-      title: 'Buyer Focus',
-      description: 'Solutions shaped around the needs of each customer and market.',
-    },
-  ];
+const CompanyValues = () => {
+  const { t } = useLanguage();
+  const goals = t('company.goals');
+  const coreValues = t('company.coreValues');
 
   return (
     <section id="company" className="company-values section">
       <div className="container">
         <div className="section-header">
-          <h2>Our Company Goals, Vision, Mission &amp; Core Values</h2>
-          <p>The principles that guide how we source, serve and grow with our partners worldwide.</p>
+          <h2>{t('company.sectionTitle')}</h2>
+          <p>{t('company.sectionSubtitle')}</p>
         </div>
 
         <div className="vision-mission-grid">
           <article className="vm-card vm-card-vision">
             <div className="vm-icon"><Eye size={32} /></div>
-            <h3>Our Vision</h3>
+            <h3>{t('company.visionTitle')}</h3>
             <p>
-              To become a globally recognised and trusted Indian export brand, delivering high-quality textile
-              and home-linen products to international markets while building long-term partnerships based on
-              trust, quality and reliability.
+              {t('company.visionText')}
             </p>
           </article>
 
           <article className="vm-card vm-card-mission">
             <div className="vm-icon"><Target size={32} /></div>
-            <h3>Our Mission</h3>
+            <h3>{t('company.missionTitle')}</h3>
             <p>
-              To connect India's manufacturing excellence with global market opportunities by supplying
-              quality-assured terry towels and hospitality textile products that meet the evolving needs of
-              international importers, wholesalers, hotels, resorts and distributors.
+              {t('company.missionText')}
             </p>
           </article>
         </div>
@@ -92,12 +60,12 @@ const CompanyValues = () => {
         <div className="company-block">
           <div className="company-block-heading">
             <span className="company-block-icon"><Globe size={26} /></span>
-            <h3>Our Goals</h3>
+            <h3>{t('company.goalsTitle')}</h3>
           </div>
           <div className="company-grid">
             {goals.map((goal, index) => (
               <div key={index} className="company-card">
-                <div className="company-card-icon">{goal.icon}</div>
+                <div className="company-card-icon">{goalIcons[index]}</div>
                 <h4>{goal.title}</h4>
                 <p>{goal.description}</p>
               </div>
@@ -108,12 +76,12 @@ const CompanyValues = () => {
         <div className="company-block">
           <div className="company-block-heading">
             <span className="company-block-icon"><HeartHandshake size={26} /></span>
-            <h3>Our Core Values</h3>
+            <h3>{t('company.coreValuesTitle')}</h3>
           </div>
           <div className="company-grid">
             {coreValues.map((value, index) => (
               <div key={index} className="company-card">
-                <div className="company-card-icon">{value.icon}</div>
+                <div className="company-card-icon">{valueIcons[index]}</div>
                 <h4>{value.title}</h4>
                 <p>{value.description}</p>
               </div>

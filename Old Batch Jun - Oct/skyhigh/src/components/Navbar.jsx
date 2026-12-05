@@ -1,9 +1,22 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import logo from '../assets/logo.jpeg';
+import LanguageDropdown from './LanguageDropdown';
+import { useLanguage } from '../context/LanguageContext';
 import '../styles/navbar.css';
 
+const navItems = [
+  { key: 'home', href: '#home' },
+  { key: 'about', href: '#about' },
+  { key: 'company', href: '#company' },
+  { key: 'products', href: '#products' },
+  { key: 'process', href: '#process' },
+  { key: 'testimonials', href: '#testimonials' },
+  { key: 'contact', href: '#contact' },
+];
+
 const Navbar = () => {
+  const { t } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -15,15 +28,7 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'About Us', href: '#about' },
-    { name: 'Company', href: '#company' },
-    { name: 'Products', href: '#products' },
-    { name: 'Export Process', href: '#process' },
-    { name: 'Testimonials', href: '#testimonials' },
-    { name: 'Contact Us', href: '#contact' },
-  ];
+  const navLinks = navItems.map(({ key, href }) => ({ name: t(`nav.${key}`), href }));
 
   const handleNavClick = (e, href) => {
     e.preventDefault();
@@ -38,9 +43,9 @@ const Navbar = () => {
     <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container">
         <a href="#home" className="navbar-logo" onClick={(e) => handleNavClick(e, '#home')}>
-          <img 
-            src={logo} 
-            alt="SkyHigh RP Global EXIM Enterprises Logo" 
+          <img
+            src={logo}
+            alt="SkyHigh RP Global EXIM Enterprises Logo"
             className="navbar-logo-img"
           />
           <div className="navbar-logo-text">
@@ -60,19 +65,20 @@ const Navbar = () => {
               {link.name}
             </a>
           ))}
+          <LanguageDropdown />
           <a
             href="#inquiry"
             className="navbar-cta"
             onClick={(e) => handleNavClick(e, '#inquiry')}
           >
-            Request a Quote
+            {t('nav.requestQuote')}
           </a>
         </div>
 
         <button
           className="navbar-toggle"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label="Toggle menu"
+          aria-label={t('nav.toggleMenu')}
         >
           {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
@@ -89,12 +95,16 @@ const Navbar = () => {
             {link.name}
           </a>
         ))}
+        <div className="navbar-mobile-language">
+          <span className="navbar-mobile-language-label">{t('nav.language')}:</span>
+          <LanguageDropdown />
+        </div>
         <a
           href="#inquiry"
           className="navbar-mobile-cta"
           onClick={(e) => handleNavClick(e, '#inquiry')}
         >
-          Request a Quote
+          {t('nav.requestQuote')}
         </a>
       </div>
     </nav>

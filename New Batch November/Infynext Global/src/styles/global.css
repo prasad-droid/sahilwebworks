@@ -1,0 +1,390 @@
+/* ==========================================================================
+   Global styles, design tokens and shared utilities
+   Infynext Global Solutions — custom CSS (no framework)
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --cream: #fbf7ef;
+  --cream-2: #f6efe3;
+  --cream-3: #f1e8d9;
+  --white: #ffffff;
+  --beige: #eadcc6;
+  --beige-soft: #f4ecdd;
+  --green: #5f9070;
+  --green-dark: #4f8163;
+  --green-deep: #33604a;
+  --green-soft: #e7f0ea;
+  --charcoal: #26221e;
+  --charcoal-2: #3b352f;
+  --muted: #6f675e;
+  --amber: #e7a13b;
+  --line: rgba(38, 34, 30, 0.1);
+  --line-strong: rgba(38, 34, 30, 0.18);
+
+  /* Shape + shadow */
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-xl: 36px;
+  --r-pill: 999px;
+  --shadow-sm: 0 4px 16px rgba(38, 34, 30, 0.06);
+  --shadow-md: 0 14px 40px rgba(38, 34, 30, 0.09);
+  --shadow-lg: 0 28px 70px rgba(38, 34, 30, 0.13);
+
+  /* Layout */
+  --nav-height: 76px;
+  --container: 1180px;
+  --gutter: clamp(18px, 4vw, 40px);
+  --section-pad: clamp(64px, 8vw, 116px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 0.22s;
+  --med: 0.42s;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-size: 16.5px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: 'Outfit', 'Segoe UI', system-ui, sans-serif;
+  color: var(--charcoal);
+  line-height: 1.14;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 5.4vw, 3.9rem);
+  font-weight: 800;
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3.7vw, 2.75rem);
+}
+
+h3 {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+}
+
+p {
+  color: var(--muted);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--green-soft);
+  color: var(--green-deep);
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 300;
+  background: var(--green-deep);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: var(--r-sm);
+  transition: top var(--fast) var(--ease);
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+/* ------------------------------- Layout -------------------------------- */
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-pad);
+  position: relative;
+}
+
+.section--cream {
+  background: var(--cream-2);
+}
+
+.section--white {
+  background: var(--white);
+}
+
+.section-head {
+  max-width: 660px;
+  margin-bottom: clamp(34px, 5vw, 54px);
+}
+
+.section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  background: var(--green-soft);
+  border: 1px solid rgba(95, 144, 112, 0.28);
+  padding: 7px 16px;
+  border-radius: var(--r-pill);
+  margin-bottom: 18px;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.section-head h2 {
+  margin-bottom: 14px;
+}
+
+.section-head p {
+  font-size: 1.04rem;
+}
+
+/* ------------------------------ Buttons -------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 0.99rem;
+  padding: 14px 28px;
+  border-radius: var(--r-pill);
+  border: 1.5px solid transparent;
+  transition: transform var(--fast) var(--ease), box-shadow var(--fast) var(--ease),
+    background-color var(--fast) var(--ease), color var(--fast) var(--ease),
+    border-color var(--fast) var(--ease);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn svg {
+  flex: none;
+}
+
+.btn--primary {
+  background: var(--green-dark);
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(79, 129, 99, 0.32);
+}
+
+.btn--primary:hover {
+  background: var(--green-deep);
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(51, 96, 74, 0.36);
+}
+
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--charcoal);
+  border-color: var(--line-strong);
+}
+
+.btn--ghost:hover {
+  background: #fff;
+  border-color: var(--green);
+  color: var(--green-deep);
+  transform: translateY(-3px);
+}
+
+.btn--dark {
+  background: var(--charcoal);
+  color: #fff;
+}
+
+.btn--dark:hover {
+  background: #000;
+  transform: translateY(-3px);
+}
+
+.btn--whatsapp {
+  background: #25d366;
+  color: #07351b;
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.3);
+}
+
+.btn--whatsapp:hover {
+  background: #1fc15b;
+  transform: translateY(-3px);
+}
+
+.btn--soft {
+  background: var(--cream-3);
+  color: var(--charcoal);
+  border-color: transparent;
+}
+
+.btn--soft:hover {
+  background: var(--beige);
+  transform: translateY(-3px);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none;
+}
+
+.btn--sm {
+  padding: 10px 18px;
+  font-size: 0.9rem;
+}
+
+/* --------------------------- Reveal animation --------------------------- */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+  transition-delay: var(--reveal-delay, 0s);
+  will-change: opacity, transform;
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}
+
+/* --------------------------- Shared ornaments --------------------------- */
+
+.paw-print {
+  position: absolute;
+  opacity: 0.07;
+  color: var(--green-deep);
+  pointer-events: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.placeholder-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #8a7a55;
+  background: repeating-linear-gradient(
+    -45deg,
+    #fdf6e6,
+    #fdf6e6 10px,
+    #fbf1da 10px,
+    #fbf1da 20px
+  );
+  border: 1px dashed #e2c98d;
+  border-radius: var(--r-sm);
+  padding: 8px 14px;
+  line-height: 1.5;
+}

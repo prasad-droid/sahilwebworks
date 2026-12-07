@@ -1,0 +1,207 @@
+/* ============================================================
+   Contact & inquiry form
+   ============================================================ */
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: start;
+  gap: clamp(36px, 5vw, 64px);
+}
+
+.contact__info {
+  display: grid;
+  gap: 14px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--off-white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+}
+
+.contact-card--whatsapp {
+  background: var(--forest);
+  border-color: var(--forest);
+}
+
+.contact-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 13px;
+  background: var(--cotton-beige);
+  color: var(--forest);
+}
+
+.contact-card--whatsapp .contact-card__icon {
+  background: var(--cotton-beige);
+}
+
+.contact-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.contact-card__title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.contact-card__text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.contact-card--whatsapp .contact-card__title,
+.contact-card--whatsapp .contact-card__text {
+  color: var(--off-white);
+}
+
+.contact-card__cta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+.contact-card--whatsapp .contact-card__cta {
+  color: var(--cotton-beige);
+}
+
+.contact-card__link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-card__link:hover {
+  color: var(--forest-dark);
+}
+
+.contact__form-wrap {
+  padding: clamp(24px, 3.4vw, 40px);
+  background: var(--cotton-beige);
+  border-radius: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---------- inquiry form ---------- */
+
+.inquiry-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.form-field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.form-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid rgba(41, 76, 59, 0.22);
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--text-body);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px rgba(41, 76, 59, 0.14);
+}
+
+.form-input::placeholder {
+  color: var(--text-muted);
+}
+
+textarea.form-input {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-error {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #a9442c;
+}
+
+.inquiry-form__submit {
+  justify-self: start;
+}
+
+.inquiry-form__note {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* ---------- floating whatsapp button ---------- */
+
+.whatsapp-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1200;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+  color: var(--white);
+  box-shadow: 0 14px 32px rgba(37, 211, 102, 0.42);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.whatsapp-fab:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 18px 38px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-fab-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__form-wrap {
+    max-width: 640px;
+  }
+}

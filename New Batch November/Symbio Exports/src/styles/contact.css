@@ -1,0 +1,150 @@
+/* Contact Section Styles */
+.contact {
+  background-color: var(--warm-cream);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  background-color: var(--deep-forest-green);
+  color: var(--white);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info-detail h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: var(--deep-forest-green);
+}
+
+.contact-info-detail p {
+  font-size: 16px;
+  color: var(--dark-charcoal);
+}
+
+.inquiry-form {
+  background-color: var(--white);
+  padding: 48px;
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--deep-forest-green);
+  margin-bottom: 8px;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 14px 18px;
+  font-family: var(--body-font);
+  font-size: 15px;
+  border: 2px solid var(--soft-beige);
+  border-radius: 8px;
+  background-color: var(--warm-cream);
+  transition: var(--transition-fast);
+  color: var(--dark-charcoal);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--fresh-green);
+  background-color: var(--white);
+}
+
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: #e53e3e;
+}
+
+.form-error {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 6px;
+  display: block;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-submit {
+  margin-top: 12px;
+}
+
+.form-success {
+  padding: 32px;
+  text-align: center;
+  background-color: var(--warm-cream);
+  border-radius: 20px;
+}
+
+.form-success-icon {
+  width: 64px;
+  height: 64px;
+  background-color: var(--fresh-green);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  font-size: 32px;
+}
+
+.form-success h3 {
+  font-size: 28px;
+  color: var(--deep-forest-green);
+  margin-bottom: 12px;
+}
+
+.form-success p {
+  color: var(--dark-charcoal);
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .inquiry-form {
+    padding: 32px 24px;
+  }
+}

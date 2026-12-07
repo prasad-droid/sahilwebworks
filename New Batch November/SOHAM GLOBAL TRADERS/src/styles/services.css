@@ -1,0 +1,76 @@
+/* ============================================================
+   Services & Why Choose Us
+   ============================================================ */
+
+.services__grid,
+.why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card,
+.why-card {
+  height: 100%;
+  padding: 30px 26px;
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.service-card:hover,
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-card__icon,
+.why-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  background: var(--cotton-beige);
+  color: var(--forest);
+}
+
+.service-card__title,
+.why-card__title {
+  margin: 0 0 10px;
+  font-size: 1.22rem;
+}
+
+.service-card__text,
+.why-card__text {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.why__cta {
+  margin-top: clamp(38px, 5vw, 54px);
+  text-align: center;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .services__grid,
+  .why__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .services__grid,
+  .why__grid {
+    grid-template-columns: 1fr;
+  }
+}

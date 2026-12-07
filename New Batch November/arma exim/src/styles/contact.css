@@ -1,0 +1,261 @@
+.contact__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(28px, 4vw, 48px);
+  align-items: start;
+}
+
+/* ---------- Contact info cards ---------- */
+.contact__cards {
+  display: grid;
+  gap: 16px;
+}
+
+.contact__card {
+  background: var(--white);
+  border: 1px solid var(--light-grey);
+  border-radius: var(--radius);
+  transition: transform var(--transition), box-shadow var(--transition),
+    border-color var(--transition);
+}
+
+.contact__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-sm);
+  border-color: rgba(197, 161, 91, 0.55);
+}
+
+.contact__card > a,
+.contact__card > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 22px;
+}
+
+.contact__card-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(36, 91, 134, 0.1);
+  color: var(--royal);
+}
+
+.contact__card-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.contact__card-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 4px;
+}
+
+.contact__card-value {
+  font-size: 0.96rem;
+  color: var(--navy);
+  word-break: break-word;
+  line-height: 1.55;
+}
+
+a.contact__card:hover .contact__card-value {
+  color: var(--royal);
+}
+
+/* ---------- WhatsApp strip ---------- */
+.contact__whatsapp-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding: 20px 22px;
+  background: linear-gradient(120deg, var(--navy), var(--royal));
+  border-radius: var(--radius);
+  color: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact__whatsapp-strip > svg {
+  color: #25d366;
+  flex-shrink: 0;
+}
+
+.contact__whatsapp-strip div {
+  flex: 1;
+  min-width: 180px;
+}
+
+.contact__whatsapp-strip strong {
+  font-family: var(--font-heading);
+  font-size: 1.04rem;
+}
+
+.contact__whatsapp-strip p {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ---------- Form ---------- */
+.form {
+  background: var(--white);
+  border: 1px solid var(--light-grey);
+  border-radius: var(--radius);
+  padding: clamp(26px, 4vw, 42px);
+  box-shadow: var(--shadow-sm);
+}
+
+.form__heading h3 {
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+  margin-bottom: 6px;
+}
+
+.form__heading p {
+  font-size: 0.94rem;
+  color: #5c6675;
+  margin-bottom: 26px;
+}
+
+.form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__field--full {
+  grid-column: 1 / -1;
+}
+
+.form__field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.form__field label span {
+  color: #c0392b;
+}
+
+.form__field input,
+.form__field select,
+.form__field textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--light-grey);
+  border-radius: var(--radius-sm);
+  background: var(--off-white);
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form__field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.form__field input::placeholder,
+.form__field textarea::placeholder {
+  color: #98a1ae;
+}
+
+.form__field input:focus,
+.form__field select:focus,
+.form__field textarea:focus {
+  outline: none;
+  background: var(--white);
+  border-color: var(--royal);
+  box-shadow: 0 0 0 4px rgba(36, 91, 134, 0.12);
+}
+
+.form__field input[aria-invalid='true'],
+.form__field select[aria-invalid='true'],
+.form__field textarea[aria-invalid='true'] {
+  border-color: #d9534f;
+  background: #fdf6f6;
+}
+
+.form__error {
+  font-size: 0.8rem;
+  color: #c0392b;
+  margin-top: 6px;
+}
+
+.form__footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.form__email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--royal);
+  border-bottom: 1px dashed rgba(36, 91, 134, 0.5);
+  padding-bottom: 2px;
+  transition: color 0.3s ease;
+}
+
+.form__email-link:hover {
+  color: var(--gold);
+}
+
+.form__status {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(57, 138, 131, 0.1);
+  border-left: 4px solid var(--teal);
+  color: #2c6b66;
+  font-size: 0.9rem;
+}
+
+.form__disclaimer {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: #8b94a1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 980px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form__footer .btn {
+    width: 100%;
+  }
+
+  .form__email-link {
+    justify-content: center;
+  }
+}

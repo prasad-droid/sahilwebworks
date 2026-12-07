@@ -1,0 +1,48 @@
+/* ============================================================
+   Vision
+   ============================================================ */
+
+.vision__panel {
+  max-width: 860px;
+  margin-inline: auto;
+  padding: clamp(48px, 7vw, 88px) clamp(24px, 6vw, 80px);
+  background: var(--forest);
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.vision__panel .eyebrow {
+  color: var(--cotton-beige);
+}
+
+.vision__panel .eyebrow::before,
+.vision__panel .eyebrow::after {
+  background: var(--cotton-beige);
+}
+
+.vision__panel h2 {
+  margin-bottom: 0.4em;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  color: var(--off-white);
+}
+
+.vision__text {
+  margin: 0;
+  color: rgba(250, 248, 242, 0.85);
+  font-size: 1.02rem;
+}
+
+.vision__text + .vision__text {
+  margin-top: 16px;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 640px) {
+  .vision__panel {
+    padding: clamp(36px, 8vw, 56px) clamp(20px, 6vw, 40px);
+  }
+}

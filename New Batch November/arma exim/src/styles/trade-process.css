@@ -1,0 +1,151 @@
+.approach__track {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 26px;
+  position: relative;
+}
+
+/* Connecting line across the desktop timeline */
+.approach__track::before {
+  content: '';
+  position: absolute;
+  top: 47px;
+  left: 9%;
+  right: 9%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--teal));
+  opacity: 0.55;
+}
+
+.approach__step {
+  position: relative;
+  text-align: center;
+}
+
+.approach__marker {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 22px;
+  background: var(--white);
+  border: 2px solid var(--light-grey);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.approach__step:hover .approach__marker {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.approach__number {
+  position: absolute;
+  top: -10px;
+  right: -6px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold-soft);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--white);
+}
+
+.approach__icon {
+  color: var(--royal);
+}
+
+.approach__step h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.approach__step p {
+  font-size: 0.9rem;
+  color: #5c6675;
+  max-width: 220px;
+  margin-inline: auto;
+}
+
+/* ---------- Vertical timeline on mobile ---------- */
+@media (max-width: 900px) {
+  .approach__track {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-left: 12px;
+  }
+
+  .approach__track::before {
+    top: 10px;
+    bottom: 10px;
+    left: 59px;
+    right: auto;
+    width: 2px;
+    height: auto;
+    background: linear-gradient(180deg, var(--gold), var(--teal));
+  }
+
+  .approach__step {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    grid-template-areas:
+      'marker title'
+      'marker text';
+    column-gap: 26px;
+    text-align: left;
+    align-items: center;
+  }
+
+  .approach__marker {
+    grid-area: marker;
+    margin: 0;
+  }
+
+  .approach__step h3 {
+    grid-area: title;
+    align-self: end;
+    font-size: 1.16rem;
+  }
+
+  .approach__step p {
+    grid-area: text;
+    align-self: start;
+    max-width: none;
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .approach__track {
+    padding-left: 0;
+  }
+
+  .approach__track::before {
+    left: 47px;
+  }
+
+  .approach__step {
+    grid-template-columns: 72px 1fr;
+    column-gap: 18px;
+  }
+
+  .approach__marker {
+    width: 72px;
+    height: 72px;
+  }
+
+  .approach__number {
+    width: 28px;
+    height: 28px;
+    font-size: 0.68rem;
+    top: -8px;
+    right: -4px;
+  }
+}

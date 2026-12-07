@@ -1,0 +1,70 @@
+/* ============================================================
+   Sustainability
+   ============================================================ */
+
+.sustainability__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 76px);
+}
+
+.sustainability__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.sustainability__points {
+  display: grid;
+  gap: 20px;
+  margin-top: 6px;
+}
+
+.sustainability__point {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.sustainability__point-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border-radius: 13px;
+  background: var(--cotton-beige);
+  color: var(--forest);
+}
+
+.sustainability__point-title {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--charcoal);
+}
+
+.sustainability__point-text {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .sustainability__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sustainability__media {
+    max-width: 560px;
+  }
+}

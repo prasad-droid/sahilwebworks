@@ -1,0 +1,113 @@
+/* ============ Target audience ============ */
+.audience {
+  background: var(--color-cream);
+}
+
+.audience__header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 50px;
+}
+
+.audience__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.audience__card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(40, 86, 61, 0.09);
+  box-shadow: 0 16px 36px rgba(73, 53, 42, 0.1);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.audience__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 52px rgba(73, 53, 42, 0.18);
+}
+
+.audience__media {
+  position: relative;
+  aspect-ratio: 4 / 3.2;
+  overflow: hidden;
+}
+
+.audience__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.audience__card:hover .audience__media img {
+  transform: scale(1.09);
+}
+
+.audience__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(40, 86, 61, 0.42));
+}
+
+.audience__icon {
+  position: absolute;
+  left: 16px;
+  bottom: -20px;
+  z-index: 2;
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  background: var(--color-saffron);
+  color: var(--color-brown);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 26px rgba(73, 53, 42, 0.32);
+  border: 3px solid var(--color-cream);
+}
+
+.audience__body {
+  padding: 30px 20px 24px;
+}
+
+.audience__title {
+  font-family: var(--font-marathi);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-green);
+  margin: 0 0 9px;
+}
+
+.audience__desc {
+  font-family: var(--font-marathi);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--color-brown);
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 1024px) {
+  .audience__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  .audience__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+    gap: 34px;
+  }
+}

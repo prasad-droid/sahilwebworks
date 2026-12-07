@@ -1,0 +1,133 @@
+.about {
+  background:
+    radial-gradient(circle at 8% 20%, rgba(57, 138, 131, 0.07), transparent 32%),
+    radial-gradient(circle at 92% 80%, rgba(197, 161, 91, 0.08), transparent 36%),
+    var(--white);
+  overflow: hidden;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(36px, 6vw, 80px);
+  align-items: center;
+}
+
+/* ---------- Media ---------- */
+.about__media {
+  position: relative;
+}
+
+.about__media img {
+  width: 100%;
+  height: clamp(420px, 58vh, 620px);
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.about__media::before {
+  content: '';
+  position: absolute;
+  inset: auto -18px -18px auto;
+  width: 55%;
+  height: 55%;
+  border: 2px solid var(--gold);
+  border-radius: var(--radius);
+  z-index: -1;
+}
+
+.about__badge {
+  position: absolute;
+  left: -18px;
+  bottom: 32px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--navy);
+  color: var(--white);
+  padding: 16px 24px;
+  border-radius: 12px;
+  border-left: 4px solid var(--gold);
+  box-shadow: var(--shadow-md);
+  max-width: 260px;
+}
+
+.about__badge svg {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.about__badge p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.about__badge strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.06rem;
+  color: var(--gold-soft);
+}
+
+/* ---------- Body ---------- */
+.about__text {
+  display: grid;
+  gap: 16px;
+  color: #4a5563;
+  font-size: 1.02rem;
+  margin-bottom: 32px;
+}
+
+.about__highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 26px;
+  background: var(--off-white);
+  border: 1px solid var(--light-grey);
+  border-radius: var(--radius);
+  border-top: 3px solid var(--teal);
+}
+
+.about__highlight svg {
+  color: var(--teal);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.about__highlight h3 {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+  color: var(--navy);
+}
+
+.about__highlight p {
+  font-size: 0.92rem;
+  color: #5c6675;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__media img {
+    height: clamp(320px, 48vh, 460px);
+  }
+
+  .about__badge {
+    left: 16px;
+    bottom: -22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .about__badge {
+    right: 16px;
+    left: 16px;
+    max-width: none;
+    bottom: -26px;
+  }
+}

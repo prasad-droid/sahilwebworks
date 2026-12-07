@@ -1,0 +1,253 @@
+.products {
+  background: var(--ivory);
+}
+
+.products__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.product-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-card__media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--ivory-2);
+}
+
+.product-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.product-card:hover .product-card__media img {
+  transform: scale(1.06);
+}
+
+.product-card__body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.product-card__category {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.product-card__body h3 {
+  font-size: 1.55rem;
+}
+
+.product-card__body > p {
+  font-size: 0.95rem;
+}
+
+.product-card__specs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  background: var(--ivory);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+}
+
+.product-card__specs li {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 0.85rem;
+}
+
+.product-card__specs strong {
+  color: var(--navy);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.product-card__specs span {
+  color: var(--muted);
+  text-align: right;
+}
+
+.product-card__actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .products__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------- Modal --------------------------------- */
+
+.product-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 160;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(14, 31, 46, 0.66);
+  backdrop-filter: blur(6px);
+  animation: product-modal-fade 0.35s var(--ease);
+}
+
+@keyframes product-modal-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.product-modal__panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  width: min(920px, 100%);
+  max-height: min(640px, 90vh);
+  background: var(--white);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  animation: product-modal-in 0.45s var(--ease);
+}
+
+@keyframes product-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.product-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--ivory);
+  transition: transform 0.3s var(--ease);
+}
+
+.product-modal__close:hover {
+  transform: rotate(90deg);
+}
+
+.product-modal__media {
+  background: var(--ivory-2);
+  min-height: 280px;
+}
+
+.product-modal__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-modal__content {
+  padding: clamp(22px, 3vw, 34px);
+  overflow-y: auto;
+}
+
+.product-modal__content h3 {
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+
+.product-modal__content > p {
+  font-size: 0.94rem;
+  margin-bottom: 18px;
+}
+
+.product-modal__content h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 12px;
+}
+
+.product-modal__specs {
+  margin: 0 0 22px;
+  display: grid;
+  gap: 10px;
+}
+
+.product-modal__specs div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.88rem;
+  border-bottom: 1px dashed var(--line-strong);
+  padding-bottom: 8px;
+}
+
+.product-modal__specs dt {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.product-modal__specs dd {
+  color: var(--muted);
+  text-align: right;
+}
+
+@media (max-width: 820px) {
+  .product-modal__panel {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .product-modal__media {
+    min-height: 220px;
+  }
+}

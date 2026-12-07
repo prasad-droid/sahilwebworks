@@ -1,0 +1,133 @@
+.footer {
+  background: var(--color-green);
+  color: rgba(255, 248, 233, 0.88);
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding-bottom: 2.5rem;
+}
+
+.footer-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  background: var(--color-cream);
+  border-radius: 12px;
+  padding: 6px 10px;
+  margin-bottom: 1rem;
+}
+
+.footer-tagline {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--color-cream);
+  line-height: 1.5;
+}
+
+.footer-motto {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-saffron);
+}
+
+.footer-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: rgba(255, 248, 233, 0.72);
+}
+
+.footer-col h3 {
+  margin: 0 0 1rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.footer-col a {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  color: rgba(255, 248, 233, 0.82);
+  text-decoration: none;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: var(--color-saffron);
+}
+
+.footer-col svg {
+  flex: none;
+  margin-top: 0.2rem;
+  color: var(--color-saffron);
+}
+
+.footer-address span {
+  line-height: 1.55;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 248, 233, 0.18);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.1rem;
+  padding-bottom: 1.1rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(255, 248, 233, 0.72);
+}
+
+.footer-bottom-tag {
+  color: var(--color-saffron) !important;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom-inner {
+    justify-content: flex-start;
+  }
+}

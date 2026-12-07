@@ -1,0 +1,75 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo__mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform var(--transition), background-color var(--transition);
+}
+
+.logo:hover .logo__mark {
+  transform: rotate(18deg);
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo__name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.32rem;
+  letter-spacing: 0.04em;
+}
+
+.logo__tagline {
+  font-size: 0.6rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  margin-top: 4px;
+  opacity: 0.8;
+}
+
+/* Themes */
+.logo--light .logo__name {
+  color: var(--white);
+}
+
+.logo--light .logo__tagline {
+  color: var(--gold-soft);
+}
+
+.logo--dark .logo__name {
+  color: var(--navy);
+}
+
+.logo--dark .logo__tagline {
+  color: var(--teal);
+}
+
+@media (max-width: 420px) {
+  .logo__name {
+    font-size: 1.14rem;
+  }
+
+  .logo__tagline {
+    font-size: 0.54rem;
+    letter-spacing: 0.2em;
+  }
+
+  .logo__mark {
+    width: 38px;
+    height: 38px;
+  }
+}

@@ -1,0 +1,85 @@
+.why {
+  background: var(--white);
+}
+
+.why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.why__card {
+  position: relative;
+  padding: 36px 30px 34px;
+  background: var(--off-white);
+  border-radius: var(--radius);
+  border: 1px solid var(--light-grey);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition),
+    background-color var(--transition);
+}
+
+.why__card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold), var(--teal));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.why__card:hover {
+  transform: translateY(-8px);
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.why__card:hover::before {
+  transform: scaleX(1);
+}
+
+.why__icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: var(--navy);
+  color: var(--gold);
+  transition: transform var(--transition), background-color var(--transition);
+}
+
+.why__card:hover .why__icon {
+  transform: rotate(-8deg) scale(1.06);
+  background: var(--royal);
+}
+
+.why__card h3 {
+  font-size: 1.22rem;
+  margin-bottom: 10px;
+}
+
+.why__card p {
+  font-size: 0.95rem;
+  color: #5c6675;
+}
+
+@media (max-width: 1000px) {
+  .why__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 620px) {
+  .why__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why__card {
+    padding: 30px 26px;
+  }
+}

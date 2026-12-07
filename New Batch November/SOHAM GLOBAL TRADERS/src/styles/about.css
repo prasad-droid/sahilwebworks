@@ -1,0 +1,58 @@
+/* ============================================================
+   About
+   ============================================================ */
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 76px);
+}
+
+.about__media img {
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.about__copy h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+}
+
+.about__points {
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 32px;
+  display: grid;
+  gap: 13px;
+}
+
+.about__point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-weight: 500;
+  color: var(--charcoal);
+}
+
+.about__point svg {
+  color: var(--forest);
+  flex: none;
+  margin-top: 4px;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__media img {
+    max-width: 560px;
+  }
+}

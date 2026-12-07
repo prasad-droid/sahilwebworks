@@ -1,0 +1,219 @@
+/* ============ Order inquiry form ============ */
+.order-form {
+  background: var(--color-cream);
+  border: 1px solid rgba(40, 86, 61, 0.12);
+  border-radius: 26px;
+  padding: 34px 32px 30px;
+  box-shadow: 0 26px 56px rgba(73, 53, 42, 0.14);
+}
+
+.order-form__head {
+  margin-bottom: 24px;
+}
+
+.order-form__title {
+  font-family: var(--font-marathi);
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  font-weight: 700;
+  color: var(--color-green);
+  margin: 0 0 6px;
+}
+
+.order-form__subtitle {
+  font-size: 0.92rem;
+  color: var(--color-brown);
+  opacity: 0.85;
+  margin: 0;
+}
+
+.order-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-family: var(--font-marathi);
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--color-green);
+}
+
+.field__req {
+  color: var(--color-terracotta);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-brown);
+  background: #fff;
+  border: 1.5px solid rgba(40, 86, 61, 0.18);
+  border-radius: 13px;
+  padding: 13px 15px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  width: 100%;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.65;
+}
+
+.field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2328563D' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 42px;
+  cursor: pointer;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(73, 53, 42, 0.42);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-saffron);
+  box-shadow: 0 0 0 4px rgba(233, 162, 59, 0.22);
+  background: #fffefb;
+}
+
+.field--error input,
+.field--error select {
+  border-color: #c0392b;
+  background: #fff7f5;
+}
+
+.field--error input:focus,
+.field--error select:focus {
+  box-shadow: 0 0 0 4px rgba(192, 57, 43, 0.16);
+}
+
+.field__error {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-marathi);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #b03226;
+}
+
+.order-form__submit {
+  margin-top: 24px;
+  width: 100%;
+  justify-content: center;
+}
+
+.order-form__status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-top: 18px;
+  animation: statusIn 0.4s ease both;
+}
+
+@keyframes statusIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.order-form__status--ready {
+  background: rgba(113, 150, 90, 0.16);
+  border: 1px solid rgba(113, 150, 90, 0.4);
+  color: var(--color-green);
+}
+
+.order-form__status--ready > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--color-green);
+}
+
+.order-form__status strong {
+  display: block;
+  font-family: var(--font-marathi);
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.order-form__status p {
+  font-family: var(--font-marathi);
+  font-size: 0.85rem;
+  line-height: 1.65;
+  margin: 0 0 8px;
+  opacity: 0.9;
+}
+
+.order-form__retry {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-marathi);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-green);
+  background: #fff;
+  border: 1.5px solid rgba(40, 86, 61, 0.35);
+  padding: 8px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.order-form__retry:hover {
+  background: var(--color-green);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.order-form__note {
+  font-family: var(--font-marathi);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--color-brown);
+  opacity: 0.72;
+  margin: 16px 0 0;
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 760px) {
+  .order-form {
+    padding: 26px 20px 24px;
+    border-radius: 20px;
+  }
+  .order-form__grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}

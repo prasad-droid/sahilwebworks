@@ -4,15 +4,15 @@
    ========================================================================== */
 
 :root {
-  --forest: #173b2f;
-  --charcoal: #18201d;
-  --sand: #d8c7a3;
-  --cream: #f7f4ec;
-  --white: #fcfbf7;
-  --olive: #657153;
-  --gold: #b9975b;
-  --text: #202722;
-  --muted: #69716b;
+  --forest: #6B4C3B;
+  --charcoal: #2C2420;
+  --sand: #E8DDD0;
+  --cream: #F8F4EE;
+  --white: #FDFAF6;
+  --olive: #8C7B6B;
+  --gold: #C19A6B;
+  --text: #3B3330;
+  --muted: #7A716A;
 
   --font-heading: "Cormorant Garamond", "Playfair Display", Georgia, serif;
   --font-body: "Inter", "Manrope", system-ui, -apple-system, sans-serif;
@@ -20,9 +20,9 @@
   --max-width: 76rem;
   --nav-height: 4.75rem;
   --radius: 1.25rem;
-  --shadow-sm: 0 2px 10px rgba(24, 32, 29, 0.06);
-  --shadow-md: 0 12px 32px rgba(24, 32, 29, 0.1);
-  --shadow-lg: 0 24px 60px rgba(24, 32, 29, 0.16);
+  --shadow-sm: 0 2px 10px rgba(44, 36, 32, 0.06);
+  --shadow-md: 0 12px 32px rgba(44, 36, 32, 0.1);
+  --shadow-lg: 0 24px 60px rgba(44, 36, 32, 0.16);
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -192,7 +192,7 @@ section {
 }
 
 .btn-primary:hover {
-  background: #1f4a3d;
+  background: #7A5A47;
   box-shadow: var(--shadow-md);
 }
 
@@ -224,7 +224,7 @@ section {
 }
 
 .btn-gold:hover {
-  background: #a4864c;
+  background: #A88458;
   box-shadow: var(--shadow-md);
 }
 

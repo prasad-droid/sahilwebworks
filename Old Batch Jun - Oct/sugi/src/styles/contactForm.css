@@ -38,7 +38,7 @@
   font-size: 0.98rem;
   color: var(--charcoal);
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.28);
+  border: 1px solid rgba(140, 123, 107, 0.28);
   border-radius: 0.6rem;
   padding: 0.8rem 0.95rem;
   transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
@@ -66,7 +66,7 @@
 
 .contact-form__field input::placeholder,
 .contact-form__field textarea::placeholder {
-  color: rgba(101, 113, 83, 0.55);
+  color: rgba(140, 123, 107, 0.55);
 }
 
 .contact-form__actions {

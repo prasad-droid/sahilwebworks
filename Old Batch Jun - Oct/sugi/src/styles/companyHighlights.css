@@ -11,7 +11,7 @@
 
 .highlight-card {
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: 1.1rem;
   padding: 1.8rem 1.5rem;
   text-align: center;
@@ -31,7 +31,7 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: rgba(23, 59, 47, 0.07);
+  background: rgba(107, 76, 59, 0.07);
   color: var(--forest);
   font-size: 1.2rem;
   margin-bottom: 1rem;

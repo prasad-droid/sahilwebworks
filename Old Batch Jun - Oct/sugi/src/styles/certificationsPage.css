@@ -59,7 +59,7 @@
   flex: 0 0 clamp(240px, 30vw, 330px);
   margin-right: 1.5rem;
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: var(--radius);
   padding: 1.75rem 1.6rem;
   text-align: center;
@@ -69,7 +69,7 @@
 
 .certs-page__item:hover {
   transform: translateY(-4px);
-  border-color: rgba(101, 113, 83, 0.35);
+  border-color: rgba(140, 123, 107, 0.35);
   box-shadow: var(--shadow-md);
 }
 
@@ -86,9 +86,9 @@
   padding: 0.75rem;
   overflow: hidden;
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.22);
+  border: 1px solid rgba(140, 123, 107, 0.22);
   border-radius: 0.5rem;
-  box-shadow: 0 6px 18px rgba(24, 32, 29, 0.08);
+  box-shadow: 0 6px 18px rgba(44, 36, 32, 0.08);
 }
 
 .certs-page__sheet img {
@@ -137,7 +137,7 @@
 }
 
 .certs-page__download:hover {
-  background: #1f4a3d;
+  background: #7A5A47;
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
@@ -176,7 +176,7 @@
   display: flex;
   flex-direction: column;
   background: var(--cream);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: var(--radius);
   padding: clamp(1.75rem, 3.5vw, 2.6rem);
 }
@@ -192,7 +192,7 @@
   height: 3.25rem;
   margin-bottom: 1.25rem;
   border-radius: 50%;
-  background: rgba(185, 151, 91, 0.14);
+  background: rgba(193, 154, 107, 0.14);
   color: var(--gold);
 }
 
@@ -245,7 +245,7 @@
   width: 1.15rem;
   height: 1.15rem;
   border-radius: 50%;
-  background: rgba(23, 59, 47, 0.1);
+  background: rgba(107, 76, 59, 0.1);
   color: var(--forest);
 }
 
@@ -327,7 +327,7 @@
   transform: translateX(-50%);
   padding: 0.25rem 0.6rem;
   border-radius: 50px;
-  background: rgba(23, 59, 47, 0.9);
+  background: rgba(107, 76, 59, 0.9);
   color: var(--white);
   font-size: 0.7rem;
   white-space: nowrap;
@@ -371,7 +371,7 @@
   flex-wrap: wrap;
   gap: 0.75rem;
   padding: 0.85rem 1.1rem;
-  border-bottom: 1px solid rgba(101, 113, 83, 0.18);
+  border-bottom: 1px solid rgba(140, 123, 107, 0.18);
 }
 
 .cert-viewer__title {
@@ -390,7 +390,7 @@
 .cert-viewer__controls button {
   min-width: 2rem;
   padding: 0.35rem 0.6rem;
-  border: 1px solid rgba(101, 113, 83, 0.28);
+  border: 1px solid rgba(140, 123, 107, 0.28);
   border-radius: 0.4rem;
   background: var(--cream);
   color: var(--charcoal);
@@ -401,7 +401,7 @@
 }
 
 .cert-viewer__controls button:hover:not(:disabled) {
-  background: #e9e3d4;
+  background: #EAE1D6;
 }
 
 .cert-viewer__controls button:disabled {
@@ -448,7 +448,7 @@
   text-align: center;
   font-size: 0.78rem;
   color: var(--muted);
-  border-top: 1px solid rgba(101, 113, 83, 0.18);
+  border-top: 1px solid rgba(140, 123, 107, 0.18);
 }
 
 @media (max-width: 640px) {

@@ -20,7 +20,7 @@
   gap: 0.4rem;
   padding: 1.5rem 1.4rem;
   background: var(--cream);
-  border: 1px solid rgba(101, 113, 83, 0.14);
+  border: 1px solid rgba(140, 123, 107, 0.14);
   border-radius: 0.9rem;
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
     border-color 0.35s var(--ease);
@@ -91,7 +91,7 @@ a.contact-card:hover {
   gap: 0.55rem;
   padding: 0.6rem 1.3rem;
   border-radius: 50px;
-  border: 1px solid rgba(101, 113, 83, 0.25);
+  border: 1px solid rgba(140, 123, 107, 0.25);
   background: var(--white);
   font-size: 0.88rem;
   font-weight: 500;
@@ -132,7 +132,7 @@ a.contact-card:hover {
 
 .contact-body__formcard {
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: var(--radius);
   padding: clamp(1.3rem, 3vw, 2.2rem);
   box-shadow: var(--shadow-sm);
@@ -147,7 +147,7 @@ a.contact-card:hover {
 
 .contact-hours {
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: var(--radius);
   padding: 1.7rem 1.6rem;
   box-shadow: var(--shadow-sm);
@@ -171,7 +171,7 @@ a.contact-card:hover {
   justify-content: space-between;
   gap: 1rem;
   padding-bottom: 0.7rem;
-  border-bottom: 1px solid rgba(101, 113, 83, 0.12);
+  border-bottom: 1px solid rgba(140, 123, 107, 0.12);
   font-size: 0.95rem;
 }
 
@@ -195,7 +195,7 @@ a.contact-card:hover {
 .contact-map {
   border-radius: var(--radius);
   overflow: hidden;
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   aspect-ratio: 4 / 3;
   background: var(--white);
 }
@@ -284,9 +284,9 @@ a.contact-card:hover {
   /* Warm, light backdrop keeps this block clearly distinct from the dark
      charcoal footer that follows it. */
   background:
-    radial-gradient(circle at 18% 15%, rgba(185, 151, 91, 0.24), transparent 55%),
-    linear-gradient(120deg, #f7f3e8 0%, #ece2cd 55%, #f7f4ec 100%);
-  border-top: 1px solid rgba(185, 151, 91, 0.4);
+    radial-gradient(circle at 18% 15%, rgba(193, 154, 107, 0.24), transparent 55%),
+    linear-gradient(120deg, #F8F4EE 0%, #EBE2D7 55%, #F8F4EE 100%);
+  border-top: 1px solid rgba(193, 154, 107, 0.4);
   color: var(--charcoal);
   padding: clamp(3.5rem, 8vw, 5.5rem) 0;
 }

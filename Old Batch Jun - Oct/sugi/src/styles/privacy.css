@@ -20,7 +20,7 @@
   background: var(--cream);
   border-radius: var(--radius);
   padding: 1.5rem 1.4rem;
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
 }
 
 .privacy__toc h2 {
@@ -69,7 +69,7 @@
 .privacy__section {
   padding-bottom: 2rem;
   margin-bottom: 2rem;
-  border-bottom: 1px solid rgba(101, 113, 83, 0.14);
+  border-bottom: 1px solid rgba(140, 123, 107, 0.14);
   scroll-margin-top: 1.5rem;
 }
 

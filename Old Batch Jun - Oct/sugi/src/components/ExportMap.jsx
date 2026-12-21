@@ -64,8 +64,8 @@ export default function ExportMap() {
                 <stop offset="100%" stopColor="#0e1613" stopOpacity="1" />
               </radialGradient>
               <linearGradient id="arcStroke" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stopColor="#d8c7a3" stopOpacity="0.9" />
-                <stop offset="100%" stopColor="#b9975b" stopOpacity="0.35" />
+                <stop offset="0%" stopColor="#E8DDD0" stopOpacity="0.9" />
+                <stop offset="100%" stopColor="#C19A6B" stopOpacity="0.35" />
               </linearGradient>
             </defs>
 

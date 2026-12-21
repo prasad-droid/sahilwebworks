@@ -1,6 +1,6 @@
 .product-card {
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.18);
+  border: 1px solid rgba(140, 123, 107, 0.18);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
@@ -36,7 +36,7 @@
   position: absolute;
   top: 1rem;
   left: 1rem;
-  background: rgba(23, 59, 47, 0.92);
+  background: rgba(107, 76, 59, 0.92);
   color: var(--white);
   font-size: 0.68rem;
   font-weight: 600;
@@ -69,7 +69,7 @@
 
 .product-card__meta {
   margin-top: auto;
-  border-top: 1px solid rgba(101, 113, 83, 0.15);
+  border-top: 1px solid rgba(140, 123, 107, 0.15);
   padding-top: 1.1rem;
   margin-bottom: 1.4rem;
 }

@@ -61,7 +61,7 @@
   flex: 0 0 auto;
   padding: 1.1rem 1.6rem;
   background: var(--cream);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: 1rem;
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }

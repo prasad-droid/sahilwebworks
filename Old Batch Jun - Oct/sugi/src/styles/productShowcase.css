@@ -6,7 +6,7 @@
   display: flex;
   flex-direction: column;
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.18);
+  border: 1px solid rgba(140, 123, 107, 0.18);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
@@ -49,7 +49,7 @@
 
 .showcase-card__meta {
   margin-top: 0.5rem;
-  border-top: 1px solid rgba(101, 113, 83, 0.15);
+  border-top: 1px solid rgba(140, 123, 107, 0.15);
   padding-top: 0.85rem;
 }
 
@@ -97,13 +97,13 @@
 .showcase-card__spec-table {
   width: 100%;
   border-collapse: collapse;
-  border: 1px solid rgba(101, 113, 83, 0.3);
+  border: 1px solid rgba(140, 123, 107, 0.3);
   font-size: 0.88rem;
 }
 
 .showcase-card__spec-table th,
 .showcase-card__spec-table td {
-  border: 1px solid rgba(101, 113, 83, 0.24);
+  border: 1px solid rgba(140, 123, 107, 0.24);
   padding: 0.48rem 0.7rem;
   text-align: left;
   vertical-align: top;
@@ -112,7 +112,7 @@
 
 .showcase-card__spec-table th {
   width: 34%;
-  background: rgba(101, 113, 83, 0.07);
+  background: rgba(140, 123, 107, 0.07);
   color: var(--charcoal);
   font-weight: 600;
 }

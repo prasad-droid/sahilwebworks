@@ -8,7 +8,7 @@
 
 .articles__notice {
   background: var(--white);
-  border: 1px dashed rgba(101, 113, 83, 0.4);
+  border: 1px dashed rgba(140, 123, 107, 0.4);
   border-radius: var(--radius);
   padding: clamp(1.8rem, 4vw, 2.75rem);
   text-align: center;
@@ -62,7 +62,7 @@
   display: flex;
   flex-direction: column;
   background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(140, 123, 107, 0.16);
   border-radius: 0.9rem;
   padding: 1.5rem 1.4rem;
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);

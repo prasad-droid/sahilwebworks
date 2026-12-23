@@ -5,6 +5,14 @@
 .showcase-card {
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
+=======
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.18);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   height: 100%;
   overflow: hidden;
   background: #9E574E;
@@ -50,6 +58,10 @@
 
 .showcase-card__meta {
   margin-top: 0.5rem;
+<<<<<<< HEAD
+=======
+  border-top: 1px solid rgba(140, 123, 107, 0.15);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding-top: 0.85rem;
   border-top: 1px solid rgba(224, 219, 208, 0.35);
 }
@@ -98,12 +110,21 @@
 .showcase-card__spec-table {
   width: 100%;
   border-collapse: collapse;
+<<<<<<< HEAD
   border: 1px solid rgba(224, 219, 208, 0.35);
   font-size: 0.9rem;
+=======
+  border: 1px solid rgba(140, 123, 107, 0.3);
+  font-size: 0.88rem;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .showcase-card__spec-table th,
 .showcase-card__spec-table td {
+<<<<<<< HEAD
+=======
+  border: 1px solid rgba(140, 123, 107, 0.24);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: 0.48rem 0.7rem;
   border: 1px solid rgba(224, 219, 208, 0.35);
   text-align: left;
@@ -113,8 +134,13 @@
 
 .showcase-card__spec-table th {
   width: 34%;
+<<<<<<< HEAD
   background: rgba(224, 219, 208, 0.16);
   color: #E0DBD0;
+=======
+  background: rgba(140, 123, 107, 0.07);
+  color: var(--charcoal);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-weight: 600;
 }
 

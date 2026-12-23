@@ -59,7 +59,11 @@
   flex: 0 0 clamp(240px, 30vw, 330px);
   margin-right: 1.5rem;
   background: var(--white);
+<<<<<<< HEAD
   border: 1px solid rgba(202, 202, 202, 0.65);
+=======
+  border: 1px solid rgba(140, 123, 107, 0.16);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   border-radius: var(--radius);
   padding: 1.75rem 1.6rem;
   text-align: center;
@@ -69,7 +73,11 @@
 
 .certs-page__item:hover {
   transform: translateY(-4px);
+<<<<<<< HEAD
   border-color: rgba(158, 87, 78, 0.35);
+=======
+  border-color: rgba(140, 123, 107, 0.35);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   box-shadow: var(--shadow-md);
 }
 
@@ -86,9 +94,15 @@
   padding: 0.75rem;
   overflow: hidden;
   background: var(--white);
+<<<<<<< HEAD
   border: 1px solid rgba(158, 87, 78, 0.22);
   border-radius: 0.25rem;
   box-shadow: 0 6px 18px rgba(158, 87, 78, 0.08);
+=======
+  border: 1px solid rgba(140, 123, 107, 0.22);
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 18px rgba(44, 36, 32, 0.08);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .certs-page__sheet img {
@@ -137,7 +151,11 @@
 }
 
 .certs-page__download:hover {
+<<<<<<< HEAD
   background: #B86A60;
+=======
+  background: #7A5A47;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
@@ -176,7 +194,11 @@
   display: flex;
   flex-direction: column;
   background: var(--cream);
+<<<<<<< HEAD
   border: 1px solid rgba(202, 202, 202, 0.65);
+=======
+  border: 1px solid rgba(140, 123, 107, 0.16);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   border-radius: var(--radius);
   padding: clamp(1.75rem, 3.5vw, 2.6rem);
 }
@@ -192,7 +214,11 @@
   height: 3.25rem;
   margin-bottom: 1.25rem;
   border-radius: 50%;
+<<<<<<< HEAD
   background: rgba(158, 87, 78, 0.14);
+=======
+  background: rgba(193, 154, 107, 0.14);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   color: var(--gold);
 }
 
@@ -245,7 +271,11 @@
   width: 1.15rem;
   height: 1.15rem;
   border-radius: 50%;
+<<<<<<< HEAD
   background: rgba(158, 87, 78, 0.1);
+=======
+  background: rgba(107, 76, 59, 0.1);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   color: var(--forest);
 }
 
@@ -326,8 +356,13 @@
   bottom: 0.35rem;
   transform: translateX(-50%);
   padding: 0.25rem 0.6rem;
+<<<<<<< HEAD
   border-radius: 3px;
   background: rgba(158, 87, 78, 0.9);
+=======
+  border-radius: 50px;
+  background: rgba(107, 76, 59, 0.9);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   color: var(--white);
   font-size: 0.7rem;
   white-space: nowrap;
@@ -371,7 +406,11 @@
   flex-wrap: wrap;
   gap: 0.75rem;
   padding: 0.85rem 1.1rem;
+<<<<<<< HEAD
   border-bottom: 1px solid rgba(158, 87, 78, 0.18);
+=======
+  border-bottom: 1px solid rgba(140, 123, 107, 0.18);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .cert-viewer__title {
@@ -390,8 +429,13 @@
 .cert-viewer__controls button {
   min-width: 2rem;
   padding: 0.35rem 0.6rem;
+<<<<<<< HEAD
   border: 1px solid rgba(158, 87, 78, 0.28);
   border-radius: 0.25rem;
+=======
+  border: 1px solid rgba(140, 123, 107, 0.28);
+  border-radius: 0.4rem;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   background: var(--cream);
   color: var(--heading);
   font-size: 0.85rem;
@@ -401,7 +445,11 @@
 }
 
 .cert-viewer__controls button:hover:not(:disabled) {
+<<<<<<< HEAD
   background: #D6CFC2;
+=======
+  background: #EAE1D6;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .cert-viewer__controls button:disabled {
@@ -448,7 +496,11 @@
   text-align: center;
   font-size: 0.78rem;
   color: var(--muted);
+<<<<<<< HEAD
   border-top: 1px solid rgba(158, 87, 78, 0.18);
+=======
+  border-top: 1px solid rgba(140, 123, 107, 0.18);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 @media (max-width: 640px) {

@@ -52,8 +52,13 @@
 }
 
 .export-map__land {
+<<<<<<< HEAD
   fill: rgba(215, 231, 233, 0.92);
   stroke: rgba(158, 87, 78, 0.9);
+=======
+  fill: rgba(216, 199, 163, 0.92);
+  stroke: rgba(193, 154, 107, 0.9);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   stroke-width: 0.6;
   stroke-linejoin: round;
 }

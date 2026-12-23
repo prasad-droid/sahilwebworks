@@ -26,7 +26,11 @@
   gap: 1rem;
   padding-bottom: 1.5rem;
   margin-bottom: 1.75rem;
+<<<<<<< HEAD
   border-bottom: 1px solid rgba(158, 87, 78, 0.18);
+=======
+  border-bottom: 1px solid rgba(140, 123, 107, 0.18);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .adetail__back {
@@ -182,11 +186,19 @@
 
 .adetail__related {
   list-style: none;
+<<<<<<< HEAD
   border-top: 1px solid rgba(158, 87, 78, 0.16);
 }
 
 .adetail__related li {
   border-bottom: 1px solid rgba(158, 87, 78, 0.16);
+=======
+  border-top: 1px solid rgba(140, 123, 107, 0.16);
+}
+
+.adetail__related li {
+  border-bottom: 1px solid rgba(140, 123, 107, 0.16);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .adetail__related a {

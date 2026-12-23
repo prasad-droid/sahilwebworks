@@ -33,6 +33,17 @@
 .contact-form__field input,
 .contact-form__field select,
 .contact-form__field textarea {
+<<<<<<< HEAD
+=======
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  color: var(--charcoal);
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.28);
+  border-radius: 0.6rem;
+  padding: 0.8rem 0.95rem;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   width: 100%;
   padding: 0.8rem 0.95rem;
   font-family: var(--font-body);
@@ -65,7 +76,11 @@
 
 .contact-form__field input::placeholder,
 .contact-form__field textarea::placeholder {
+<<<<<<< HEAD
   color: rgba(102, 102, 102, 0.7);
+=======
+  color: rgba(140, 123, 107, 0.55);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .contact-form__actions {

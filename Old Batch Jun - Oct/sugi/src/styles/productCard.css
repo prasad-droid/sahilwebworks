@@ -1,4 +1,12 @@
 .product-card {
+<<<<<<< HEAD
+=======
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.18);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -37,8 +45,13 @@
   position: absolute;
   top: 1rem;
   left: 1rem;
+<<<<<<< HEAD
   background: rgba(158, 87, 78, 0.92);
   color: #E0DBD0;
+=======
+  background: rgba(107, 76, 59, 0.92);
+  color: var(--white);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -70,6 +83,11 @@
 
 .product-card__meta {
   margin-top: auto;
+<<<<<<< HEAD
+=======
+  border-top: 1px solid rgba(140, 123, 107, 0.15);
+  padding-top: 1.1rem;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   margin-bottom: 1.4rem;
   padding-top: 1.1rem;
   border-top: 1px solid rgba(224, 219, 208, 0.35);

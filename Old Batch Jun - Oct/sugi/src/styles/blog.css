@@ -80,7 +80,11 @@
 .blog__reader-backdrop {
   position: fixed;
   inset: 0;
+<<<<<<< HEAD
   background: rgba(158, 87, 78, 0.65);
+=======
+  background: rgba(44, 36, 32, 0.65);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   z-index: 60;
   display: flex;
   align-items: flex-start;

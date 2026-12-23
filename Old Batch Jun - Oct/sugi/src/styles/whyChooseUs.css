@@ -30,6 +30,13 @@
 }
 
 .why-card {
+<<<<<<< HEAD
+=======
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.16);
+  border-radius: 1.1rem;
+  padding: 1.7rem 1.4rem;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   position: relative;
   overflow: hidden;
   padding: 1.7rem 1.4rem;

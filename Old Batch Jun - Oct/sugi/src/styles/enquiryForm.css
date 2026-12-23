@@ -36,8 +36,13 @@
   width: 100%;
   padding: 0.85rem 1rem;
   background: var(--white);
+<<<<<<< HEAD
   border: 1px solid rgba(202, 202, 202, 0.8);
   border-radius: 3px;
+=======
+  border: 1.5px solid rgba(140, 123, 107, 0.28);
+  border-radius: 0.7rem;
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-family: var(--font-body);
   font-size: 1rem;
   color: var(--heading);

@@ -31,11 +31,19 @@
   inset: 0;
   background: linear-gradient(
       90deg,
+<<<<<<< HEAD
       rgba(158, 87, 78, 0.72) 0%,
       rgba(158, 87, 78, 0.45) 50%,
       rgba(158, 87, 78, 0.18) 100%
     ),
     linear-gradient(0deg, rgba(158, 87, 78, 0.5) 0%, rgba(158, 87, 78, 0) 45%);
+=======
+      rgba(44, 36, 32, 0.72) 0%,
+      rgba(44, 36, 32, 0.45) 50%,
+      rgba(107, 76, 59, 0.18) 100%
+    ),
+    linear-gradient(0deg, rgba(107, 76, 59, 0.5) 0%, rgba(107, 76, 59, 0) 45%);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .hero__content {
@@ -52,7 +60,11 @@
   letter-spacing: -0.015em;
   line-height: 1.05;
   margin-bottom: 1.4rem;
+<<<<<<< HEAD
   text-shadow: 0 2px 24px rgba(158, 87, 78, 0.55);
+=======
+  text-shadow: 0 2px 24px rgba(44, 36, 32, 0.55);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .hero__title em {
@@ -66,7 +78,11 @@
   max-width: 56ch;
   margin-bottom: 2.2rem;
   line-height: 1.75;
+<<<<<<< HEAD
   text-shadow: 0 1px 16px rgba(158, 87, 78, 0.45);
+=======
+  text-shadow: 0 1px 16px rgba(44, 36, 32, 0.45);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .hero__actions {
@@ -190,11 +206,19 @@
   .hero__overlay {
     background: linear-gradient(
         0deg,
+<<<<<<< HEAD
         rgba(158, 87, 78, 0.86) 0%,
         rgba(158, 87, 78, 0.55) 50%,
         rgba(158, 87, 78, 0.3) 100%
       ),
       linear-gradient(0deg, rgba(158, 87, 78, 0.35), rgba(158, 87, 78, 0.35));
+=======
+        rgba(44, 36, 32, 0.86) 0%,
+        rgba(44, 36, 32, 0.55) 50%,
+        rgba(107, 76, 59, 0.3) 100%
+      ),
+      linear-gradient(0deg, rgba(107, 76, 59, 0.35), rgba(107, 76, 59, 0.35));
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   }
   .hero__content {
     max-width: 100%;

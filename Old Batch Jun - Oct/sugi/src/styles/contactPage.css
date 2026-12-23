@@ -19,10 +19,18 @@
   flex-direction: column;
   gap: 0.4rem;
   padding: 1.5rem 1.4rem;
+<<<<<<< HEAD
   background: var(--white);
   border: 1px solid rgba(202, 202, 202, 0.65);
   border-radius: 0.25rem;
   transition: border-color 0.35s var(--ease), box-shadow 0.35s var(--ease);
+=======
+  background: var(--cream);
+  border: 1px solid rgba(140, 123, 107, 0.14);
+  border-radius: 0.9rem;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+    border-color 0.35s var(--ease);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 a.contact-card:hover {
@@ -88,8 +96,13 @@ a.contact-card:hover {
   align-items: center;
   gap: 0.55rem;
   padding: 0.6rem 1.3rem;
+<<<<<<< HEAD
   border-radius: 3px;
   border: 1px solid rgba(158, 87, 78, 0.25);
+=======
+  border-radius: 50px;
+  border: 1px solid rgba(140, 123, 107, 0.25);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   background: var(--white);
   font-size: 0.88rem;
   font-weight: 500;
@@ -129,6 +142,12 @@ a.contact-card:hover {
 }
 
 .contact-body__formcard {
+<<<<<<< HEAD
+=======
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.16);
+  border-radius: var(--radius);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: clamp(1.3rem, 3vw, 2.2rem);
   background: var(--white);
   border: 1px solid rgba(202, 202, 202, 0.65);
@@ -143,6 +162,12 @@ a.contact-card:hover {
 }
 
 .contact-hours {
+<<<<<<< HEAD
+=======
+  background: var(--white);
+  border: 1px solid rgba(140, 123, 107, 0.16);
+  border-radius: var(--radius);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: 1.7rem 1.6rem;
   background: var(--white);
   border: 1px solid rgba(202, 202, 202, 0.65);
@@ -167,7 +192,11 @@ a.contact-card:hover {
   justify-content: space-between;
   gap: 1rem;
   padding-bottom: 0.7rem;
+<<<<<<< HEAD
   border-bottom: 1px solid rgba(158, 87, 78, 0.12);
+=======
+  border-bottom: 1px solid rgba(140, 123, 107, 0.12);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-size: 0.95rem;
 }
 
@@ -191,7 +220,11 @@ a.contact-card:hover {
 .contact-map {
   border-radius: var(--radius);
   overflow: hidden;
+<<<<<<< HEAD
   border: 1px solid rgba(202, 202, 202, 0.65);
+=======
+  border: 1px solid rgba(140, 123, 107, 0.16);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   aspect-ratio: 4 / 3;
   background: var(--white);
 }
@@ -280,10 +313,17 @@ a.contact-card:hover {
   /* Warm, light backdrop keeps this block clearly distinct from the dark
      charcoal footer that follows it. */
   background:
+<<<<<<< HEAD
     radial-gradient(circle at 18% 15%, rgba(158, 87, 78, 0.24), transparent 55%),
     linear-gradient(120deg, #f9fbfb 0%, #e7f0f2 55%, #E0DBD0 100%);
   border-top: 1px solid rgba(158, 87, 78, 0.4);
   color: var(--heading);
+=======
+    radial-gradient(circle at 18% 15%, rgba(193, 154, 107, 0.24), transparent 55%),
+    linear-gradient(120deg, #F8F4EE 0%, #EBE2D7 55%, #F8F4EE 100%);
+  border-top: 1px solid rgba(193, 154, 107, 0.4);
+  color: var(--charcoal);
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: clamp(3.5rem, 8vw, 5.5rem) 0;
 }
 

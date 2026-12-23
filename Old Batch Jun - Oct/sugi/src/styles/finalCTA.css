@@ -19,8 +19,13 @@
   inset: 0;
   background: linear-gradient(
     0deg,
+<<<<<<< HEAD
     rgba(158, 87, 78, 0.9) 0%,
     rgba(158, 87, 78, 0.75) 100%
+=======
+    rgba(44, 36, 32, 0.9) 0%,
+    rgba(107, 76, 59, 0.75) 100%
+>>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   );
 }
 

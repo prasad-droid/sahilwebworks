@@ -28,44 +28,10 @@ const TESTIMONIALS = [
 ];
 
 const Testimonials = () => {
-  const [activeIndex, setActiveIndex] = useState(0);
   const [isMounted, setIsMounted] = useState(false);
-  const [touchStartX, setTouchStartX] = useState(0);
-  const [touchEndX, setTouchEndX] = useState(0);
   const sliderRef = useRef(null);
 
   useEffect(() => setIsMounted(true), []);
-
-  const next = useCallback(() => {
-    setActiveIndex((i) => (i + 1) % Math.max(TESTIMONIALS.length, 1));
-  }, []);
-
-  const prev = useCallback(() => {
-    setActiveIndex((i) => (i - 1 + Math.max(TESTIMONIALS.length, 1)) % Math.max(TESTIMONIALS.length, 1));
-  }, []);
-
-  useEffect(() => {
-    const handleTouchStart = (e) => setTouchStartX(e.touches[0].clientX);
-    const handleTouchEnd = (e) => {
-      setTouchEndX(e.changedTouches[0].clientX);
-      const diff = touchStartX - touchEndX;
-      if (Math.abs(diff) > 40) {
-        if (diff > 0) next();
-        else prev();
-      }
-    };
-    const el = sliderRef.current;
-    if (el) {
-      el.addEventListener('touchstart', handleTouchStart, { passive: true });
-      el.addEventListener('touchend', handleTouchEnd, { passive: true });
-    }
-    return () => {
-      if (el) {
-        el.removeEventListener('touchstart', handleTouchStart);
-        el.removeEventListener('touchend', handleTouchEnd);
-      }
-    };
-  }, [touchStartX, next, prev]);
 
   return (
     <section id="testimonials" className={`testimonials section section-white reveal${isMounted ? ' is-visible' : ''}`}>
@@ -95,7 +61,7 @@ const Testimonials = () => {
               </div>
             ) : (
               TESTIMONIALS.map((t, i) => (
-                <div key={t.id || i} className={`testimonial-card${i === activeIndex ? ' active' : ''}`}>
+                <div key={t.id || i} className={`testimonial-card${i === 0 ? ' active' : ''}`}>
                   {t.sample && <span className="testimonial-badge">Sample</span>}
                   {t.avatar ? (
                     <img src={t.avatar} alt={t.name} className="testimonial-avatar" />
@@ -123,5 +89,3 @@ const Testimonials = () => {
 };
 
 export default Testimonials;
-
-

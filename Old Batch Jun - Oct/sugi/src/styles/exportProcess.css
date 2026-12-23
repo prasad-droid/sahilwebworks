@@ -46,8 +46,8 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(184, 151, 91, 0.55),
-    rgba(184, 151, 91, 0.55),
+    rgba(158, 87, 78, 0.55),
+    rgba(158, 87, 78, 0.55),
     transparent
   );
 }
@@ -97,7 +97,7 @@
 .process__title {
   font-size: 1rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   margin-bottom: 0.35rem;
   line-height: 1.25;
 }

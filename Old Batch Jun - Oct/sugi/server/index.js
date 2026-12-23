@@ -56,16 +56,15 @@ const SEED = {
   settings: {
     siteName: "SUGI INTERNATIONAL PVT. LTD.",
     siteSub: "",
-    tagline: "Your Trusted & Reliable Agro Commodity Supply Chain Partner",
+    tagline: "Let’s Grow Together",
     contact: {
       phone: "+91 9405000111",
       whatsapp: "919405000111",
       email: "rohanparicharak111@gmail.com",
-      address:
-        "Flat No-B-13 Suvarna Park, LB S- No.18/1 Bavdhan K, Bavdhan, Haveli, Pune- 411021, Maharashtra",
+      address: "B-13 Suvarna Park, Bavdhan Khurd, Pune, Maharashtra- 411021, India.",
       city: "",
       country: "India",
-      hours: "Monday - Saturday · 9:00 AM - 6:00 PM (IST)",
+      hours: "Monday - Saturday | 9:00 AM - 6:00 PM (IST)",
     },
     social: {
       facebook: "",
@@ -302,10 +301,10 @@ app.post("/api/enquiries", (req, res) => {
     email: String(b.email).slice(0, 200),
     phone: String(b.phone).slice(0, 60),
     country: String(b.country || "").slice(0, 120),
-    commodity: String(b.commodity || "").slice(0, 200),
-    quantity: String(b.quantity || "").slice(0, 120),
-    packaging: String(b.packaging || "").slice(0, 200),
-    message: String(b.message || "").slice(0, 4000),
+    commodity: String(b.commodity || "").slice(0, 1000),
+    quantity: String(b.quantity || "").slice(0, 500),
+    packaging: String(b.packaging || "").slice(0, 1000),
+    message: String(b.message || "").slice(0, 8000),
     status: "new",
     date: new Date().toISOString(),
   };

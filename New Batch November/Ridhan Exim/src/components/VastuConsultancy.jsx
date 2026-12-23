@@ -1,56 +1,36 @@
-import { useState, useEffect } from 'react';
-import vastuInterior from '../assets/images/vastu-interior.jpg';
+import { ArrowRight } from 'lucide-react';
 import { getWhatsAppLink } from '../data/products';
-import '../styles/products.css';
+import { services } from '../data/products';
 import '../styles/services.css';
 
-const VASTU_SERVICES = [
-  'Vastu Consultancy for Homes',
-  'Vastu Consultancy for Businesses',
-  'Space Planning Guidance',
-  'Personalised Vastu Consultations',
-];
-
 const VastuConsultancy = () => {
-  const [isMounted, setIsMounted] = useState(false);
-  useEffect(() => setIsMounted(true), []);
+  const service = services.find((s) => s.id === 'vastu');
 
   return (
-    <section id="vastu-consultancy" className={`service-section section-dark reveal${isMounted ? ' is-visible' : ''}`}>
+    <section id="vastu-services" className="service-section section-dark reveal">
       <div className="container">
         <div className="service-layout">
-          <div className="service-content reveal">
-            <span className="eyebrow">Vastu Consultancy Services</span>
-            <h2>Create Spaces That Inspire Harmony.</h2>
-            <p>
-              Helping individuals, families, and businesses create balanced and harmonious spaces through expert Vastu
-              guidance across India and internationally.
-            </p>
-            <p style={{ marginBottom: '18px', fontSize: '1rem', opacity: 0.9 }}>
-              <strong>Sneha Bagade – Vastu Expert</strong>
-            </p>
-            <ul className="service-list">
-              {VASTU_SERVICES.map((item, i) => (
-                <li key={item} className="service-item reveal">
-                  <span className="service-bullet"></span>
-                  {item}
-                </li>
+          <div className="service-content">
+            <span className="eyebrow">Vastu Consultancy</span>
+            <h2>{service?.subtitle}</h2>
+            <p>{service?.desc}</p>
+            <div className="service-list">
+              {service?.features.map((f, i) => (
+                <div key={i} className="service-item">
+                  <div className="service-bullet"></div>
+                  {f}
+                </div>
               ))}
-            </ul>
+            </div>
             <div className="service-cta-group">
-              <a
-                href={getWhatsAppLink('Vastu Consultancy')}
-                className="btn btn-primary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Book a Consultation
+              <a href={service?.ctaLink} className="btn btn-white btn-lg" onClick={(e) => { e.preventDefault(); document.querySelector(service?.ctaLink)?.scrollIntoView({ behavior: 'smooth' }); }}>
+                {service?.cta} <ArrowRight size={20} />
               </a>
             </div>
           </div>
-          <div className="service-image reveal">
+          <div className="service-image">
             <div className="service-image-wrap">
-              <img src={vastuInterior} alt="Modern harmonious interior space" loading="lazy" />
+              <img src={service?.image} alt="Vastu consultancy interior" loading="lazy" />
             </div>
           </div>
         </div>
@@ -60,4 +40,3 @@ const VastuConsultancy = () => {
 };
 
 export default VastuConsultancy;
-

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import AboutSection from "./components/AboutSection";
@@ -24,7 +24,41 @@ import "./styles/contact.css";
 import "./styles/footer.css";
 
 const App = () => {
-  const [whatsappProduct, setWhatsAppProduct] = useState(null);
+  // Scroll-reveal: activate elements with the `.reveal` class as they enter view.
+  useEffect(() => {
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    const revealAll = () => {
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => el.classList.add("active"));
+    };
+
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      revealAll();
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    document.querySelectorAll(".reveal").forEach((el) => {
+      if (!el.classList.contains("active")) observer.observe(el);
+    });
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <>
@@ -36,7 +70,7 @@ const App = () => {
             "@type": "Organization",
             "name": "Symbio Exportss",
             "url": "https://symbioexportss.com",
-            "logo": "https://drive.google.com/uc?export=view&id=1sbAoj9IugOpAFm31OP7ZMmRhPwPXcSk4",
+            "logo": "https://symbioexportss.com/images/logo.svg",
             "description": "India-based export business specializing in dehydrated onion flakes, onion powder, garlic flakes, and garlic powder for international buyers.",
             "address": {
               "@type": "PostalAddress",
@@ -66,7 +100,7 @@ const App = () => {
       <TestimonialsSection />
       <ContactSection />
       <Footer />
-      <FloatingWhatsApp product={whatsappProduct} />
+      <FloatingWhatsApp />
     </>
   );
 };

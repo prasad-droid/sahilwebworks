@@ -64,11 +64,6 @@
   flex: 1;
 }
 
-.btn-sm {
-  padding: 11px 20px;
-  font-size: 0.88rem;
-}
-
 /* ---------- Shared service section (Vastu / MidBrain / Quantum) ---------- */
 
 .service-section {
@@ -80,14 +75,10 @@
 }
 
 .service-layout {
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 56px;
   align-items: center;
-}
-.service-content{
-  color: var(--emerald);
-  display: grid;
 }
 
 .service-content .eyebrow {
@@ -103,12 +94,11 @@
 .service-content h2 {
   font-size: clamp(2rem, 4vw, 2.9rem);
   margin-bottom: 18px;
-  color: var(--white);
 }
 
 .service-content p {
   font-size: 1.08rem;
-  color: var(--white);
+  color: var(--charcoal);
   line-height: 1.8;
   margin-bottom: 24px;
 }

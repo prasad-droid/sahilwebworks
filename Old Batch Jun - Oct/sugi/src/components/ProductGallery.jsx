@@ -12,11 +12,11 @@ function Placeholder({ label }) {
   return (
     <div className="product-gallery__placeholder" role="img" aria-label={`${label} — product image coming soon`}>
       <svg viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="12" fill="rgba(247,244,236,0.06)" />
-        <circle cx="32" cy="24" r="8" fill="none" stroke="#b9975b" strokeWidth="2" />
-        <path d="M28 32c1.5 7 3 11 4 13" fill="none" stroke="#d8c7a3" strokeWidth="2" strokeLinecap="round" />
-        <path d="M36 32c-1.5 7-3 11-4 13" fill="none" stroke="#d8c7a3" strokeWidth="2" strokeLinecap="round" />
-        <path d="M26 31c-2 3-3 5-3 7M38 31c2 3 3 5 3 7" fill="none" stroke="#b9975b" strokeWidth="1.5" strokeLinecap="round" />
+        <rect width="64" height="64" rx="12" fill="rgba(255, 255, 255, 0.06)" />
+        <circle cx="32" cy="24" r="8" fill="none" stroke="#0f97aa" strokeWidth="2" />
+        <path d="M28 32c1.5 7 3 11 4 13" fill="none" stroke="#d7e7e9" strokeWidth="2" strokeLinecap="round" />
+        <path d="M36 32c-1.5 7-3 11-4 13" fill="none" stroke="#d7e7e9" strokeWidth="2" strokeLinecap="round" />
+        <path d="M26 31c-2 3-3 5-3 7M38 31c2 3 3 5 3 7" fill="none" stroke="#0f97aa" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
       <span>Image coming soon</span>
     </div>

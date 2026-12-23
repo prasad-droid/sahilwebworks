@@ -19,6 +19,35 @@
   background-color: transparent;
 }
 
+/* Light text while the navbar sits over the dark hero image */
+.navbar.transparent .navbar-brand,
+.navbar.transparent .navbar-links a {
+  color: var(--white);
+}
+
+.navbar.transparent .navbar-tagline {
+  color: var(--golden-yellow);
+}
+
+.navbar.transparent .navbar-links a:hover,
+.navbar.transparent .navbar-links a.active {
+  color: var(--golden-yellow);
+}
+
+.navbar.transparent .navbar-cta {
+  background-color: var(--golden-yellow);
+  color: var(--deep-forest-green);
+}
+
+.navbar.transparent .navbar-cta:hover {
+  background-color: var(--white);
+  color: var(--deep-forest-green);
+}
+
+.navbar.transparent .navbar-hamburger {
+  color: var(--white);
+}
+
 .navbar-container {
   max-width: var(--max-width);
   margin: 0 auto;

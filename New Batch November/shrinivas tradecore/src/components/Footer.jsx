@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MessageCircle, Wheat } from 'lucide-react';
+import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react';
 import {
   COMPANY,
   FOOTER_LINKS,
@@ -14,8 +14,8 @@ export default function Footer() {
       <div className="container footer__top">
         <div className="footer__brand">
           <a className="footer__logo" href="#home" aria-label="SRINIVAS TRADECORE home">
-            <span aria-hidden="true">
-              <Wheat size={22} strokeWidth={1.6} />
+            <span className="footer__logo-mark" aria-hidden="true">
+              <img src="/images/logo.jpeg" alt="" className="footer__logo-img" width="42" height="42" />
             </span>
             <strong>SRINIVAS TRADECORE</strong>
           </a>

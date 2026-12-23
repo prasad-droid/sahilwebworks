@@ -5,17 +5,18 @@
 .showcase-card {
   display: flex;
   flex-direction: column;
-  background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.18);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
   height: 100%;
-  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+  overflow: hidden;
+  background: #9E574E;
+  border: 1px solid rgba(224, 219, 208, 0.25);
+  border-radius: var(--radius);
+  transition: transform 0.35s var(--ease), border-color 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
 }
 
 .showcase-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
+  border-color: rgba(224, 219, 208, 0.6);
   box-shadow: var(--shadow-md);
 }
 
@@ -35,7 +36,7 @@
 .showcase-card__name {
   font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 600;
-  color: var(--charcoal);
+  color: #E0DBD0;
   line-height: 1.2;
 }
 
@@ -43,14 +44,14 @@
   font-size: 0.7rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: rgba(224, 219, 208, 0.8);
   font-weight: 600;
 }
 
 .showcase-card__meta {
   margin-top: 0.5rem;
-  border-top: 1px solid rgba(101, 113, 83, 0.15);
   padding-top: 0.85rem;
+  border-top: 1px solid rgba(224, 219, 208, 0.35);
 }
 
 .showcase-card__meta > div {
@@ -62,13 +63,13 @@
 }
 
 .showcase-card__meta dt {
-  color: var(--muted);
+  color: rgba(224, 219, 208, 0.78);
   font-weight: 500;
   white-space: nowrap;
 }
 
 .showcase-card__meta dd {
-  color: var(--charcoal);
+  color: #E0DBD0;
   text-align: right;
   font-weight: 500;
 }
@@ -90,39 +91,39 @@
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: #E0DBD0;
   margin-bottom: 0.6rem;
 }
 
 .showcase-card__spec-table {
   width: 100%;
   border-collapse: collapse;
-  border: 1px solid rgba(101, 113, 83, 0.3);
-  font-size: 0.88rem;
+  border: 1px solid rgba(224, 219, 208, 0.35);
+  font-size: 0.9rem;
 }
 
 .showcase-card__spec-table th,
 .showcase-card__spec-table td {
-  border: 1px solid rgba(101, 113, 83, 0.24);
   padding: 0.48rem 0.7rem;
+  border: 1px solid rgba(224, 219, 208, 0.35);
   text-align: left;
   vertical-align: top;
-  line-height: 1.45;
+  line-height: 1.55;
 }
 
 .showcase-card__spec-table th {
   width: 34%;
-  background: rgba(101, 113, 83, 0.07);
-  color: var(--charcoal);
+  background: rgba(224, 219, 208, 0.16);
+  color: #E0DBD0;
   font-weight: 600;
 }
 
 .showcase-card__spec-table td {
-  color: var(--muted);
+  color: #E0DBD0;
 }
 
 .showcase-card__spec-table tbody tr:nth-child(even) td {
-  background: rgba(247, 244, 236, 0.6);
+  background: rgba(224, 219, 208, 0.1);
 }
 
 .showcase-card__actions {
@@ -162,7 +163,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--cream);
+  background: #E0DBD0;
 }
 
 .showcase-card--detail .showcase-card__media .product-gallery {
@@ -255,3 +256,24 @@
   }
 }
 
+
+/* Button contrast on copper rust product card */
+.showcase-card .btn-dark-outline {
+  border-color: #E0DBD0;
+  color: #E0DBD0;
+}
+
+.showcase-card .btn-dark-outline:hover {
+  background: #E0DBD0;
+  color: #9E574E;
+}
+
+.showcase-card .btn-primary {
+  background: #E0DBD0;
+  color: #9E574E;
+}
+
+.showcase-card .btn-primary:hover {
+  background: #f2eee6;
+  color: #9E574E;
+}

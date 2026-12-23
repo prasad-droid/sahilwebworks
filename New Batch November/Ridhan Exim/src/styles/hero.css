@@ -5,6 +5,9 @@
 .hero {
   position: relative;
   min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background-color: var(--off-white);
   overflow: hidden;
   padding-top: var(--header-height);
@@ -14,7 +17,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(rgba(36, 122, 88, 0.16), rgb(36,122,88)); 
+    radial-gradient(circle at 70% 20%, rgba(36, 122, 88, 0.16), transparent 50%),
+    radial-gradient(circle at 30% 80%, rgba(201, 164, 92, 0.12), transparent 50%);
   z-index: 0;
 }
 
@@ -22,7 +26,7 @@
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 56px;
   align-items: center;
   width: 100%;
@@ -31,6 +35,7 @@
 
 .hero-content {
   position: relative;
+  text-align: center;
 }
 
 .hero-kicker {
@@ -57,15 +62,15 @@
   line-height: 1.8;
   color: var(--charcoal);
   max-width: 100%;
-  margin-bottom: 30px;
+  margin: 0 auto 30px;
   opacity: 0.95;
 }
 
 .hero-actions {
   display: flex;
-  flex-direction: row;
   gap: 16px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .hero-scroll {

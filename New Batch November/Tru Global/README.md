@@ -42,6 +42,8 @@ Product grades, certifications, specifications, test results and guaranteed quan
 
 Local, optimized images are in `public/images/`. Each section and product uses a distinct photograph. The logo and favicon use `public/logo.png`.
 
+Product-specific photos for Jeera Powder, Onion Powder, Garlic Powder, Traditional Indian Spice Blends, Other Spices & Masala Products and Other Processed Food Ingredients were sourced from Wikimedia Commons under Creative Commons licenses. Attribution and license links are listed in `public/image-credits.html` and linked from the site footer.
+
 ## Contact form
 
 The inquiry form validates all fields client-side. Because no email/backend credentials are configured yet, a valid submission opens the visitor's email client with the complete inquiry pre-filled (and shows a WhatsApp alternative). No request is silently "sent".

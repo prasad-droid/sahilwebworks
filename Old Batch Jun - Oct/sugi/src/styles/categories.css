@@ -18,27 +18,26 @@
 }
 
 .categories__card {
-  border: 1px solid var(--cream);
-  border-radius: var(--radius);
   padding: 1.6rem;
   background: var(--white);
-  transition: border-color 0.2s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: var(--radius);
+  transition: border-color 0.2s var(--ease), box-shadow 0.25s var(--ease);
 }
 
 .categories__card:hover {
   border-color: var(--gold);
-  transform: translateY(-3px);
   box-shadow: var(--shadow-sm);
 }
 
 .categories__name {
   font-family: var(--font-heading);
   font-size: 1.35rem;
-  color: var(--forest);
+  color: var(--heading);
 }
 
 .categories__desc {
-  color: var(--muted);
-  line-height: 1.7;
   margin-top: 0.4rem;
+  color: var(--text);
+  line-height: 1.9;
 }

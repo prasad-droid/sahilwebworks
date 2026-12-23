@@ -188,6 +188,10 @@ ul {
   max-width: 640px;
 }
 
+.section-head--center .section-subtitle {
+  margin-inline: auto;
+}
+
 .section--forest .section-title,
 .section--forest h3 {
   color: var(--white);

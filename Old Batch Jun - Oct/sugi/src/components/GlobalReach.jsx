@@ -38,7 +38,7 @@ export default function GlobalReach() {
                   <path
                     d={`M400 260 Q${(400 + x) / 2} ${(260 + y) / 2 - 60} ${x} ${y}`}
                     fill="none"
-                    stroke="rgba(184,151,91,0.4)"
+                    stroke="rgba(15, 151, 170, 0.4)"
                     strokeWidth="1.6"
                     className="route-line"
                   />

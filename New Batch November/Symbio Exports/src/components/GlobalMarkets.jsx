@@ -2,13 +2,14 @@ import { countries } from "../data/countries";
 import "../styles/markets.css";
 
 const GlobalMarkets = () => {
-  const markerPositions = [
-    { name: "India", top: "52%", left: "72%", labelPos: { top: "48%", left: "68%" } },
-    { name: "UAE", top: "46%", left: "62%", labelPos: { top: "42%", left: "58%" } },
-    { name: "Brazil", top: "68%", left: "28%", labelPos: { top: "64%", left: "24%" } },
-    { name: "USA", top: "42%", left: "18%", labelPos: { top: "38%", left: "14%" } },
-    { name: "China", top: "38%", left: "78%", labelPos: { top: "34%", left: "82%" } },
-    { name: "Spain", top: "44%", left: "38%", labelPos: { top: "40%", left: "34%" } },
+  // Approximate equirectangular positions (percent of map width / height).
+  const markers = [
+    { name: "USA", top: "32%", left: "22.8%", labelTop: "26.5%", labelLeft: "18%" },
+    { name: "Brazil", top: "66%", left: "35.8%", labelTop: "71%", labelLeft: "30%" },
+    { name: "Spain", top: "31.5%", left: "48.9%", labelTop: "25.5%", labelLeft: "45%" },
+    { name: "UAE", top: "42.5%", left: "65%", labelTop: "47.5%", labelLeft: "59%" },
+    { name: "India", top: "44%", left: "71.7%", labelTop: "49.5%", labelLeft: "69%", highlight: true },
+    { name: "China", top: "35%", left: "79.2%", labelTop: "29.5%", labelLeft: "81%" },
   ];
 
   return (
@@ -26,7 +27,7 @@ const GlobalMarkets = () => {
           {countries.map((country, idx) => (
             <div
               key={country.code}
-              className={`market-card reveal delay-${idx % 3 + 1}`}
+              className={`market-card reveal delay-${(idx % 3) + 1}`}
             >
               <span className="market-flag">{country.flag}</span>
               <h3>{country.name}</h3>
@@ -35,23 +36,29 @@ const GlobalMarkets = () => {
           ))}
         </div>
         <div className="world-map">
-          <div className="map-placeholder">🗺️</div>
-          {markerPositions.map((marker, idx) => (
-            <>
-              <div
-                key={`${marker.name}-marker`}
-                className="map-marker"
+          <div className="world-map-bg" aria-hidden="true" />
+          <span className="map-legend">
+            <span className="legend-dot legend-source" /> Sourcing: India
+            <span className="legend-dot legend-target" /> Target markets
+          </span>
+          {markers.map((marker) => (
+            <div key={marker.name}>
+              <span
+                className={`map-marker ${
+                  marker.highlight ? "map-marker-source" : ""
+                }`}
                 style={{ top: marker.top, left: marker.left }}
                 title={marker.name}
               />
-              <div
-                key={`${marker.name}-label`}
-                className="map-label"
-                style={{ top: marker.labelPos.top, left: marker.labelPos.left }}
+              <span
+                className={`map-label ${
+                  marker.highlight ? "map-label-source" : ""
+                }`}
+                style={{ top: marker.labelTop, left: marker.labelLeft }}
               >
                 {marker.name}
-              </div>
-            </>
+              </span>
+            </div>
           ))}
         </div>
       </div>
@@ -60,4 +67,3 @@ const GlobalMarkets = () => {
 };
 
 export default GlobalMarkets;
-

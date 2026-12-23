@@ -1,7 +1,5 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
-import heroMain from '../assets/images/hero-main.jpg';
-import heroSecondary from '../assets/images/hero-secondary.jpg';
 import '../styles/hero.css';
 
 const HIGHLIGHTS = [
@@ -25,10 +23,9 @@ const Hero = () => {
 
   return (
     <section id="home" className={`hero${isMounted ? ' animate' : ''}`}>
-      {/* Subtle background decorative animation */}
       <div className="hero-bg"></div>
+
       <div className="container hero-container">
-        {/* Left: content */}
         <div className="hero-content reveal">
           <p className="hero-kicker" style={{ animationDelay: '0.12s' }}>
             Exporting Quality Indian Goods Worldwide
@@ -63,18 +60,16 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right: images */}
         <div className="hero-images reveal" style={{ animationDelay: '0.2s' }}>
           <div className="hero-image-wrap hero-image-main-wrap">
-            <img src={heroMain} alt="International shipping port with cargo containers and logistics" loading="eager" className="hero-image-main" />
+            <img src="https://images.unsplash.com/photo-1544834517-bcc627f623e0?q=80&w=1200&auto=format&fit=crop" alt="International shipping port with cargo containers and logistics" loading="eager" className="hero-image-main" />
           </div>
           <div className="hero-image-wrap hero-image-secondary-wrap">
-            <img src={heroSecondary} alt="Indian agricultural produce and fresh commodities" loading="lazy" className="hero-image-secondary" />
+            <img src="https://images.unsplash.com/photo-1582232688913-0e1a5c7ba5cb?q=80&w=800&auto=format&fit=crop" alt="Indian agricultural produce and fresh commodities" loading="lazy" className="hero-image-secondary" />
           </div>
         </div>
       </div>
 
-      {/* Business highlights */}
       <div className="highlights reveal">
         <div className="container">
           <div className="highlights-grid">
@@ -91,7 +86,6 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Decorative global trade network */}
       <div className="trade-network">
         <svg viewBox="0 0 1000 140" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>

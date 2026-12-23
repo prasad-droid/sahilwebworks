@@ -79,6 +79,7 @@ export default function AboutPage() {
               {range.groups.map((group, gi) => (
                 <div className="about-range__group reveal" key={`${group.title}-${gi}`}>
                   <h3 className="about-range__group-title">{group.title}</h3>
+                  <div className="about-range_splitter">
                   {(group.items || []).map((point, pi) => {
                     const { label, products } = splitPoint(point);
                     return (
@@ -97,6 +98,7 @@ export default function AboutPage() {
                       </div>
                     );
                   })}
+                   </div>
                 </div>
               ))}
             </div>

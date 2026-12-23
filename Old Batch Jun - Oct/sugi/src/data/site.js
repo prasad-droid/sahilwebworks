@@ -8,29 +8,28 @@
 export const COMPANY = "SUGI INTERNATIONAL PVT. LTD.";
 export const COMPANY_LONG = "Sugi International Pvt. Ltd.";
 
-export const TAGLINE = "Your Trusted & Reliable Agro Commodity Supply Chain Partner";
+export const TAGLINE = "Let\u2019s Grow Together";
 
-export const EMAIL = "rohanparicharak111@gmail.com";
-export const PHONE_DISPLAY = "+91 9405000111";
-export const PHONE_TEL = "+919405000111";
-export const WHATSAPP_TEL = "919405000111";
+export const EMAIL = "info@sugiinternational.com";
+export const PHONE_DISPLAY = "+91 7498703011";
+export const PHONE_TEL = "+917498703011";
+export const WHATSAPP_TEL = "917498703011";
 
 export const ADDRESS =
-  "Flat No-B-13 Suvarna Park, LB S- No.18/1 Bavdhan K, Bavdhan, Haveli, Pune- 411021, Maharashtra";
+  "B-13 Suvarna Park, Bavdhan Khurd, Pune, Maharashtra- 411021, India.";
 export const ADDRESS_PENDING = false;
 
 export const BUSINESS_HOURS = [
-  { days: "Monday - Saturday", time: "9:00 AM - 6:00 PM (IST)" },
+  { days: "Monday - Saturday", time: "9:00 AM \u2013 6:00 PM (IST)" },
   { days: "Sunday", time: "Closed" },
 ];
 
 export const SOCIAL_LINKS = [
-  // Placeholder profiles — point these at the real accounts when available.
-  { label: "LinkedIn", href: "https://www.linkedin.com/" },
-  { label: "Facebook", href: "https://www.facebook.com/" },
-  { label: "Instagram", href: "https://www.instagram.com/" },
-  { label: "X", href: "https://x.com/" },
-  { label: "YouTube", href: "https://www.youtube.com/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sugi-international-pvt-ltd-4558b8452/" },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596957213436" },
+  { label: "Instagram", href: "https://www.instagram.com/sugi.international/" },
+  { label: "X", href: "https://x.com/sugi_exim" },
+  { label: "YouTube", href: "https://www.youtube.com/@sugi_international" },
 ];
 
 export function waLink(msg) {

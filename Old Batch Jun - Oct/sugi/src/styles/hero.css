@@ -9,7 +9,7 @@
 }
 
 .hero__inner {
-  border-left: 2px solid rgba(184, 151, 91, 0.5);
+  border-left: 2px solid rgba(158, 87, 78, 0.5);
   padding-left: clamp(1.25rem, 3vw, 2.5rem);
 }
 
@@ -31,11 +31,11 @@
   inset: 0;
   background: linear-gradient(
       90deg,
-      rgba(24, 32, 29, 0.72) 0%,
-      rgba(24, 32, 29, 0.45) 50%,
-      rgba(23, 59, 47, 0.18) 100%
+      rgba(158, 87, 78, 0.72) 0%,
+      rgba(158, 87, 78, 0.45) 50%,
+      rgba(158, 87, 78, 0.18) 100%
     ),
-    linear-gradient(0deg, rgba(23, 59, 47, 0.5) 0%, rgba(23, 59, 47, 0) 45%);
+    linear-gradient(0deg, rgba(158, 87, 78, 0.5) 0%, rgba(158, 87, 78, 0) 45%);
 }
 
 .hero__content {
@@ -52,7 +52,7 @@
   letter-spacing: -0.015em;
   line-height: 1.05;
   margin-bottom: 1.4rem;
-  text-shadow: 0 2px 24px rgba(24, 32, 29, 0.55);
+  text-shadow: 0 2px 24px rgba(158, 87, 78, 0.55);
 }
 
 .hero__title em {
@@ -62,11 +62,11 @@
 
 .hero__text {
   font-size: clamp(1.02rem, 1.6vw, 1.2rem);
-  color: rgba(247, 244, 236, 0.95);
+  color: rgba(224, 219, 208, 0.95);
   max-width: 56ch;
   margin-bottom: 2.2rem;
   line-height: 1.75;
-  text-shadow: 0 1px 16px rgba(24, 32, 29, 0.45);
+  text-shadow: 0 1px 16px rgba(158, 87, 78, 0.45);
 }
 
 .hero__actions {
@@ -92,7 +92,7 @@
   height: 8px;
   border-radius: 50%;
   background: var(--gold);
-  box-shadow: 0 0 10px rgba(184, 151, 91, 0.8);
+  box-shadow: 0 0 10px rgba(158, 87, 78, 0.8);
 }
 
 .hero__sep {
@@ -190,11 +190,11 @@
   .hero__overlay {
     background: linear-gradient(
         0deg,
-        rgba(24, 32, 29, 0.86) 0%,
-        rgba(24, 32, 29, 0.55) 50%,
-        rgba(23, 59, 47, 0.3) 100%
+        rgba(158, 87, 78, 0.86) 0%,
+        rgba(158, 87, 78, 0.55) 50%,
+        rgba(158, 87, 78, 0.3) 100%
       ),
-      linear-gradient(0deg, rgba(23, 59, 47, 0.35), rgba(23, 59, 47, 0.35));
+      linear-gradient(0deg, rgba(158, 87, 78, 0.35), rgba(158, 87, 78, 0.35));
   }
   .hero__content {
     max-width: 100%;

@@ -18,7 +18,7 @@
   background: rgba(179, 69, 58, 0.08);
   border: 1px solid rgba(179, 69, 58, 0.35);
   padding: 0.85rem 1rem;
-  border-radius: 0.7rem;
+  border-radius: 0.25rem;
   margin-top: 1rem;
   font-size: 0.9rem;
 }
@@ -46,7 +46,7 @@
 .form-success__title {
   font-size: 1.8rem;
   margin-bottom: 0.6rem;
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .form-success__text {

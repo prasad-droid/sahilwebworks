@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X, MessageCircle } from 'lucide-react';
+import { Menu, X, MessageCircle, Phone, Mail, MapPin } from 'lucide-react';
 import { getWhatsAppLink } from '../data/products';
 import { WA_NUMBER_DISPLAY } from '../data/site';
 import '../styles/header.css';
@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { label: 'Contact Us', href: '#contact' },
 ];
 
-const scrollToSection = (href) => {
+const scrollToSection = (href, setOpen) => {
   const el = document.querySelector(href);
   if (el) {
     el.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -46,7 +46,7 @@ const Header = () => {
           className="logo"
           onClick={(e) => {
             e.preventDefault();
-            scrollToSection('#home');
+            scrollToSection('#home', setOpen);
           }}
           aria-label="Ridhan EXIM Pvt. Ltd. - Home"
         >
@@ -61,15 +61,15 @@ const Header = () => {
           </span>
         </a>
 
-        <nav className="nav-desktop" aria-label="Primary navigation">
+        <nav className="nav-desktop">
           <ul>
             {NAV_LINKS.map((link) => (
-              <li key={link.href}>
+              <li key={link.label}>
                 <a
                   href={link.href}
                   onClick={(e) => {
                     e.preventDefault();
-                    scrollToSection(link.href);
+                    scrollToSection(link.href, setOpen);
                   }}
                 >
                   {link.label}
@@ -81,37 +81,30 @@ const Header = () => {
 
         <div className="header-actions">
           <a
-            className="btn btn-gold btn-sm header-cta"
-            href={getWhatsAppLink('business inquiry')}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
+            className="btn btn-outline-light btn-lg"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('#contact', setOpen);
+            }}
           >
-            <MessageCircle size={16} />
             Get in Touch
           </a>
-          <button
-            className="nav-toggle"
-            onClick={() => setOpen((v) => !v)}
-            aria-label={open ? 'Close menu' : 'Open menu'}
-            aria-expanded={open}
-          >
-            {open ? <X size={26} /> : <Menu size={26} />}
+          <button className="nav-toggle" onClick={() => setOpen((o) => !o)} aria-label="Toggle menu">
+            {open ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
       </div>
 
-      <nav
-        className={`nav-mobile${open ? ' open' : ''}`}
-        aria-label="Mobile navigation"
-      >
+      <nav className={`nav-mobile${open ? ' open' : ''}`}>
         <ul>
           {NAV_LINKS.map((link) => (
-            <li key={link.href}>
+            <li key={link.label}>
               <a
                 href={link.href}
                 onClick={(e) => {
                   e.preventDefault();
-                  scrollToSection(link.href);
+                  scrollToSection(link.href, setOpen);
                 }}
               >
                 {link.label}
@@ -119,15 +112,11 @@ const Header = () => {
             </li>
           ))}
         </ul>
-        <a
-          className="btn btn-gold nav-mobile-cta"
-          href={getWhatsAppLink('business inquiry')}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <MessageCircle size={16} />
-          Get in Touch
-        </a>
+        <div className="nav-mobile-cta">
+          <a href={getWhatsAppLink('General Business Enquiry')} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">
+            <MessageCircle size={20} /> WhatsApp Us
+          </a>
+        </div>
       </nav>
     </header>
   );

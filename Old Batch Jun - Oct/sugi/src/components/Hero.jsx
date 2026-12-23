@@ -56,7 +56,7 @@ export default function Hero() {
           <path
             d="M20 160 C 120 60, 240 190, 380 40"
             fill="none"
-            stroke="rgba(184,151,91,0.35)"
+            stroke="rgba(15, 151, 170, 0.35)"
             strokeWidth="1.5"
             className="route-line"
           />

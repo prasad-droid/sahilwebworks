@@ -1,8 +1,8 @@
 .market-strip {
   position: relative;
   background: var(--charcoal);
-  border-top: 1px solid rgba(184, 151, 91, 0.18);
-  border-bottom: 1px solid rgba(184, 151, 91, 0.18);
+  border-top: 1px solid rgba(158, 87, 78, 0.18);
+  border-bottom: 1px solid rgba(158, 87, 78, 0.18);
   padding: 2.2rem 0;
   overflow: hidden;
 }
@@ -17,7 +17,7 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(184, 151, 91, 0.5),
+    rgba(158, 87, 78, 0.5),
     transparent
   );
 }
@@ -51,7 +51,7 @@
   font-size: clamp(1.1rem, 2vw, 1.4rem);
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: rgba(247, 244, 236, 0.92);
+  color: rgba(224, 219, 208, 0.92);
 }
 
 .market-strip__dot {

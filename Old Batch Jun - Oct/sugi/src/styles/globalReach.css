@@ -10,7 +10,7 @@
   position: absolute;
   inset: 0;
   background-image: radial-gradient(
-      rgba(184, 151, 91, 0.06) 1px,
+      rgba(158, 87, 78, 0.06) 1px,
       transparent 1px
     );
   background-size: 26px 26px;
@@ -33,7 +33,7 @@
 }
 
 .global-reach__head .section-sub {
-  color: rgba(247, 244, 236, 0.75);
+  color: rgba(224, 219, 208, 0.75);
   margin: 1.1rem auto 0;
 }
 
@@ -51,7 +51,7 @@
 
 .ring {
   fill: none;
-  stroke: rgba(216, 199, 163, 0.14);
+  stroke: rgba(215, 231, 233, 0.14);
   stroke-width: 1.2;
 }
 
@@ -59,10 +59,10 @@
   stroke-dasharray: 3 6;
 }
 .ring--inner {
-  stroke: rgba(184, 151, 91, 0.16);
+  stroke: rgba(158, 87, 78, 0.16);
 }
 .ring--core {
-  stroke: rgba(184, 151, 91, 0.22);
+  stroke: rgba(158, 87, 78, 0.22);
 }
 
 .node {
@@ -70,7 +70,7 @@
 }
 
 .node.glow {
-  filter: drop-shadow(0 0 8px rgba(184, 151, 91, 0.7));
+  filter: drop-shadow(0 0 8px rgba(158, 87, 78, 0.7));
 }
 
 .node.origin {
@@ -116,10 +116,10 @@
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  background: rgba(23, 59, 47, 0.85);
-  border: 1px solid rgba(184, 151, 91, 0.35);
+  background: rgba(158, 87, 78, 0.85);
+  border: 1px solid rgba(158, 87, 78, 0.35);
   padding: 0.4rem 0.85rem;
-  border-radius: 50px;
+  border-radius: 3px;
   backdrop-filter: blur(4px);
   white-space: nowrap;
 }
@@ -129,7 +129,7 @@
   height: 7px;
   border-radius: 50%;
   background: var(--gold);
-  box-shadow: 0 0 8px rgba(184, 151, 91, 0.8);
+  box-shadow: 0 0 8px rgba(158, 87, 78, 0.8);
 }
 
 .global-reach__label-text {

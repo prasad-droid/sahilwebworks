@@ -2,22 +2,23 @@
   "settings": {
     "siteName": "SUGI INTERNATIONAL PVT. LTD.",
     "siteSub": "",
-    "tagline": "Your Trusted & Reliable Agro Commodity Supply Chain Partner",
+    "tagline": "Let’s Grow Together",
     "contact": {
-      "phone": "+91 9405000111",
-      "whatsapp": "919405000111",
-      "email": "rohanparicharak111@gmail.com",
-      "address": "Flat No-B-13 Suvarna Park, LB S- No.18/1 Bavdhan K, Bavdhan, Haveli, Pune- 411021, Maharashtra",
+      "phone": "+91 7498703011",
+      "whatsapp": "917498703011",
+      "email": "info@sugiinternational.com",
+      "address": "B-13 Suvarna Park, Bavdhan Khurd, Pune, Maharashtra- 411021, India.",
       "city": "",
       "country": "India",
-      "hours": "Monday - Saturday · 9:00 AM - 6:00 PM (IST)"
+      "hours": "Monday - Saturday | 9:00 AM - 6:00 PM (IST)"
     },
     "social": {
-      "facebook": "",
-      "instagram": "",
-      "linkedin": "",
-      "youtube": "",
-      "twitter": ""
+      "facebook": "https://www.facebook.com/profile.php?id=61596957213436",
+      "instagram": "https://www.instagram.com/sugi.international/",
+      "linkedin": "https://www.linkedin.com/in/sugi-international-pvt-ltd-4558b8452/",
+      "youtube": "https://www.youtube.com/@sugi_international",
+      "twitter": "https://x.com/sugi_exim",
+      "x": "https://x.com/sugi_exim"
     },
     "whatsappIntro": "Hello SUGI INTERNATIONAL PVT. LTD., I would like to discuss an agro commodity requirement.",
     "seo": {

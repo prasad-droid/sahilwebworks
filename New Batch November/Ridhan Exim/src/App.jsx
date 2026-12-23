@@ -5,7 +5,10 @@ import About from './components/About';
 import AgriculturalProducts from './components/AgriculturalProducts';
 import NonAgriculturalProducts from './components/NonAgriculturalProducts';
 import VastuConsultancy from './components/VastuConsultancy';
+import MidBrainActivation from './components/MidBrainActivation';
+import QuantumSpeedReading from './components/QuantumSpeedReading';
 import WhyChooseUs from './components/WhyChooseUs';
+import GlobalReach from './components/GlobalReach';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -56,7 +59,10 @@ function App() {
       <AgriculturalProducts />
       <NonAgriculturalProducts />
       <VastuConsultancy />
+      <MidBrainActivation />
+      <QuantumSpeedReading />
       <WhyChooseUs />
+      <GlobalReach />
       <Testimonials />
       <Contact />
       <Footer />

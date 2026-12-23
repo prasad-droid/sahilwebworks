@@ -1,3 +1,4 @@
+import { useState } from "react";
 import ProductCard from "./ProductCard";
 import ProductDetailsModal from "./ProductDetailsModal";
 import { products } from "../data/products";

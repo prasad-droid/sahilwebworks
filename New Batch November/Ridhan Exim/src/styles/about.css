@@ -2,7 +2,9 @@
    Ridhan EXIM — About Component Styles
    ============================================================ */
 
-.about-content {
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 56px;
   align-items: center;
 }
@@ -13,7 +15,6 @@
 }
 
 .about-story p {
-  text-align: center;
   font-size: 1.06rem;
   color: var(--charcoal);
   line-height: 1.85;
@@ -26,8 +27,6 @@
 
 .about-mission {
   display: flex;
-  justify-content: center;
-  flex-direction: column;
   align-items: center;
   gap: 10px;
   margin: 26px 0 14px;
@@ -49,15 +48,13 @@
   letter-spacing: 0.03em;
 }
 
-.feature-row {
+.about-features {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 22px;
   margin-top: 30px;
 }
-.feature-row {
-  display: flex;
-}
+
 .feature-item {
   background: var(--off-white);
   padding: 22px;
@@ -146,8 +143,6 @@
   height: 36px;
   border-radius: 50%;
   background: var(--gold);
-  display: flex;
-  justify-content: center;
   color: #17352a;
   font-weight: 800;
   font-size: 1.05rem;

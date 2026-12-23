@@ -68,14 +68,22 @@ export default function QuotePage() {
                   <a href={`mailto:${email}`}>{email}</a>
                 </li>
               </ul>
-              {contact.hours && (
-                <dl className="quote-form__hours">
-                  <div>
-                    <dt>Business hours</dt>
-                    <dd>{contact.hours}</dd>
-                  </div>
-                </dl>
-              )}
+              {contact.hours && (() => {
+                const parts = String(contact.hours).split("|").map((s) => s.trim()).filter(Boolean);
+                const days = parts[0] || contact.hours;
+                const time = parts[1] || "";
+                return (
+                  <dl className="quote-form__hours">
+                    <div>
+                      <dt>Business hours</dt>
+                      <dd>
+                        <span style={{ display: "block" }}>{days}</span>
+                        {time && <span style={{ display: "block" }}>{time}</span>}
+                      </dd>
+                    </div>
+                  </dl>
+                );
+              })()}
             </div>
           </aside>
         </div>

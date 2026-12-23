@@ -5,19 +5,16 @@
 .quote-cta {
   position: relative;
   overflow: hidden;
-  padding: clamp(3.5rem, 7vw, 6rem) 0;
+  padding: clamp(3.5rem, 6vw, 5rem) 0;
   color: var(--white);
-  background: radial-gradient(circle at 20% 20%, #1f4a3d 0%, var(--charcoal) 70%);
+  background: linear-gradient(120deg, var(--charcoal) 0%, #084c55 100%);
 }
 
 .quote-cta::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(216, 199, 163, 0.13) 1px, transparent 1px);
-  background-size: 24px 24px;
-  mask-image: radial-gradient(circle at center, #000 35%, transparent 78%);
-  -webkit-mask-image: radial-gradient(circle at center, #000 35%, transparent 78%);
+  background: linear-gradient(90deg, rgba(158, 87, 78, 0.14), transparent 65%);
 }
 
 .quote-cta__inner {
@@ -34,17 +31,18 @@
 }
 
 .quote-cta__title {
-  color: var(--white);
-  font-size: clamp(1.8rem, 4vw, 2.85rem);
-  font-weight: 600;
-  line-height: 1.15;
   margin-bottom: 1rem;
+  color: var(--white);
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
 }
 
 .quote-cta__text {
-  color: rgba(247, 244, 236, 0.82);
-  font-size: 1.05rem;
-  line-height: 1.78;
+  color: rgba(224, 219, 208, 0.82);
+  font-size: 1rem;
+  line-height: 1.9;
 }
 
 .quote-cta__actions {
@@ -55,7 +53,6 @@
 
 .quote-cta__actions .btn {
   white-space: nowrap;
-  padding: 0.95rem 1.7rem;
 }
 
 @media (max-width: 860px) {

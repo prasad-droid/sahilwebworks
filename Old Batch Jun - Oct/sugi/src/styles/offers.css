@@ -18,12 +18,12 @@
 }
 
 .offers__card {
-  background: var(--cream);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: var(--radius);
 }
 
 .offers__media {
@@ -49,7 +49,7 @@
 .offers__title {
   font-family: var(--font-heading);
   font-size: 1.5rem;
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .offers__text {

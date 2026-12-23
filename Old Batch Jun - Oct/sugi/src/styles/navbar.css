@@ -9,7 +9,7 @@
 }
 
 .navbar--scrolled {
-  background-color: rgba(247, 244, 236, 0.86);
+  background-color: rgba(224, 219, 208, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   box-shadow: var(--shadow-sm);
@@ -31,7 +31,7 @@
 }
 
 .navbar--scrolled .navbar__brand {
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .navbar__brand-name {
@@ -65,7 +65,7 @@
 }
 
 .navbar--scrolled .navbar__link {
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .navbar__link::after {

@@ -1,64 +1,57 @@
-import { categoryImageMap } from '../data/categories';
-import { useEffect, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
+import { COMPANY } from '../data/site';
 import '../styles/categories.css';
 
 const CATEGORIES = [
   {
-    id: 'agricultural-exports',
+    id: 1,
     title: 'Agricultural Exports',
-    description: 'Premium-quality Indian agricultural products supplied to international markets.',
-    scrollTo: '#agricultural-products',
+    desc: 'Premium-quality Indian agricultural products supplied to international markets.',
+    image: 'https://images.unsplash.com/photo-1623523014641-4c9d99794c3a?q=80&w=800&auto=format&fit=crop',
+    link: '#agricultural-products',
   },
   {
-    id: 'non-agricultural-exports',
+    id: 2,
     title: 'Non-Agricultural Exports',
-    description: 'Garments, children’s clothing, toys, lifestyle products, and customized sourcing.',
-    scrollTo: '#non-agricultural-products',
+    desc: 'Garments, children’s clothing, toys, lifestyle products, and customized sourcing.',
+    image: 'https://images.unsplash.com/photo-1523381294811-90aa1424885c?q=80&w=800&auto=format&fit=crop',
+    link: '#non-agricultural-products',
   },
   {
-    id: 'professional-services',
+    id: 3,
     title: 'Professional Services',
-    description: 'Vastu Consultancy, Mid-Brain Activation Sessions, and Quantum Speed Reading.',
-    scrollTo: '#services',
+    desc: 'Vastu Consultancy, Mid-Brain Activation Sessions, and Quantum Speed Reading.',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop',
+    link: '#services',
   },
 ];
 
-const scrollToSection = (href) => {
-  const el = document.querySelector(href);
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-};
-
 const BusinessCategories = () => {
-  const [isMounted, setIsMounted] = useState(false);
-  useEffect(() => setIsMounted(true), []);
-
   return (
-    <section id="business-categories" className={`categories section section-alt reveal${isMounted ? ' is-visible' : ''}`}>
+    <section id="categories" className="section section-alt reveal">
       <div className="container">
         <div className="section-header">
           <span className="eyebrow">Our Business Categories</span>
-          <h2>Categorised for Every Global Need</h2>
-          <p>Three focused lines of business, each handled with the same commitment to quality and reliability.</p>
+          <h2>Explore Our Trading Categories</h2>
+          <p>From Indian farms to global markets — discover our diverse export portfolio.</p>
         </div>
+
         <div className="categories-grid">
           {CATEGORIES.map((cat) => (
-            <article key={cat.id} className="category-card reveal" style={{ animationDelay: `${0.15 + CATEGORIES.indexOf(cat) * 0.1}s` }}>
+            <div key={cat.id} className="category-card reveal">
               <div className="category-image">
-                <img
-                  src={categoryImageMap[cat.id] || categoryImageMap.default}
-                  alt={cat.title}
-                  loading="lazy"
-                />
+                <img src={cat.image} alt={cat.title} loading="lazy" />
                 <div className="category-overlay" />
               </div>
               <div className="category-body">
                 <h3>{cat.title}</h3>
-                <p>{cat.description}</p>
-                <a href={cat.scrollTo} className="category-link" onClick={(e) => { e.preventDefault(); scrollToSection(cat.scrollTo); }}>
-                  Explore More <span>→</span>
+                <p>{cat.desc}</p>
+                <a href={cat.link} className="category-link" onClick={(e) => { e.preventDefault(); document.querySelector(cat.link)?.scrollIntoView({ behavior: 'smooth' }); }}>
+                  Explore More <ArrowRight size={18} />
+                  <span>→</span>
                 </a>
               </div>
-            </article>
+            </div>
           ))}
         </div>
       </div>
@@ -67,5 +60,3 @@ const BusinessCategories = () => {
 };
 
 export default BusinessCategories;
-
-

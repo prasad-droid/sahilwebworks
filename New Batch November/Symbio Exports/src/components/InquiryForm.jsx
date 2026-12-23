@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Send } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 import "../styles/contact.css";
 
 const productOptions = [
@@ -62,34 +63,39 @@ const InquiryForm = ({ onSubmit }) => {
     setSubmitStatus(null);
 
     try {
+      const backendUrl = import.meta.env.VITE_FORM_BACKEND_URL;
+
       if (onSubmit) {
         await onSubmit(formData);
+        setSubmitStatus("success");
+      } else if (backendUrl) {
+        const response = await fetch(backendUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData),
+        });
+        if (!response.ok) throw new Error("Submission failed");
+        setSubmitStatus("success");
       } else {
-        const backendUrl = import.meta.env.VITE_FORM_BACKEND_URL;
-        if (backendUrl) {
-          const response = await fetch(backendUrl, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(formData),
-          });
-          if (!response.ok) throw new Error("Submission failed");
-        } else {
-          // Fallback: open mailto link
-          const subject = encodeURIComponent(
-            `Export Inquiry: ${formData.product} - ${formData.companyName}`
-          );
-          const body = encodeURIComponent(
-            `Name: ${formData.fullName}\nCompany: ${formData.companyName}\nEmail: ${formData.email}\nCountry: ${formData.country}\nPhone: ${formData.phone}\nProduct: ${formData.product}\nQuantity: ${formData.quantity}\nPackaging: ${formData.packaging}\nMessage: ${formData.message}`
-          );
-          window.location.href = `mailto:symbioexportss@gmail.com?subject=${subject}&body=${body}`;
-        }
+        // No backend configured: open a pre-filled email draft. This is not a
+        // confirmed submission, so we show a "send the email" state — never a
+        // fake success message.
+        const subject = encodeURIComponent(
+          `Export Inquiry: ${formData.product} - ${formData.companyName}`
+        );
+        const body = encodeURIComponent(
+          `Name: ${formData.fullName}\nCompany: ${formData.companyName}\nEmail: ${formData.email}\nCountry: ${formData.country}\nPhone: ${formData.phone}\nProduct: ${formData.product}\nQuantity: ${formData.quantity}\nPackaging: ${formData.packaging}\nMessage: ${formData.message}`
+        );
+        window.location.href = `mailto:symbioexportss@gmail.com?subject=${subject}&body=${body}`;
+        setSubmitStatus("manual");
+        return;
       }
-      setSubmitStatus("success");
+
       setFormData({
         fullName: "", companyName: "", email: "", country: "", phone: "",
         product: "", quantity: "", packaging: "", message: "",
       });
-    } catch (err) {
+    } catch {
       setSubmitStatus("error");
     } finally {
       setIsSubmitting(false);
@@ -118,9 +124,57 @@ const InquiryForm = ({ onSubmit }) => {
     );
   }
 
+  if (submitStatus === "manual") {
+    const waText = encodeURIComponent(
+      `Hello Symbio Exportss, I am interested in ${
+        formData.product || "your dehydrated onion and garlic products"
+      }. Quantity: ${
+        formData.quantity || "to be discussed"
+      }. Please share your export quotation.`
+    );
+    return (
+      <div className="form-success form-manual">
+        <div className="form-success-icon">
+          <Send size={32} strokeWidth={2} />
+        </div>
+        <h3>Almost There — Send Your Inquiry</h3>
+        <p>
+          We've opened a pre-filled email draft in your mail app. Please review
+          and send it to{" "}
+          <a href="mailto:symbioexportss@gmail.com">symbioexportss@gmail.com</a>{" "}
+          to complete your inquiry. Prefer a faster reply? Message us on
+          WhatsApp.
+        </p>
+        <div className="form-manual-actions">
+          <a
+            className="btn btn-whatsapp"
+            href={`https://wa.me/919076397946?text=${waText}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <WhatsAppIcon size={18} /> Chat on WhatsApp
+          </a>
+          <button
+            type="button"
+            className="btn btn-outline"
+            onClick={() => setSubmitStatus(null)}
+          >
+            Back to Form
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <form className="inquiry-form" onSubmit={handleSubmit} noValidate>
-      <div className="form-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "24px" }}>
+      {submitStatus === "error" && (
+        <div className="form-alert" role="alert">
+          Something went wrong while sending your inquiry. Please try again, or
+          contact us directly on WhatsApp.
+        </div>
+      )}
+      <div className="form-grid">
         <div className="form-group">
           <label className="form-label">Full Name <span style={{ color: "#e53e3e" }}>*</span></label>
           <input

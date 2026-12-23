@@ -1,27 +1,146 @@
-import agriBetelLeaves from '../assets/images/agri-betel-leaves.jpg';
-import agriCorn from '../assets/images/agri-corn.jpg';
-import agriOnions from '../assets/images/agri-onions.jpg';
-import agriGrapes from '../assets/images/agri-grapes.jpg';
-import agriRaisins from '../assets/images/agri-raisins.jpg';
-import agriRice from '../assets/images/agri-rice.jpg';
-import agriOther from '../assets/images/agri-other.jpg';
-import vastuInterior from '../assets/images/vastu-interior.jpg';
-import lifestyleProducts from '../assets/images/lifestyle-products.jpg';
-import quantumReading from '../assets/images/quantum-reading.jpg';
-import aboutStory from '../assets/images/about-story.jpg';
-import midbrainNeural from '../assets/images/midbrain-neural.jpg';
-import toys from '../assets/images/toys.jpg';
-import childrenClothing from '../assets/images/children-clothing.jpg';
-import garments from '../assets/images/garments.jpg';
-import custom from '../assets/images/custom.jpg';
-
 export const WHATSAPP_NUMBER = '91942212654';
 
-export const getWhatsAppLink = (itemName, customMessage) =>
-  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    customMessage ||
-      `Hello Ridhan EXIM, I am interested in ${itemName}. Please share more details.`
-  )}`;
+export const getWhatsAppLink = (itemName, customMessage) => {
+  const message = customMessage || `Hello Ridhan EXIM, I am interested in ${itemName}. Please share more details.`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+};
+
+export const agriProducts = [
+  {
+    id: 1,
+    name: 'Fresh Betel Leaves',
+    desc: 'Premium-quality Indian betel leaves (paan) for international wholesale markets.',
+    image: 'https://images.unsplash.com/photo-1591706830632-2f4263f2b31b?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 2,
+    name: 'Corn / Maize',
+    desc: 'High-yield Indian corn and maize supplied to global food and feed markets.',
+    image: 'https://images.unsplash.com/photo-1623523014641-4c9d99794c3a?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 3,
+    name: 'Fresh Onions',
+    desc: 'Fresh Indian onions exported with careful packaging for long shelf life.',
+    image: 'https://images.unsplash.com/photo-1518675111221-3c4713f6e29f?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 4,
+    name: 'Fresh Grapes',
+    desc: 'Sweet, export-grade Indian grapes shipped to international buyers.',
+    image: 'https://images.unsplash.com/photo-1582232688913-0e1a5c7ba5cb?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 5,
+    name: 'Raisins',
+    desc: 'Premium Indian raisins (kishmish) for confectionery and retail markets.',
+    image: 'https://images.unsplash.com/photo-1558961336-2ebf43176f0c?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 6,
+    name: 'Indian Rice',
+    desc: 'Basmati and non-basmati Indian rice varieties for global distribution.',
+    image: 'https://images.unsplash.com/photo-1586201375761-83865001e358?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 7,
+    name: 'Other Agri Commodities',
+    desc: 'Additional Indian agricultural produce sourced per buyer requirements.',
+    image: 'https://images.unsplash.com/photo-1603498108831-a0e135e085c9?q=80&w=800&auto=format&fit=crop',
+  },
+];
+
+export const nonAgriculturalProducts = [
+  {
+    id: 8,
+    name: 'Children’s Clothing',
+    desc: 'Quality Indian children’s apparel for international retail buyers.',
+    image: 'https://images.unsplash.com/photo-1592177666151-c7c4676de272?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 9,
+    name: 'Toys',
+    desc: 'Safe, engaging Indian-made toys for global distributors and retailers.',
+    image: 'https://images.unsplash.com/photo-1559339352-121d78019161?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 10,
+    name: 'Garments',
+    desc: 'Indian garments and textiles for fashion and apparel markets worldwide.',
+    image: 'https://images.unsplash.com/photo-1523381294811-90aa1424885c?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 11,
+    name: 'Lifestyle Products',
+    desc: 'Curated Indian lifestyle products for modern international consumers.',
+    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 12,
+    name: 'Customized Sourcing Solutions',
+    desc: 'Tailored product sourcing from India based on specific buyer requirements.',
+    image: 'https://images.unsplash.com/photo-1577518919501-e978958f2e7c?q=80&w=800&auto=format&fit=crop',
+  },
+];
+
+export const services = [
+  {
+    id: 'vastu',
+    title: 'Vastu Consultancy',
+    subtitle: 'Create Spaces That Inspire Harmony.',
+    desc: 'Helping individuals, families, and businesses create balanced and harmonious spaces through expert Vastu guidance across India and internationally.',
+    provider: 'Sneha Bagade – Vastu Expert',
+    features: ['Vastu Consultancy for Homes', 'Vastu Consultancy for Businesses', 'Space Planning Guidance', 'Personalised Vastu Consultations'],
+    cta: 'Book a Consultation',
+    ctaLink: '#contact',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 'midbrain',
+    title: 'Mid-Brain Activation',
+    subtitle: 'Unlock Potential. Encourage Learning.',
+    desc: 'Conducting structured Mid-Brain Activation programs for children, designed to support concentration, creativity, confidence, memory, and cognitive development.',
+    benefits: ['Concentration', 'Creativity', 'Confidence', 'Memory Development', 'Learning Engagement'],
+    cta: 'Learn More',
+    ctaLink: '#contact',
+    image: 'https://images.unsplash.com/photo-1544717297-fa653179854d?q=80&w=800&auto=format&fit=crop',
+    disclaimer: 'Mid-Brain Activation is presented as a developmental learning approach. No medical, neurological, or guaranteed performance claims are made.',
+  },
+  {
+    id: 'quantum',
+    title: 'Quantum Speed Reading',
+    subtitle: 'Explore New Approaches to Reading.',
+    desc: 'Introducing a popularized rapid-reading approach associated with Japanese educator Yumiko Tobitani, which uses rapid page-turning and visual imagery as an alternative reading practice.',
+    cta: 'Enquire Now',
+    ctaLink: '#contact',
+    image: 'https://images.unsplash.com/photo-1507842217160-6852778719c9?q=80&w=800&auto=format&fit=crop',
+    disclaimer: 'Presented as a reading practice and learning approach, not as a scientifically proven method of guaranteed reading comprehension.',
+  },
+];
+
+export const whyChoosePoints = [
+  { id: 1, title: 'Indian Product Sourcing', desc: 'Direct access to quality Indian manufacturers and producers.' },
+  { id: 2, title: 'Diverse Product Portfolio', desc: 'Agricultural and non-agricultural exports under one trusted partner.' },
+  { id: 3, title: 'Professional Business Approach', desc: 'Transparent processes, ethical practices, and reliable delivery.' },
+  { id: 4, title: 'Transparent Communication', desc: 'Clear, timely updates at every stage of the trade process.' },
+  { id: 5, title: 'Customized Sourcing Solutions', desc: 'Tailored sourcing to match your specific product and market needs.' },
+  { id: 6, title: 'Long-Term Business Relationships', desc: 'Built on trust, consistency, and mutual growth.' },
+];
+
+export const founders = [
+  {
+    name: 'Dhiraj Bagade',
+    role: 'Founder & Director',
+    bio: 'After over a decade in the IT industry and an MBA in Computer Management, Dhiraj founded Ridhan EXIM to connect India with global trade opportunities.',
+    initials: 'DB',
+  },
+  {
+    name: 'Sneha Bagade',
+    role: 'Founder & Director',
+    bio: 'Sneha leads our consultancy services, including Vastu guidance, Mid-Brain Activation, and Quantum Speed Reading programs.',
+    initials: 'SB',
+  },
+];
 
 export const enquiryTypes = [
   'Agricultural Products',
@@ -31,174 +150,4 @@ export const enquiryTypes = [
   'Quantum Speed Reading',
   'Business Partnership',
   'Other',
-];
-
-export const agriProducts = [
-  {
-    id: 'fresh-betel-leaves',
-    name: 'Fresh Betel Leaves',
-    description: 'Handpicked betel leaves from premium farms for wholesale and retail export markets.',
-    image: agriBetelLeaves,
-    interestedIn: 'Fresh Betel Leaves',
-  },
-  {
-    id: 'corn-maize',
-    name: 'Corn / Maize',
-    description: 'High-quality Indian corn supplied in bulk for feed, starch and industrial markets.',
-    image: agriCorn,
-    interestedIn: 'Corn / Maize',
-  },
-  {
-    id: 'fresh-onions',
-    name: 'Fresh Onions',
-    description: 'Farm-fresh onions, sorted and packed to specification for international buyers.',
-    image: agriOnions,
-    interestedIn: 'Fresh Onions',
-  },
-  {
-    id: 'fresh-grapes',
-    name: 'Fresh Grapes',
-    description: 'Premium quality fresh grapes for international table and juice markets.',
-    image: agriGrapes,
-    interestedIn: 'Fresh Grapes',
-  },
-  {
-    id: 'raisins',
-    name: 'Raisins',
-    description: 'Sun-dried premium quality raisins sourced from Indian farms for global markets.',
-    image: agriRaisins,
-    interestedIn: 'Raisins',
-  },
-  {
-    id: 'indian-rice',
-    name: 'Indian Rice',
-    description: 'Traditional and basmati rice varieties prepared for global distribution.',
-    image: agriRice,
-    interestedIn: 'Indian Rice',
-  },
-  {
-    id: 'other-agricultural',
-    name: 'Other Agricultural Commodities',
-    description: 'A wide range of agricultural commodities sourced as per buyer requirements.',
-    image: agriOther,
-    interestedIn: 'Other Agricultural Commodities',
-  },
-];
-
-export const nonAgriculturalProducts = [
-  {
-    id: 'childrens-clothing',
-    name: "Children's Clothing",
-    description: "Ethically manufactured clothing for children supplied to international stores and retailers.",
-    image: childrenClothing,
-    interestedIn: "Children's Clothing",
-  },
-  {
-    id: 'toys',
-    name: 'Toys',
-    description: 'Safe and durable toys sourced from trusted Indian manufacturers for global markets.',
-    image: toys,
-    interestedIn: 'Toys',
-  },
-  {
-    id: 'garments',
-    name: 'Garments',
-    description: 'Men’s, women’s and unisex garments for wholesale distribution and private label sourcing.',
-    image: garments,
-    interestedIn: 'Garments',
-  },
-  {
-    id: 'lifestyle-products',
-    name: 'Lifestyle Products',
-    description: 'Curated home and lifestyle products for international retail buyers and distributors.',
-    image: lifestyleProducts,
-    interestedIn: 'Lifestyle Products',
-  },
-  {
-    id: 'customized-sourcing',
-    name: 'Customized Sourcing Solutions',
-    description: 'End-to-end sourcing for brands building their own product lines with Indian manufacturers.',
-    image: custom,
-    interestedIn: 'Customized Sourcing Solutions',
-  },
-];
-
-export const services = [
-  {
-    id: 'vastu-consultancy',
-    name: 'Vastu Consultancy',
-    tagline: 'Create Spaces That Inspire Harmony.',
-    shortDescription:
-      'Vastu guidance for homes, businesses and personalised consultations across India and internationally.',
-    image: vastuInterior,
-    interestedIn: 'Vastu Consultancy',
-  },
-  {
-    id: 'mid-brain-activation',
-    name: 'Mid-Brain Activation Sessions',
-    tagline: 'Unlock Potential. Encourage Learning.',
-    shortDescription:
-      'Structured Mid-Brain Activation programs supporting concentration, creativity, confidence and memory development.',
-    image: midbrainNeural,
-    interestedIn: 'Mid-Brain Activation',
-  },
-  {
-    id: 'quantum-speed-reading',
-    name: 'Quantum Speed Reading',
-    tagline: 'Explore New Approaches to Reading.',
-    shortDescription:
-      'A popularised rapid-reading approach using rapid page-turning and visual imagery as an alternative reading practice.',
-    image: quantumReading,
-    interestedIn: 'Quantum Speed Reading',
-  },
-];
-
-export const whyChoosePoints = [
-  {
-    id: 'sourcing',
-    title: 'Indian Product Sourcing',
-    description: 'Direct sourcing from trusted Indian manufacturers and suppliers.',
-  },
-  {
-    id: 'portfolio',
-    title: 'Diverse Product Portfolio',
-    description: 'Agricultural and non-agricultural products under one roof.',
-  },
-  {
-    id: 'approach',
-    title: 'Professional Business Approach',
-    description: 'Structured, professional handling of every trade.',
-  },
-  {
-    id: 'communication',
-    title: 'Transparent Communication',
-    description: 'Clear and timely updates at every stage.',
-  },
-  {
-    id: 'custom',
-    title: 'Customized Sourcing Solutions',
-    description: 'Tailored sourcing for unique buyer requirements.',
-  },
-  {
-    id: 'relationships',
-    title: 'Long-Term Business Relationships',
-    description: 'Building trust-based partnerships across borders.',
-  },
-];
-
-export const founders = [
-  {
-    id: 'dhiraj-bagade',
-    name: 'Dhiraj Bagade',
-    role: 'Founder & Director',
-    initials: 'DB',
-    bio: 'Founder & Director with a background in the IT industry and an MBA in Computer Management.',
-  },
-  {
-    id: 'sneha-bagade',
-    name: 'Sneha Bagade',
-    role: 'Founder & Director',
-    initials: 'SB',
-    bio: 'Founder & Director and Vastu Expert delivering balanced, harmonious guidance.',
-  },
 ];

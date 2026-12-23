@@ -1,4 +1,8 @@
 /* ================= Contact Us ================= */
+.contact .contact__list {
+  margin-top: 8px;
+}
+
 .contact__grid {
   display: grid;
   gap: clamp(32px, 5vw, 64px);

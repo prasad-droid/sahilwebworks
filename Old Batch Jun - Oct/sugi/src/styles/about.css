@@ -28,10 +28,10 @@
   background: var(--forest);
   color: var(--white);
   padding: 1.1rem 1.5rem;
-  border-radius: 1rem;
+  border-radius: 0.25rem;
   text-align: center;
   box-shadow: var(--shadow-md);
-  border: 1px solid rgba(184, 151, 91, 0.35);
+  border: 1px solid rgba(158, 87, 78, 0.35);
   display: flex;
   align-items: center;
   gap: 0.6rem;

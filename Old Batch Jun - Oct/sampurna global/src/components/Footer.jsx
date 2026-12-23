@@ -8,6 +8,7 @@ import {
   IconMapPin,
   IconMail,
 } from "./Icons.jsx";
+import logo from "../logo.jpeg";
 import "../styles/Footer.css";
 
 const scrollToId = (id) => {
@@ -54,8 +55,8 @@ export default function Footer({ onEnquire }) {
               scrollToId("home");
             }}
           >
-            <span className="footer__logo-mark" aria-hidden="true">
-              S
+            <span className="footer__logo-mark">
+              <img src={logo} alt={`${brand.name} logo`} className="footer__logo-img" />
             </span>
             {brand.name}
           </a>
@@ -93,17 +94,6 @@ export default function Footer({ onEnquire }) {
                 </a>
               </li>
             ))}
-            <li>
-              <a
-                href="#enquiry"
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollToId("enquiry");
-                }}
-              >
-                Enquire Now
-              </a>
-            </li>
           </ul>
         </nav>
 

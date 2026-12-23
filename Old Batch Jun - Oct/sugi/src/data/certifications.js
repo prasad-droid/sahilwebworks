@@ -1,28 +1,34 @@
-// Certification / registration agency logos supplied in Homepage.docx.
-// Additional logos can be dropped into src/assets/certifications/ and added
-// to this array — the homepage slider and the Certifications page both
-// read from it.
-//
-// `file` points at the downloadable document in public/certificates/.
-// Official PDFs supplied with the certificates are stored there. The Spices
-// Board India PDF is still a placeholder until the official document arrives.
+// Certification / registration agency logos.
+// - Homepage slider: shows authority `logo` only (no certificate scan).
+// - Certifications page: shows actual certificate `image` + download.
 
 const ASSETS = import.meta.glob("../assets/certifications/*.{png,jpg,jpeg,svg,webp}", {
   eager: true,
   import: "default",
 });
 
-function asset(file) {
-  const key = `../assets/certifications/${file}`;
-  return ASSETS[key];
+const LOGOS = import.meta.glob("../assets/certifications/logos/*.{png,jpg,jpeg,svg,webp}", {
+  eager: true,
+  import: "default",
+});
+
+function findAsset(source, name) {
+  const key = Object.keys(source).find(
+    (k) => k.split("/").pop().toLowerCase() === name.toLowerCase()
+  );
+  return key ? source[key] : null;
 }
+
+const logo = (name) => findAsset(LOGOS, name) || findAsset(ASSETS, name);
+const cert = (name) => findAsset(ASSETS, name);
 
 export const CERTIFICATIONS = [
   {
     name: "APEDA",
     description:
       "Agricultural & Processed Food Products Export Development Authority, Ministry of Commerce & Industry, Government of India",
-    image: asset("apeda.png"),
+    logo: logo("apeda logo.png") || logo("apeda.png"),
+    image: cert("apeda.png"),
     file: "certificates/apeda.pdf",
     downloadName: "APEDA Certificate.pdf",
   },
@@ -30,36 +36,43 @@ export const CERTIFICATIONS = [
     name: "Spices Board India",
     description:
       "Spices Board India, Ministry of Commerce & Industry, Government of India",
-    image: asset("spices-board-india.jpg"),
+    logo: logo("spices-board-logo.png") || cert("spices-board-india.jpg"),
+    image: cert("spices-board-india.jpg"),
     file: "certificates/spices-board-india.pdf",
     downloadName: "Spices Board India Certificate.pdf",
   },
   {
     name: "FSSAI",
     description: "Food Safety and Standards Authority of India",
-    image: asset("fssai.png"),
+    logo: logo("fssai logo.jpeg") || logo("fssai.png"),
+    image: cert("fssai.png"),
     file: "certificates/fssai.pdf",
     downloadName: "FSSAI Certificate.pdf",
   },
   {
     name: "Certificate of Incorporation",
-    description: "Company registration certificate issued by the Registrar of Companies, India",
-    image: asset("incorporation.jpeg"),
+    description:
+      "Company registration certificate issued by the Registrar of Companies, India",
+    logo: logo("incorporation logo.jpeg") || logo("incorporation logo.png") || logo("mca-logo.png"),
+    image: cert("incorporation.jpeg"),
     file: "certificates/incorporation.pdf",
     downloadName: "Certificate of Incorporation.pdf",
   },
   {
     name: "GST Certificate",
     description: "Goods and Services Tax (GST) registration certificate",
-    image: asset("GST.jpeg"),
+    logo: logo("gst logo.jpeg") || logo("gst-logo.png"),
+    image: cert("GST.jpeg"),
     file: "certificates/gst.pdf",
     downloadName: "GST Certificate.pdf",
   },
   {
     name: "Importer Exporter Code (IEC)",
-    description: "Importer Exporter Code issued by the Directorate General of Foreign Trade",
-    image: asset("importExportCode.jpeg"),
+    description:
+      "Importer Exporter Code issued by the Directorate General of Foreign Trade",
+    logo: logo("iec logo.jpeg") || logo("iec-logo.png"),
+    image: cert("importExportCode.jpeg"),
     file: "certificates/importer-exporter-code.pdf",
     downloadName: "Importer Exporter Code (IEC).pdf",
   },
-].filter((c) => c.image);
+].filter((c) => c.image || c.logo);

@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, Home, Mail, Phone, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
 import "../styles/navbar.css";
 
 const Navbar = () => {
@@ -50,7 +50,7 @@ const Navbar = () => {
     setMobileOpen(false);
   };
 
-  const logoUrl = "https://drive.google.com/uc?export=view&id=1sbAoj9IugOpAFm31OP7ZMmRhPwPXcSk4";
+  const logoUrl = "/images/logo.svg";
 
   const navLinks = [
     { id: "home", label: "Home" },

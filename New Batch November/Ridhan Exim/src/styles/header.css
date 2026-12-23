@@ -26,9 +26,7 @@
   height: var(--header-height);
   width: 100%;
 }
-.btn-gold{
-  background: var(--gold);
-}
+
 .logo {
   display: inline-flex;
   align-items: center;
@@ -148,7 +146,6 @@
 
 /* ---------- Responsive ---------- */
 
-/* Tablet: hide desktop nav & CTA, show hamburger toggle */
 @media (max-width: 1024px) {
   .nav-desktop {
     display: none;
@@ -164,7 +161,6 @@
   }
 }
 
-/* Mobile: full nav menu overlay */
 @media (max-width: 768px) {
   .nav-mobile {
     display: block;
@@ -178,8 +174,7 @@
     transform: translateY(-12px);
     opacity: 0;
     visibility: hidden;
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease,
-      visibility 0.35s ease;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, visibility 0.35s ease;
     padding: 18px 20px 30px;
     max-height: calc(100vh - var(--header-height));
     overflow-y: auto;

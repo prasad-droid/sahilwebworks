@@ -1,43 +1,29 @@
-import { useState, useEffect } from 'react';
-import quantumReading from '../assets/images/quantum-reading.jpg';
-import '../styles/products.css';
+import { ArrowRight } from 'lucide-react';
+import { getWhatsAppLink } from '../data/products';
+import { services } from '../data/products';
 import '../styles/services.css';
 
 const QuantumSpeedReading = () => {
-  const [isMounted, setIsMounted] = useState(false);
-  useEffect(() => setIsMounted(true), []);
+  const service = services.find((s) => s.id === 'quantum');
 
   return (
-    <section id="quantum-speed-reading" className={`service-section section-alt reveal${isMounted ? ' is-visible' : ''}`}>
+    <section id="quantum-services" className="service-section section-dark reveal">
       <div className="container">
         <div className="service-layout">
-          <div className="service-content reveal">
+          <div className="service-content">
             <span className="eyebrow">Quantum Speed Reading</span>
-            <h2>Explore New Approaches to Reading.</h2>
-            <p>
-              Introducing a popularised rapid-reading approach associated with Japanese educator Yumiko Tobitani,
-              which uses rapid page-turning and visual imagery as an alternative reading practice.
-            </p>
-            <p className="disclaimer">
-              Presented as a reading practice or learning approach — not as a scientifically proven method of
-              guaranteed reading comprehension.
-            </p>
-            <div className="service-cta-group" style={{ marginTop: '26px' }}>
-              <a
-                href={window.location.href.split('#')[0] + '#contact'}
-                className="btn btn-primary"
-                onClick={(e) => {
-                  e.preventDefault();
-                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }}
-              >
-                Enquire Now
+            <h2>{service?.subtitle}</h2>
+            <p>{service?.desc}</p>
+            <p className="disclaimer" style={{ fontSize: '0.85rem', color: '#666', marginTop: '12px', fontStyle: 'italic' }}>{service?.disclaimer}</p>
+            <div className="service-cta-group">
+              <a href={getWhatsAppLink(service?.title)} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">
+                {service?.cta} <ArrowRight size={20} />
               </a>
             </div>
           </div>
-          <div className="service-image reveal">
+          <div className="service-image">
             <div className="service-image-wrap">
-              <img src={quantumReading} alt="Reading and books" loading="lazy" />
+              <img src={service?.image} alt="Quantum speed reading books" loading="lazy" />
             </div>
           </div>
         </div>
@@ -47,4 +33,3 @@ const QuantumSpeedReading = () => {
 };
 
 export default QuantumSpeedReading;
-

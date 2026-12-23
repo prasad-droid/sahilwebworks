@@ -9,7 +9,6 @@ import WhyChooseUs from "./components/WhyChooseUs.jsx";
 import Gallery from "./components/Gallery.jsx";
 import GlobalVision from "./components/GlobalVision.jsx";
 import Testimonials from "./components/Testimonials.jsx";
-import EnquiryForm from "./components/EnquiryForm.jsx";
 import ContactUs from "./components/ContactUs.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppButton from "./components/WhatsAppButton.jsx";
@@ -27,7 +26,7 @@ export default function App() {
       enquiryType: enquiryType || "",
       nonce: Date.now(),
     });
-    const el = document.getElementById("enquiry");
+    const el = document.getElementById("contact");
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   }, []);
 
@@ -49,8 +48,7 @@ export default function App() {
         <Gallery />
         <GlobalVision onEnquire={handleEnquire} />
         <Testimonials />
-        <EnquiryForm prefill={prefill} />
-        <ContactUs onEnquire={handleEnquire} />
+        <ContactUs prefill={prefill} />
       </main>
 
       <Footer onEnquire={handleEnquire} />

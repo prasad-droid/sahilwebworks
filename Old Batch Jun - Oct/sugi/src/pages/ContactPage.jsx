@@ -5,11 +5,11 @@ import { Link } from "../router";
 import { useSite } from "../store/SiteContext";
 import { socialLinks } from "../store/social";
 import SocialIcon from "../components/SocialIcon";
-import { EMAIL, PHONE_DISPLAY, ADDRESS } from "../data/site";
+import { EMAIL, PHONE_DISPLAY, ADDRESS, WHATSAPP_TEL } from "../data/site";
 import "../styles/contactPage.css";
 
 // ==========================================================================
-// CONTACT PAGE — contact details come from Admin Panel > Contact & Social
+// CONTACT PAGE - contact details come from Admin Panel > Contact & Social
 // Media; page copy and the "Why Contact Us?" list come from
 // Admin Panel > Website Content > Contact Page.
 // ==========================================================================
@@ -27,10 +27,16 @@ export default function ContactPage() {
   const email = contact.email || EMAIL;
   const phoneDisplay = contact.phone || PHONE_DISPLAY;
   const phoneTel = `tel:${String(phoneDisplay).replace(/[^\d+]/g, "")}`;
+  const waTel = contact.whatsapp || WHATSAPP_TEL;
+  const waHref = `https://wa.me/${String(waTel).replace(/[^\d]/g, "")}`;
   const address =
     [contact.address, contact.city, contact.country].filter(Boolean).join(", ") ||
     ADDRESS;
   const socials = socialLinks(settings?.social);
+  const hoursRaw = contact.hours || "Monday - Saturday | 9:00 AM \u2013 6:00 PM (IST)";
+  const hoursParts = String(hoursRaw).split("|").map((s) => s.trim()).filter(Boolean);
+  const hoursDays = hoursParts[0] || "Monday - Saturday";
+  const hoursTime = hoursParts[1] || "9:00 AM \u2013 6:00 PM (IST)";
 
   return (
     <>
@@ -61,7 +67,7 @@ export default function ContactPage() {
               <span className="contact-card__value">{email}</span>
             </a>
 
-            <a className="contact-card reveal" href={phoneTel}>
+            <div className="contact-card reveal">
               <span className="contact-card__icon" aria-hidden="true">
                 <svg
                   viewBox="0 0 24 24"
@@ -75,9 +81,13 @@ export default function ContactPage() {
                   />
                 </svg>
               </span>
-              <span className="contact-card__label">Contact Number</span>
-              <span className="contact-card__value">{phoneDisplay}</span>
-            </a>
+              <span className="contact-card__label">Call/WhatsApp</span>
+              <span className="contact-card__value">
+                <a href={phoneTel}>{phoneDisplay}</a>
+                {" | "}
+                <a href={waHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </span>
+            </div>
 
             <div className="contact-card reveal">
               <span className="contact-card__icon" aria-hidden="true">
@@ -96,9 +106,10 @@ export default function ContactPage() {
                 </svg>
               </span>
               <span className="contact-card__label">Business Hours</span>
-              {contact.hours && (
-                <span className="contact-card__value">{contact.hours}</span>
-              )}
+              <span className="contact-card__value">
+                <span style={{ display: "block" }}>{hoursDays}</span>
+                <span style={{ display: "block" }}>{hoursTime}</span>
+              </span>
             </div>
 
             <div className="contact-card reveal">
@@ -139,7 +150,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ---------- form + business hours ---------- */}
+      {/* ---------- form + why contact us ---------- */}
       <section className="contact-body section-pad">
         <div className="container contact-body__grid">
           <div className="contact-body__form reveal">
@@ -168,7 +179,7 @@ export default function ContactPage() {
                     style={{ transitionDelay: `${(i % 5) * 0.05}s` }}
                   >
                     <span className="contact-why__tick" aria-hidden="true">
-                      ✓
+                      &#10003;
                     </span>
                     <div>
                       <h3>{w.title}</h3>
@@ -194,7 +205,7 @@ export default function ContactPage() {
             <Link to="/contact" className="btn btn-primary">
               {partner.primaryLabel}
               <span className="btn-arrow" aria-hidden="true">
-                →
+                &rarr;
               </span>
             </Link>
             <a href={`mailto:${email}`} className="btn btn-dark-outline">

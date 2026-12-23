@@ -148,3 +148,48 @@
     padding: 32px 24px;
   }
 }
+
+/* Inquiry form grid + states */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid .form-group {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+.form-alert {
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+  color: #c53030;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.form-success a {
+  color: var(--fresh-green);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.form-manual .form-success-icon {
+  background-color: var(--golden-yellow);
+}
+
+.form-manual-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}

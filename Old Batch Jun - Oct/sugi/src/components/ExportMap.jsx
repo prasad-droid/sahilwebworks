@@ -60,12 +60,12 @@ export default function ExportMap() {
           >
             <defs>
               <radialGradient id="oceanGlow" cx="50%" cy="45%" r="65%">
-                <stop offset="0%" stopColor="#16382e" stopOpacity="1" />
-                <stop offset="100%" stopColor="#0e1613" stopOpacity="1" />
+                <stop offset="0%" stopColor="#0b4a53" stopOpacity="1" />
+                <stop offset="100%" stopColor="#063c43" stopOpacity="1" />
               </radialGradient>
               <linearGradient id="arcStroke" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stopColor="#d8c7a3" stopOpacity="0.9" />
-                <stop offset="100%" stopColor="#b9975b" stopOpacity="0.35" />
+                <stop offset="0%" stopColor="#d7e7e9" stopOpacity="0.9" />
+                <stop offset="100%" stopColor="#0f97aa" stopOpacity="0.35" />
               </linearGradient>
             </defs>
 

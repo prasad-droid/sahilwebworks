@@ -55,7 +55,7 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <p>© 2026 Tru Source Global. All Rights Reserved.</p>
-          <span>Quality Sourced. Trust Delivered.</span>
+          <span><a href="/image-credits.html" target="_blank" rel="noopener noreferrer">Image Credits</a> · Quality Sourced. Trust Delivered.</span>
         </div>
       </div>
     </footer>

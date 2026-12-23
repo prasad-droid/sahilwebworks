@@ -9,7 +9,7 @@
 // schema lives in src/admin/contentSchema.js.
 // ==========================================================================
 
-import logoMark from "../assets/brand/logo-mark.webp";
+import logoMark from "../assets/brand/logo.jpg";
 import operationsImage from "../assets/brand/company-operations.jpg";
 import { CERTIFICATIONS } from "../data/certifications";
 import { DESTINATIONS } from "../data/countries";
@@ -70,7 +70,8 @@ const EXPORT_GROUPS = [
     items: [
       "Fresh Vegetables — Onions, Ginger, Green Chilli, Tomatoes, Okra",
       "Fresh Fruits — Bananas, Pomegranates, Mangoes, Grapes",
-      "Other Products — Green Cardamom, Cloves, Cinnamon, Turmeric, Black Pepper, Red Chilli, Cumin Seeds, Fennel Seeds, Sweet Corn, Maize, Semi Husked Coconut, Raisins",
+      "Spices — Green Cardamom, Cloves, Cinnamon, Turmeric, Black Pepper, Red Chilli, Cumin Seeds, Fennel Seeds",
+      "Other Products —  Sweet Corn, Maize, Semi Husked Coconut, Raisins"
     ],
   },
   {
@@ -79,6 +80,7 @@ const EXPORT_GROUPS = [
       "Dry Fruits & Nuts — Cashew, Almonds, Pistachios, Walnuts, Dried Figs, Dates, Dry Dates, Saffron",
     ],
   },
+  
 ];
 
 const MISSION_POINTS = [

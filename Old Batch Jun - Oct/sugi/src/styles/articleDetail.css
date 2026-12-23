@@ -26,7 +26,7 @@
   gap: 1rem;
   padding-bottom: 1.5rem;
   margin-bottom: 1.75rem;
-  border-bottom: 1px solid rgba(101, 113, 83, 0.18);
+  border-bottom: 1px solid rgba(158, 87, 78, 0.18);
 }
 
 .adetail__back {
@@ -57,7 +57,7 @@
   font-family: var(--font-heading);
   font-size: clamp(1.2rem, 2.2vw, 1.45rem);
   line-height: 1.6;
-  color: var(--charcoal);
+  color: var(--heading);
   margin-bottom: 2rem;
 }
 
@@ -76,7 +76,7 @@
   font-family: var(--font-heading);
   font-size: clamp(1.35rem, 2.4vw, 1.7rem);
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   line-height: 1.25;
   margin-bottom: 0.85rem;
 }
@@ -112,7 +112,7 @@
   padding-left: 1.5rem;
   font-size: 0.95rem;
   line-height: 1.7;
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .adetail__list li::before {
@@ -143,7 +143,7 @@
   font-family: var(--font-heading);
   font-size: clamp(1.25rem, 2.4vw, 1.55rem);
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   margin: 0.35rem 0 0.5rem;
 }
 
@@ -176,17 +176,17 @@
   font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   margin-bottom: 1rem;
 }
 
 .adetail__related {
   list-style: none;
-  border-top: 1px solid rgba(101, 113, 83, 0.16);
+  border-top: 1px solid rgba(158, 87, 78, 0.16);
 }
 
 .adetail__related li {
-  border-bottom: 1px solid rgba(101, 113, 83, 0.16);
+  border-bottom: 1px solid rgba(158, 87, 78, 0.16);
 }
 
 .adetail__related a {
@@ -214,7 +214,7 @@
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.4;
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .adetail__aside-btn {

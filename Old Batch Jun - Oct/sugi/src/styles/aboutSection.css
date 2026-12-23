@@ -33,12 +33,12 @@
   background: var(--forest);
   color: var(--white);
   padding: 1rem 1.4rem;
-  border-radius: 1rem;
+  border-radius: 0.25rem;
   display: flex;
   align-items: center;
   gap: 0.6rem;
   box-shadow: var(--shadow-md);
-  border: 1px solid rgba(184, 151, 91, 0.35);
+  border: 1px solid rgba(158, 87, 78, 0.35);
 }
 
 .about-section__badge-top,
@@ -62,8 +62,6 @@
 .about-section__content .section-title {
   margin-bottom: 1.3rem;
   max-width: 100% !important;
-  font-size: clamp(1.4rem, 2.6vw, 2.3rem) !important;
-  white-space: nowrap;
 }
 
 .about-section__text {

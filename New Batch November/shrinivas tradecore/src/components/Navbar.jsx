@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, Wheat, X } from 'lucide-react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '../data/site.js';
 
 export default function Navbar() {
@@ -25,7 +25,7 @@ export default function Navbar() {
       <nav className="navbar container" aria-label="Main navigation">
         <a className="brand" href="#home" onClick={closeMenu} aria-label="SRINIVAS TRADECORE home">
           <span className="brand__mark" aria-hidden="true">
-            <Wheat size={21} strokeWidth={1.7} />
+            <img src="/images/logo.jpeg" alt="" className="brand__logo" width="40" height="40" />
           </span>
           <span className="brand__name">
             <strong>SRINIVAS</strong>

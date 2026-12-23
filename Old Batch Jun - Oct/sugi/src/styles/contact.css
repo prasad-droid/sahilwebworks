@@ -26,8 +26,8 @@
 
 .contact-card {
   background: var(--cream);
-  border: 1px solid rgba(101, 113, 83, 0.16);
-  border-radius: 1.1rem;
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: 0.25rem;
   padding: 2rem 1.7rem;
   display: flex;
   flex-direction: column;
@@ -54,7 +54,7 @@
 .contact-card__value {
   font-size: 1.15rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   word-break: break-word;
   transition: color 0.3s var(--ease);
 }

@@ -19,17 +19,15 @@
   flex-direction: column;
   gap: 0.4rem;
   padding: 1.5rem 1.4rem;
-  background: var(--cream);
-  border: 1px solid rgba(101, 113, 83, 0.14);
-  border-radius: 0.9rem;
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
-    border-color 0.35s var(--ease);
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: 0.25rem;
+  transition: border-color 0.35s var(--ease), box-shadow 0.35s var(--ease);
 }
 
 a.contact-card:hover {
-  transform: translateY(-4px);
+  border-color: var(--gold);
   box-shadow: var(--shadow-md);
-  border-color: rgba(184, 151, 91, 0.5);
 }
 
 .contact-card__icon {
@@ -38,7 +36,7 @@ a.contact-card:hover {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border-radius: 0.7rem;
+  border-radius: 0.25rem;
   background: var(--forest);
   color: var(--sand);
   margin-bottom: 0.5rem;
@@ -59,7 +57,7 @@ a.contact-card:hover {
 
 .contact-card__value {
   font-size: 0.98rem;
-  color: var(--charcoal);
+  color: var(--heading);
   font-weight: 500;
   line-height: 1.5;
   word-break: break-word;
@@ -90,12 +88,12 @@ a.contact-card:hover {
   align-items: center;
   gap: 0.55rem;
   padding: 0.6rem 1.3rem;
-  border-radius: 50px;
-  border: 1px solid rgba(101, 113, 83, 0.25);
+  border-radius: 3px;
+  border: 1px solid rgba(158, 87, 78, 0.25);
   background: var(--white);
   font-size: 0.88rem;
   font-weight: 500;
-  color: var(--charcoal);
+  color: var(--heading);
   transition: background 0.3s var(--ease), color 0.3s var(--ease),
     border-color 0.3s var(--ease), transform 0.3s var(--ease);
 }
@@ -131,11 +129,10 @@ a.contact-card:hover {
 }
 
 .contact-body__formcard {
-  background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
-  border-radius: var(--radius);
   padding: clamp(1.3rem, 3vw, 2.2rem);
-  box-shadow: var(--shadow-sm);
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: var(--radius);
 }
 
 /* ---------- business hours ---------- */
@@ -146,17 +143,16 @@ a.contact-card:hover {
 }
 
 .contact-hours {
-  background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.16);
-  border-radius: var(--radius);
   padding: 1.7rem 1.6rem;
-  box-shadow: var(--shadow-sm);
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: var(--radius);
 }
 
 .contact-hours__title {
   font-size: 1.35rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   margin: 0.2rem 0 1.2rem;
 }
 
@@ -171,7 +167,7 @@ a.contact-card:hover {
   justify-content: space-between;
   gap: 1rem;
   padding-bottom: 0.7rem;
-  border-bottom: 1px solid rgba(101, 113, 83, 0.12);
+  border-bottom: 1px solid rgba(158, 87, 78, 0.12);
   font-size: 0.95rem;
 }
 
@@ -181,7 +177,7 @@ a.contact-card:hover {
 }
 
 .contact-hours dd {
-  color: var(--charcoal);
+  color: var(--heading);
   font-weight: 600;
   text-align: right;
 }
@@ -195,7 +191,7 @@ a.contact-card:hover {
 .contact-map {
   border-radius: var(--radius);
   overflow: hidden;
-  border: 1px solid rgba(101, 113, 83, 0.16);
+  border: 1px solid rgba(202, 202, 202, 0.65);
   aspect-ratio: 4 / 3;
   background: var(--white);
 }
@@ -222,7 +218,7 @@ a.contact-card:hover {
 .contact-why__head .section-title {
   max-width: none;
   white-space: nowrap;
-  font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
 }
 
 @media (max-width: 640px) {
@@ -243,7 +239,7 @@ a.contact-card:hover {
   gap: 0.9rem;
   padding: 1.2rem 1.3rem;
   background: var(--cream);
-  border-radius: 0.85rem;
+  border-radius: 0.25rem;
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 
@@ -269,7 +265,7 @@ a.contact-card:hover {
 .contact-why__item h3 {
   font-size: 1.02rem;
   font-weight: 600;
-  color: var(--charcoal);
+  color: var(--heading);
   margin-bottom: 0.3rem;
 }
 
@@ -284,10 +280,10 @@ a.contact-card:hover {
   /* Warm, light backdrop keeps this block clearly distinct from the dark
      charcoal footer that follows it. */
   background:
-    radial-gradient(circle at 18% 15%, rgba(185, 151, 91, 0.24), transparent 55%),
-    linear-gradient(120deg, #f7f3e8 0%, #ece2cd 55%, #f7f4ec 100%);
-  border-top: 1px solid rgba(185, 151, 91, 0.4);
-  color: var(--charcoal);
+    radial-gradient(circle at 18% 15%, rgba(158, 87, 78, 0.24), transparent 55%),
+    linear-gradient(120deg, #f9fbfb 0%, #e7f0f2 55%, #E0DBD0 100%);
+  border-top: 1px solid rgba(158, 87, 78, 0.4);
+  color: var(--heading);
   padding: clamp(3.5rem, 8vw, 5.5rem) 0;
 }
 
@@ -304,7 +300,7 @@ a.contact-card:hover {
 }
 
 .contact-partner__title {
-  color: var(--charcoal);
+  color: var(--heading);
   font-size: clamp(1.4rem, 2.4vw, 2.15rem);
   font-weight: 600;
   line-height: 1.2;
@@ -322,7 +318,7 @@ a.contact-card:hover {
 }
 
 .contact-partner__text {
-  color: #5a625b;
+  color: #666666;
   font-size: clamp(0.95rem, 1.15vw, 1.1rem);
   line-height: 1.75;
   max-width: none;

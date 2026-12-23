@@ -1,8 +1,9 @@
-import { X, Link2 } from "lucide-react";
+import { Link2 } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 import "../styles/footer.css";
 
 const Footer = () => {
-  const logoUrl = "https://drive.google.com/uc?export=view&id=1sbAoj9IugOpAFm31OP7ZMmRhPwPXcSk4";
+  const logoUrl = "/images/logo.svg";
 
   const quickLinks = [
     { label: "Home", href: "#home" },
@@ -20,13 +21,10 @@ const Footer = () => {
     "Dehydrated Garlic Powder",
   ];
 
-  // Configurable social media - add URLs as needed
+  // Configurable social media — only entries with a real URL are rendered.
+  // Add more as official profiles become available.
   const socialLinks = [
-    { icon: Link2, url: "#", label: "Facebook" },
-    { icon: Link2, url: "#", label: "Instagram" },
-    { icon: Link2, url: "#", label: "LinkedIn" },
-    { icon: X, url: "#", label: "Twitter" },
-    { icon: Link2, url: "https://wa.me/919076397946", label: "WhatsApp" },
+    { icon: "whatsapp", url: "https://wa.me/919076397946", label: "WhatsApp" },
   ];
 
   return (
@@ -80,17 +78,24 @@ const Footer = () => {
               <span>Location: Sangmeshwer, Konkan, India.</span>
             </div>
             <div className="footer-social">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.url}
-                  target={social.url === "#" ? undefined : "_blank"}
-                  rel={social.url === "#" ? undefined : "noopener noreferrer"}
-                  title={social.label}
-                >
-                  <social.icon size={18} strokeWidth={2} />
-                </a>
-              ))}
+              {socialLinks
+                .filter((social) => social.url)
+                .map((social) => (
+                  <a
+                    key={social.label}
+                    href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={social.label}
+                    aria-label={social.label}
+                  >
+                    {social.icon === "whatsapp" ? (
+                      <WhatsAppIcon size={18} />
+                    ) : (
+                      <Link2 size={18} strokeWidth={2} />
+                    )}
+                  </a>
+                ))}
             </div>
           </div>
         </div>

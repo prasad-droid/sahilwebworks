@@ -15,7 +15,7 @@ export function socialLinks(settingsSocial) {
     LinkedIn: settingsSocial.linkedin,
     Facebook: settingsSocial.facebook,
     Instagram: settingsSocial.instagram,
-    X: settingsSocial.twitter,
+    X: settingsSocial.twitter || settingsSocial.x,
     YouTube: settingsSocial.youtube,
   };
 

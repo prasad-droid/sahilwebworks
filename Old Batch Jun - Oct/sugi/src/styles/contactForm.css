@@ -24,25 +24,24 @@
 }
 
 .contact-form__field label {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--heading);
 }
 
 .contact-form__field input,
 .contact-form__field select,
 .contact-form__field textarea {
-  font-family: var(--font-body);
-  font-size: 0.98rem;
-  color: var(--charcoal);
-  background: var(--white);
-  border: 1px solid rgba(101, 113, 83, 0.28);
-  border-radius: 0.6rem;
-  padding: 0.8rem 0.95rem;
-  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
   width: 100%;
+  padding: 0.8rem 0.95rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--heading);
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.8);
+  border-radius: 3px;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 
 .contact-form__field textarea {
@@ -56,7 +55,7 @@
 .contact-form__field textarea:focus {
   outline: none;
   border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(184, 151, 91, 0.16);
+  box-shadow: 0 0 0 3px rgba(158, 87, 78, 0.16);
 }
 
 .contact-form__field input[aria-invalid="true"],
@@ -66,7 +65,7 @@
 
 .contact-form__field input::placeholder,
 .contact-form__field textarea::placeholder {
-  color: rgba(101, 113, 83, 0.55);
+  color: rgba(102, 102, 102, 0.7);
 }
 
 .contact-form__actions {
@@ -77,12 +76,97 @@
   align-items: center;
 }
 
-.contact-form__actions .btn {
-  padding: 0.9rem 1.8rem;
-}
-
 @media (max-width: 720px) {
   .contact-form__grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Multi-select (product of interest) */
+.multi-select {
+  position: relative;
+}
+
+.multi-select__control {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.8rem 0.95rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--heading);
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.8);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.multi-select__control:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(158, 87, 78, 0.16);
+}
+
+.multi-select__control.is-invalid {
+  border-color: #c0564f;
+}
+
+.multi-select__value {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.multi-select__value.is-placeholder {
+  color: rgba(102, 102, 102, 0.7);
+}
+
+.multi-select__arrow {
+  color: var(--gold);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.multi-select__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  max-height: 260px;
+  overflow: auto;
+  padding: 0.4rem 0;
+  background: var(--white);
+  border: 1px solid rgba(158, 87, 78, 0.25);
+  border-radius: 3px;
+  box-shadow: var(--shadow-md);
+}
+
+.multi-select__option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.95rem;
+  color: var(--heading);
+  cursor: pointer;
+}
+
+.multi-select__option:hover {
+  background: rgba(158, 87, 78, 0.08);
+}
+
+.multi-select__option input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: var(--gold);
+  flex-shrink: 0;
 }

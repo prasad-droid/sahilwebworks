@@ -3,10 +3,10 @@
    ========================================================================== */
 
 .footer {
-  background: var(--charcoal);
-  color: rgba(247, 244, 236, 0.85);
-  padding-top: clamp(3.5rem, 7vw, 5.5rem);
   position: relative;
+  padding-top: clamp(3.5rem, 6vw, 5rem);
+  color: rgba(224, 219, 208, 0.82);
+  background: var(--charcoal);
 }
 
 .footer::before {
@@ -16,7 +16,7 @@
   left: 0;
   width: 100%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  background: linear-gradient(90deg, transparent, rgba(158, 87, 78, 0.55), transparent);
 }
 
 .footer__grid {
@@ -32,25 +32,26 @@
   font-size: clamp(1.35rem, 2.4vw, 1.7rem);
   font-weight: 700;
   color: var(--white);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   line-height: 1.2;
 }
 
 .footer__brand-sub {
   display: block;
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.3em;
-  color: var(--gold);
   margin-top: 4px;
   margin-bottom: 1.2rem;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 
 .footer__desc {
-  font-size: 0.9rem;
-  line-height: 1.75;
-  color: rgba(247, 244, 236, 0.62);
   max-width: 42ch;
+  font-size: 0.94rem;
+  line-height: 1.9;
+  color: rgba(224, 219, 208, 0.66);
 }
 
 /* ---------- social ---------- */
@@ -64,41 +65,43 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: rgba(247, 244, 236, 0.07);
-  border: 1px solid rgba(184, 151, 91, 0.3);
-  color: var(--sand);
+  width: 38px;
+  height: 38px;
+  border-radius: 3px;
+  background: rgba(224, 219, 208, 0.06);
+  border: 1px solid rgba(224, 219, 208, 0.16);
+  color: var(--white);
   transition: background 0.3s var(--ease), color 0.3s var(--ease),
-    transform 0.3s var(--ease);
+    border-color 0.3s var(--ease);
 }
 
 .footer__social a:hover {
   background: var(--gold);
-  color: var(--charcoal);
-  transform: translateY(-3px);
+  border-color: var(--gold);
+  color: var(--white);
 }
 
-.social-icon--linkedin { color: #0a66c2; }
-.social-icon--facebook { color: #1877f2; }
-.social-icon--instagram { color: #e4405f; }
-.social-icon--x { color: var(--sand); }
-.social-icon--youtube { color: #ff0033; }
+.social-icon--linkedin,
+.social-icon--facebook,
+.social-icon--instagram,
+.social-icon--x,
+.social-icon--youtube {
+  color: inherit;
+}
 
 .footer__social a:hover .social-icon {
-  color: var(--charcoal);
+  color: var(--copper-rust);
 }
 
 /* ---------- columns ---------- */
 .footer__heading {
-  font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--gold);
   margin-bottom: 1.2rem;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
 }
 
 .footer__col ul {
@@ -108,29 +111,27 @@
 }
 
 .footer__link {
-  font-size: 0.92rem;
-  color: rgba(247, 244, 236, 0.78);
-  transition: color 0.3s var(--ease), padding-left 0.3s var(--ease);
+  font-size: 0.94rem;
+  color: rgba(224, 219, 208, 0.72);
+  transition: color 0.3s var(--ease);
 }
 
 .footer__link:hover {
   color: var(--white);
-  padding-left: 4px;
 }
 
 .footer__link--static:hover {
-  color: rgba(247, 244, 236, 0.78);
-  padding-left: 0;
+  color: rgba(224, 219, 208, 0.72);
   cursor: default;
 }
 
 /* ---------- map ---------- */
 .footer__map {
-  border-radius: 0.9rem;
-  overflow: hidden;
-  border: 1px solid rgba(184, 151, 91, 0.28);
-  background: rgba(247, 244, 236, 0.06);
   aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid rgba(224, 219, 208, 0.16);
+  border-radius: 3px;
+  background: rgba(224, 219, 208, 0.06);
 }
 
 .footer__map iframe {
@@ -142,14 +143,14 @@
 
 /* ---------- bottom ---------- */
 .footer__bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(224, 219, 208, 0.12);
   padding: 1.4rem 0;
   text-align: center;
 }
 
 .footer__bottom p {
-  font-size: 0.8rem;
-  color: rgba(247, 244, 236, 0.5);
+  font-size: 0.82rem;
+  color: rgba(224, 219, 208, 0.56);
   letter-spacing: 0.02em;
 }
 

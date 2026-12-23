@@ -81,27 +81,27 @@ export const productCategories = [
       {
         name: 'Jeera Powder',
         description: 'Ground cumin sourced for food manufacturing, wholesale and international spice markets.',
-        image: '/images/product-jeera.jpg',
+        image: '/images/product-jeera-powder.jpg',
       },
       {
         name: 'Onion Powder',
         description: 'Onion powder sourced for food processing, seasoning blends and bulk buyers.',
-        image: '/images/onion-garlic-powder.jpg',
+        image: '/images/product-onion-powder.jpg',
       },
       {
         name: 'Garlic Powder',
         description: 'Garlic powder sourced for food manufacturing, seasoning applications and international trading.',
-        image: '/images/spice-blends.jpg',
+        image: '/images/product-garlic-powder.jpg',
       },
       {
         name: 'Traditional Indian Spice Blends',
         description: 'Authentic Indian masala blends sourced to suit diverse culinary and market requirements.',
-        image: '/images/product-saunf.jpg',
+        image: '/images/product-spice-blends.jpg',
       },
       {
         name: 'Other Spices & Masala Products',
         description: 'Additional spices and masala products sourced against specific buyer requirements.',
-        image: '/images/hero-spices.jpg',
+        image: '/images/product-indian-spices.jpg',
       },
     ],
   },
@@ -131,7 +131,7 @@ export const productCategories = [
       {
         name: 'Other Processed Food Ingredients',
         description: 'Additional processed food ingredients sourced against buyer specifications.',
-        image: '/images/product-wheat-flour.jpg',
+        image: '/images/product-food-ingredients.jpg',
       },
     ],
   },

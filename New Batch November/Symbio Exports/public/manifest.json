@@ -1,0 +1,17 @@
+{
+  "name": "Symbio Exportss",
+  "short_name": "Symbio Exportss",
+  "description": "India-based exporter of dehydrated onion flakes, onion powder, garlic flakes, and garlic powder for international buyers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F0",
+  "theme_color": "#173D2C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

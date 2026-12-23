@@ -1,5 +1,6 @@
 import InquiryForm from "./InquiryForm";
-import { Send } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
+import { Phone, Mail, MapPin } from "lucide-react";
 import "../styles/contact.css";
 
 const ContactSection = () => {
@@ -27,9 +28,7 @@ const ContactSection = () => {
             </div>
             <div className="contact-info-item">
               <div className="contact-icon" style={{ backgroundColor: "#25D366" }}>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M22 6c0-1.1-.5-2-1.5-2.7C19.6 2.6 18.3 2 17 2c-1.1 0-2 .5-2.7 1.5l-7 7c-1 1-1.5 2.2-1.5 3.5 0 .4.1.8.2 1.2v7c0 .4.1.8.2 1.2C2.6 23 3.5 24 4.5 24c1 0 2-.1 2.8-.2l7-7c.4-.5.7-1.1.8-1.7h7c.4 0 .8-.1 1.2-.2.8-.8 1.3-2 1.5-3.1.1-1.2-.2-2.5-.7-3.6M2 19c0-.1.1-.3.1-.4l7-7c.2-.2.5-.3.8-.3s.6 0 .8.3l3.5 3.5c.2.2.3.5.3.8s0 .6-.3.8l-7 7c-.1.1-.2.1-.4.1-.2 0-.4-.1-.5-.2-.1-.1-.2-.4-.2-.5v-7c0-.2 0-.5.1-.7z"/>
-                </svg>
+                <WhatsAppIcon size={20} />
               </div>
               <div className="contact-info-detail">
                 <h3>WhatsApp</h3>
@@ -61,9 +60,7 @@ const ContactSection = () => {
                 rel="noopener noreferrer"
                 className="btn btn-whatsapp btn-full"
               >
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" style={{ marginRight: 8 }}>
-                  <path d="M22 6c0-1.1-.5-2-1.5-2.7C19.6 2.6 18.3 2 17 2c-1.1 0-2 .5-2.7 1.5l-7 7c-1 1-1.5 2.2-1.5 3.5 0 .4.1.8.2 1.2v7c0 .4.1.8.2 1.2C2.6 23 3.5 24 4.5 24c1 0 2-.1 2.8-.2l7-7c.4-.5.7-1.1.8-1.7h7c.4 0 .8-.1 1.2-.2.8-.8 1.3-2 1.5-3.1.1-1.2-.2-2.5-.7-3.6M2 19c0-.1.1-.3.1-.4l7-7c.2-.2.5-.3.8-.3s.6 0 .8.3l3.5 3.5c.2.2.3.5.3.8s0 .6-.3.8l-7 7c-.1.1-.2.1-.4.1-.2 0-.4-.1-.5-.2-.1-.1-.2-.4-.2-.5v-7c0-.2 0-.5.1-.7z"/>
-                </svg>
+                <WhatsAppIcon size={20} />
                 Contact Us on WhatsApp
               </a>
             </div>

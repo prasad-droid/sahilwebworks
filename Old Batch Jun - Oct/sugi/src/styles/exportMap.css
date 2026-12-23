@@ -24,7 +24,7 @@
 }
 
 .export-map__head .section-sub {
-  color: rgba(247, 244, 236, 0.72);
+  color: rgba(224, 219, 208, 0.72);
   margin: 1.1rem auto 0;
   /* Keep the intro to two balanced lines on desktop. */
   max-width: 620px;
@@ -36,7 +36,7 @@
   margin: 0 auto;
   border-radius: var(--radius);
   overflow: hidden;
-  border: 1px solid rgba(184, 151, 91, 0.28);
+  border: 1px solid rgba(158, 87, 78, 0.28);
   box-shadow: var(--shadow-lg);
 }
 
@@ -47,13 +47,13 @@
 }
 
 .export-map__graticule {
-  stroke: rgba(216, 163, 163, 0.14);
+  stroke: rgba(224, 219, 208, 0.14);
   stroke-width: 0.6;
 }
 
 .export-map__land {
-  fill: rgba(216, 199, 163, 0.92);
-  stroke: rgba(185, 151, 91, 0.9);
+  fill: rgba(215, 231, 233, 0.92);
+  stroke: rgba(158, 87, 78, 0.9);
   stroke-width: 0.6;
   stroke-linejoin: round;
 }
@@ -162,7 +162,7 @@
 .export-map__foot {
   text-align: center;
   margin-top: clamp(1.5rem, 3vw, 2.25rem);
-  color: rgba(247, 244, 236, 0.7);
+  color: rgba(224, 219, 208, 0.7);
   font-style: italic;
   font-size: 1rem;
 }

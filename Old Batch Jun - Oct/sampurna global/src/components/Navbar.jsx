@@ -7,6 +7,7 @@ import {
   IconArrowRight,
   IconWhatsApp,
 } from "./Icons.jsx";
+import logo from "../logo.jpeg";
 import "../styles/Navbar.css";
 
 /**
@@ -28,7 +29,7 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    const sectionIds = [...siteConfig.navLinks.map((l) => l.id), "enquiry"];
+    const sectionIds = siteConfig.navLinks.map((l) => l.id);
     const sections = sectionIds
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -71,8 +72,8 @@ export default function Navbar() {
           onClick={(e) => handleNavClick(e, "home")}
           aria-label={`${siteConfig.brand.name} — home`}
         >
-          <span className="navbar__logo" aria-hidden="true">
-            S
+          <span className="navbar__logo">
+            <img src={logo} alt={`${siteConfig.brand.name} logo`} className="navbar__logo-img" />
           </span>
           <span className="navbar__brand-text">
             <span className="navbar__brand-name">{siteConfig.brand.name}</span>
@@ -112,7 +113,7 @@ export default function Navbar() {
           <button
             type="button"
             className="btn btn--primary btn--sm navbar__cta"
-            onClick={() => goTo("enquiry")}
+            onClick={() => goTo("contact")}
           >
             Enquire Now
             <IconArrowRight />
@@ -157,7 +158,7 @@ export default function Navbar() {
             type="button"
             className="btn btn--primary btn--block"
             tabIndex={menuOpen ? 0 : -1}
-            onClick={() => goTo("enquiry")}
+            onClick={() => goTo("contact")}
           >
             Enquire Now
             <IconArrowRight />

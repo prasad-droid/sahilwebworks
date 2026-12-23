@@ -54,7 +54,7 @@ export default function Hero() {
             <button
               type="button"
               className="btn btn--ghost-light"
-              onClick={() => scrollTo("enquiry")}
+              onClick={() => scrollTo("contact")}
             >
               Discuss Your Requirements
             </button>

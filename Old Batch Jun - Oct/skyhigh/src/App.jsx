@@ -33,7 +33,6 @@ function App() {
           <Navbar />
           <Hero />
           <TrustHighlights />
-          <CurrencySection />
           <About />
           <CompanyValues />
           <Products />
@@ -42,6 +41,7 @@ function App() {
           <Testimonials />
           <InquiryCTA />
           <Contact />
+          <CurrencySection />
           <Footer />
           <WhatsAppButton />
           <BackToTop />

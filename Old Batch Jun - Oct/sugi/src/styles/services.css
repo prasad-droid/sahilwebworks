@@ -18,17 +18,17 @@
 }
 
 .services__card {
-  background: var(--white);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid rgba(202, 202, 202, 0.65);
+  border-radius: var(--radius);
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
 }
 
 .services__card:hover {
-  transform: translateY(-4px);
+  border-color: var(--gold);
   box-shadow: var(--shadow-md);
 }
 
@@ -52,7 +52,7 @@
 .services__name {
   font-family: var(--font-heading);
   font-size: 1.4rem;
-  color: var(--charcoal);
+  color: var(--heading);
 }
 
 .services__desc {

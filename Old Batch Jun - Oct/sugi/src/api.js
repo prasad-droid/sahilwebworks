@@ -6,6 +6,9 @@
 // ==========================================================================
 
 const TOKEN_KEY = "sugi_admin_token";
+// Set VITE_API_BASE when the API runs on a different origin than the website
+// (e.g. https://your-api.onrender.com). Leave empty for same-origin / local dev.
+const API_BASE = (import.meta.env.VITE_API_BASE || "").replace(/\/$/, "");
 
 export function getToken() {
   return localStorage.getItem(TOKEN_KEY);
@@ -17,16 +20,24 @@ export function setToken(token) {
 }
 
 async function request(url, { method = "GET", body, auth = false } = {}) {
+  const target = url.startsWith("http") ? url : `${API_BASE}${url}`;
   const headers = { "Content-Type": "application/json" };
   if (auth) {
     const token = getToken();
     if (token) headers.Authorization = `Bearer ${token}`;
   }
-  const res = await fetch(url, {
-    method,
-    headers,
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
+  let res;
+  try {
+    res = await fetch(target, {
+      method,
+      headers,
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    const error = new Error("Cannot reach the admin server. Make sure the API is running and VITE_API_BASE is configured for this deployment.");
+    error.status = 0;
+    throw error;
+  }
   if (res.status === 401 && auth) {
     setToken(null);
     window.dispatchEvent(new CustomEvent("sugi:unauthorized"));

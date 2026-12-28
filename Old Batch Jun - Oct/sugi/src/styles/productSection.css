@@ -117,7 +117,26 @@
 }
 
 @media (max-width: 760px) {
+  .product-section__group-title {
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 1.25rem;
+  }
+
   .product-section__group-title::after {
     display: none;
+  }
+
+  .product-section__group + .product-section__group {
+    margin-top: 3rem;
+  }
+
+  .product-section__grid {
+    justify-items: center;
+  }
+
+  .product-section__grid > div {
+    width: 100%;
+    max-width: 28rem;
   }
 }

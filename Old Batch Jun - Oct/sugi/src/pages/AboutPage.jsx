@@ -44,6 +44,7 @@ export default function AboutPage() {
         eyebrow={hero.eyebrow}
         title={hero.title}
         intro={hero.intro}
+        titleClassName="page-hero__title--one-line"
         introClassName="page-hero__intro--two-lines"
         crumbs={[{ label: "About" }]}
       />

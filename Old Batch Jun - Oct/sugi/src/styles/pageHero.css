@@ -77,7 +77,7 @@
 .page-hero__title--one-line {
   max-width: none;
   white-space: nowrap;
-  font-size: clamp(1.65rem, 3.8vw, 3rem);
+  font-size: clamp(1.1rem, 4.2vw, 3rem);
 }
 
 .page-hero__intro--two-lines {
@@ -86,8 +86,8 @@
 
 @media (max-width: 720px) {
   .page-hero__title--one-line {
-    white-space: normal;
-    font-size: clamp(1.75rem, 7vw, 2.4rem);
+    white-space: nowrap;
+    font-size: clamp(0.98rem, 4.6vw, 2.4rem);
   }
 }
 

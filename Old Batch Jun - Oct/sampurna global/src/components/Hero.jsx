@@ -1,5 +1,6 @@
 import React from "react";
 import { siteConfig } from "../data/siteConfig.js";
+import { sectionImages } from "../data/images.js";
 import { IconArrowRight, IconWhatsApp, IconGlobe, IconTruck } from "./Icons.jsx";
 import "../styles/Hero.css";
 
@@ -15,7 +16,7 @@ export default function Hero() {
     <section id="home" className="hero" aria-labelledby="hero-heading">
       <div className="hero__media" aria-hidden="true">
         <img
-          src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1920&q=80"
+          src={sectionImages.hero}
           alt=""
           loading="eager"
           fetchpriority="high"

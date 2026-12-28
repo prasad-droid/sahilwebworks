@@ -71,12 +71,12 @@
       },
       {
         "id": "productsIndian",
-        "label": "Products — Indian Origin",
+        "label": "Products Indian Origin",
         "visible": true
       },
       {
         "id": "productsImported",
-        "label": "Products — Imported",
+        "label": "Products Imported",
         "visible": true
       },
       {

@@ -43,6 +43,12 @@
   gap: 0.85rem;
 }
 
+.articles__notice .btn-dark-outline:hover {
+  background: var(--moon-mist);
+  color: var(--copper-rust);
+  border-color: var(--copper-rust);
+}
+
 .articles__topics-title {
   font-size: clamp(1.15rem, 2.2vw, 1.4rem);
   font-weight: 600;

@@ -6,8 +6,7 @@
    ========================================================================== */
 
 .header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 900;
   background: #9d574f;
   border-bottom: 1px solid rgba(224, 219, 208, 0.25);
@@ -26,7 +25,7 @@
   display: flex;
   justify-content: space-around;
   align-items: center;
-  padding: 22px 10px 30px;
+  padding: 16px 10px 20px;
 }
 
 .header__brand {
@@ -132,8 +131,11 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Second row: centered navigation */
+/* Second row: centered navigation (sticks to top while header row scrolls away) */
 .header__nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
   width: 100%;
   background: #e0dbd0;
   border-top: 1px solid rgba(157, 87, 79, 0.18);
@@ -200,13 +202,13 @@
 
 @media (max-width: 1180px) {
   .header__inner {
-    padding-bottom: 0.65rem;
+    padding-bottom: 0;
   }
 
   .header__nav {
     order: 3;
     display: none;
-    margin-top: 0.65rem;
+    margin-top: 0;
     background: #e0dbd0;
     border-top: 1px solid rgba(157, 87, 79, 0.18);
   }
@@ -266,7 +268,7 @@
     justify-content: flex-start;
     align-items: flex-start;
     gap: 10px 12px;
-    padding: 14px 56px 12px 12px;
+    padding: 10px 56px 10px 12px;
     position: relative;
   }
 

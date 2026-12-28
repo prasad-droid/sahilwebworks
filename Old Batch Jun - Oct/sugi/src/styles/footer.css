@@ -69,16 +69,16 @@
   width: 38px;
   height: 38px;
   border-radius: 3px;
-  background: rgba(224, 219, 208, 0.08);
-  border: 1px solid rgba(224, 219, 208, 0.16);
-  color: var(--white);
+  background: var(--moon-mist);
+  border: 1px solid rgba(224, 219, 208, 0.65);
+  color: var(--copper-rust);
   transition: background 0.3s var(--ease), border-color 0.3s var(--ease),
     transform 0.3s var(--ease);
 }
 
 .footer__social a:hover {
-  background: rgba(224, 219, 208, 0.16);
-  border-color: rgba(224, 219, 208, 0.35);
+  background: var(--moon-mist);
+  border-color: #ffffff;
   transform: translateY(-2px);
 }
 
@@ -95,7 +95,7 @@
 }
 
 .social-icon--x {
-  color: #FFFFFF;
+  color: #000000;
 }
 
 .social-icon--youtube {

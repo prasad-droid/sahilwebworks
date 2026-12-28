@@ -26,73 +26,75 @@ export default function Header() {
   const ctaHref = header.ctaHref || "/quote";
 
   return (
-    <header className={`header ${open ? "header--open" : ""}`}>
-      <div className="header__inner">
-        <div className="header_row_one">
-          <Link to="/" className="header__brand" onClick={() => setOpen(false)}>
-            <img
-              src={logo}
-              alt=""
-              className="header__logo"
-              width="48"
-              height="48"
-            />
-            <span className="header__brand-text">
-              <span className="header__brand-name">{siteName}</span>
-              <span className="header__brand-tag">{siteTagline}</span>
-            </span>
-          </Link>
-          <div className="header__actions">
-            <Link to={ctaHref} className="btn btn-primary header__cta">
-              {ctaLabel}
+    <>
+      <header className={`header ${open ? "header--open" : ""}`}>
+        <div className="header__inner">
+          <div className="header_row_one">
+            <Link to="/" className="header__brand" onClick={() => setOpen(false)}>
+              <img
+                src={logo}
+                alt=""
+                className="header__logo"
+                width="48"
+                height="48"
+              />
+              <span className="header__brand-text">
+                <span className="header__brand-name">{siteName}</span>
+                <span className="header__brand-tag">{siteTagline}</span>
+              </span>
             </Link>
-            <button
-              type="button"
-              className="header__toggle"
-              aria-label={open ? "Close menu" : "Open menu"}
-              aria-expanded={open}
-              aria-controls="primary-navigation"
-              onClick={() => setOpen((v) => !v)}
-            >
-              <span />
-              <span />
-              <span />
-            </button>
-          </div>
-        </div>
-        <nav
-          id="primary-navigation"
-          className={`header__nav ${open ? "header__nav--open" : ""}`}
-          aria-label="Primary"
-        >
-          <ul className="header__links">
-            {navLinks.map((link) => {
-              const active = activePath === link.to;
-              return (
-                <li key={link.to}>
-                  <Link
-                    to={link.to}
-                    className={`header__link ${active ? "is-active" : ""}`}
-                    aria-current={active ? "page" : undefined}
-                    onClick={() => setOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              );
-            })}
-            <li className="header__link-cta">
-              <Link
-                to={ctaHref}
-                className="btn btn-primary"
-                onClick={() => setOpen(false)}
-              >
+            <div className="header__actions">
+              <Link to={ctaHref} className="btn btn-primary header__cta">
                 {ctaLabel}
               </Link>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+              <button
+                type="button"
+                className="header__toggle"
+                aria-label={open ? "Close menu" : "Open menu"}
+                aria-expanded={open}
+                aria-controls="primary-navigation"
+                onClick={() => setOpen((v) => !v)}
+              >
+                <span />
+                <span />
+                <span />
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <nav
+        id="primary-navigation"
+        className={`header__nav ${open ? "header__nav--open" : ""}`}
+        aria-label="Primary"
+      >
+        <ul className="header__links">
+          {navLinks.map((link) => {
+            const active = activePath === link.to;
+            return (
+              <li key={link.to}>
+                <Link
+                  to={link.to}
+                  className={`header__link ${active ? "is-active" : ""}`}
+                  aria-current={active ? "page" : undefined}
+                  onClick={() => setOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            );
+          })}
+          <li className="header__link-cta">
+            <Link
+              to={ctaHref}
+              className="btn btn-primary"
+              onClick={() => setOpen(false)}
+            >
+              {ctaLabel}
+            </Link>
+          </li>
+        </ul>
+      </nav>
+    </>
   );
 }

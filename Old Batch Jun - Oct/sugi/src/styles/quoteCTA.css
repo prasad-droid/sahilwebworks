@@ -7,7 +7,7 @@
   overflow: hidden;
   padding: clamp(3.5rem, 6vw, 5rem) 0;
   color: var(--white);
-  background: linear-gradient(120deg, var(--charcoal) 0%, #7F453E 100%);
+  background: var(--copper-rust);
 }
 
 .quote-cta__title,
@@ -19,13 +19,6 @@
 .quote-cta__text {
   font-size: 1.05rem;
   opacity: 1;
-}
-
-.quote-cta::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(158, 87, 78, 0.14), transparent 65%);
 }
 
 .quote-cta__inner {
@@ -74,6 +67,12 @@
 
 .quote-cta .btn-gold:hover {
   background: #d6cfc2;
+}
+
+.quote-cta .btn-outline:hover {
+  background: var(--moon-mist);
+  color: var(--copper-rust);
+  border-color: var(--moon-mist);
 }
 
 @media (max-width: 860px) {

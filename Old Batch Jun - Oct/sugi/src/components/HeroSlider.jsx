@@ -77,7 +77,9 @@ export default function HeroSlider() {
             onClick={() => go(index - 1)}
             aria-label="Previous slide"
           >
-            <span aria-hidden="true">‹</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M15 5.5 L9 12 L15 18.5" />
+            </svg>
           </button>
           <button
             type="button"
@@ -85,7 +87,9 @@ export default function HeroSlider() {
             onClick={() => go(index + 1)}
             aria-label="Next slide"
           >
-            <span aria-hidden="true">›</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M9 5.5 L15 12 L9 18.5" />
+            </svg>
           </button>
 
           <div className="hero-slider__dots" role="tablist" aria-label="Slide selection">

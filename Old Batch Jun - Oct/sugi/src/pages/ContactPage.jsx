@@ -81,7 +81,7 @@ export default function ContactPage() {
                   />
                 </svg>
               </span>
-              <span className="contact-card__label">Call</span>
+              <span className="contact-card__label">CALL/WHATSAPP</span>
               <span className="contact-card__value">
                 <a href={phoneTel}>{phoneDisplay}</a>
               </span>

@@ -86,7 +86,9 @@ export default function ProductGallery({ images = [], name, compact = false, lim
           onClick={() => scrollBy(-1)}
           aria-label={`Previous images of ${name}`}
         >
-          <span aria-hidden="true">‹</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <path d="M15 5.5 L9 12 L15 18.5" />
+          </svg>
         </button>
       )}
       {multiple && canNext && (
@@ -96,7 +98,9 @@ export default function ProductGallery({ images = [], name, compact = false, lim
           onClick={() => scrollBy(1)}
           aria-label={`Next images of ${name}`}
         >
-          <span aria-hidden="true">›</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <path d="M9 5.5 L15 12 L9 18.5" />
+          </svg>
         </button>
       )}
     </div>

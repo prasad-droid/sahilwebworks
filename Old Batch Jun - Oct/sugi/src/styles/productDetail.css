@@ -164,10 +164,14 @@
 }
 
 .pdetail-related__name {
+  display: block;
   padding: 0.85rem 1rem;
-  font-size: 0.95rem;
+  font-size: 1.08rem;
   font-weight: 600;
   color: var(--heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* ---------- responsive ---------- */

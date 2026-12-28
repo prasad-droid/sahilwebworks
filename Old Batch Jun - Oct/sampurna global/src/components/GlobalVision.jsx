@@ -1,5 +1,6 @@
 import React from "react";
 import { useReveal } from "../hooks/useReveal.js";
+import { sectionImages } from "../data/images.js";
 import { IconGlobe, IconArrowRight, IconTruck } from "./Icons.jsx";
 import "../styles/GlobalVision.css";
 
@@ -27,7 +28,7 @@ export default function GlobalVision({ onEnquire }) {
     >
       <div className="global__bg" aria-hidden="true">
         <img
-          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+          src={sectionImages.globalBackground}
           alt=""
           loading="lazy"
         />

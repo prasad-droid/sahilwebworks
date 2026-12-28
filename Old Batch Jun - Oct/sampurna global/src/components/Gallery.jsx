@@ -6,7 +6,7 @@ import "../styles/Gallery.css";
 
 /**
  * Apparel Gallery with an accessible lightbox.
- * All images are clearly labelled sample stock photographs and are NOT
+ * All images are clearly labelled sample imagery and are NOT
  * presented as actual Sampurnm Global inventory. Replace with real product
  * photography when available.
  */
@@ -55,8 +55,8 @@ export default function Gallery() {
           <h2 id="gallery-heading">A Closer Look at Our Collection</h2>
           <p>
             An editorial look at T-shirt styles, apparel close-ups and fashion
-            imagery. Sample stock photographs — company product photos will
-            replace these later.
+            imagery. Sample imagery — company product photos will replace these
+            later.
           </p>
         </div>
 
@@ -87,9 +87,8 @@ export default function Gallery() {
         </div>
 
         <p className="gallery__note">
-          All gallery images are licensed sample stock photographs used as
-          placeholders and are not photographs of actual Sampurnm Global
-          inventory.
+          All gallery images are sample imagery used as placeholders and are
+          not photographs of actual Sampurnm Global inventory.
         </p>
       </div>
 

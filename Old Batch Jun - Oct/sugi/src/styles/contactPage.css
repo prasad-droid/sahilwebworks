@@ -90,23 +90,24 @@ a.contact-card:hover {
   padding: 0.6rem 1.3rem;
   border-radius: 3px;
   border: 1px solid rgba(158, 87, 78, 0.25);
-  background: var(--white);
+  background: var(--moon-mist);
   font-size: 0.88rem;
   font-weight: 500;
-  color: var(--heading);
+  color: var(--copper-rust);
   transition: background 0.3s var(--ease), color 0.3s var(--ease),
     border-color 0.3s var(--ease), transform 0.3s var(--ease);
 }
 
 .contact-social a:hover {
-  background: var(--forest);
-  color: var(--white);
-  border-color: var(--forest);
+  background: var(--moon-mist);
+  color: var(--copper-rust);
+  border-color: var(--copper-rust);
   transform: translateY(-2px);
 }
 
-.contact-social a:hover .social-icon {
-  color: var(--white);
+.contact-social .social-icon--x,
+.contact-social a:hover .social-icon--x {
+  color: #000000;
 }
 
 
@@ -343,10 +344,17 @@ a.contact-card:hover {
   background: var(--moon-mist);
   color: var(--copper-rust);
   border: 2px solid var(--moon-mist);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease);
 }
 .contact-form__actions button:hover{
-  background: var(--copper-rust);
-  color: var(--moon-mist);
+  background: #f2eee6;
+  color: var(--copper-rust);
+  border-color: #f2eee6;
+}
+.contact-body__formcard .btn-dark-outline:hover {
+  background: var(--moon-mist);
+  color: var(--copper-rust);
+  border-color: var(--moon-mist);
 }
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {

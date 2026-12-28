@@ -53,9 +53,10 @@
 .enquiry-form__field input:focus,
 .enquiry-form__field select:focus,
 .enquiry-form__field textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(158, 87, 78, 0.15);
+  outline: 2px solid var(--moon-mist);
+  outline-offset: 2px;
+  border-color: var(--moon-mist);
+  box-shadow: 0 0 0 5px rgba(224, 219, 208, 0.25);
 }
 
 .enquiry-form__field input[aria-invalid="true"],
@@ -72,18 +73,27 @@
 }
 .enquiry-form__actions button{
   background: var(--moon-mist);
-  color: var(--copper-mist);
+  color: var(--copper-rust);
+  border: 2px solid var(--moon-mist);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease);
 }
 
 .enquiry-form__actions button:hover{
-  border: 1px solid var(--moon-mist);
-  background: var(--copper-mist);
-  color: var(--moon-mist);
+  background: #f2eee6;
+  color: var(--copper-rust);
+  border-color: #f2eee6;
 }
 
 .enquiry-form__actions a{
   color: var(--moon-mist);
-  border: 1px solid ;
+  border: 1px solid var(--moon-mist);
+  background: transparent;
+}
+
+.enquiry-form .btn-dark-outline:hover {
+  background: var(--moon-mist);
+  color: var(--copper-rust);
+  border-color: var(--moon-mist);
 }
 
 @media (max-width: 640px) {

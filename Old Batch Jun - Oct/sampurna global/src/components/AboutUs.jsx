@@ -1,6 +1,7 @@
 import React from "react";
 import { useReveal } from "../hooks/useReveal.js";
 import { siteConfig } from "../data/siteConfig.js";
+import { sectionImages } from "../data/images.js";
 import { IconArrowRight, IconLayers, IconPackage, IconGlobe } from "./Icons.jsx";
 import "../styles/AboutUs.css";
 
@@ -108,15 +109,15 @@ export default function AboutUs() {
           >
             <div className="about__img about__img--main">
               <img
-                src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1000&q=80"
-                alt="Neatly folded and arranged T-shirts representing an apparel supply business"
+                src={sectionImages.aboutMain}
+                alt="Modern menswear catalog representing an apparel supply business"
                 loading="lazy"
               />
             </div>
             <div className="about__img about__img--sub">
               <img
-                src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80"
-                alt="Close-up of fabric texture on a contemporary T-shirt"
+                src={sectionImages.aboutSub}
+                alt="Yellow tee and aqua tank studio portrait"
                 loading="lazy"
               />
             </div>

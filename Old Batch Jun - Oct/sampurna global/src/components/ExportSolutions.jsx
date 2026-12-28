@@ -1,5 +1,6 @@
 import React from "react";
 import { useReveal } from "../hooks/useReveal.js";
+import { sectionImages } from "../data/images.js";
 import { IconPackage, IconUsers, IconTruck, IconSparkles, IconArrowRight } from "./Icons.jsx";
 import "../styles/ExportSolutions.css";
 
@@ -45,8 +46,8 @@ export default function ExportSolutions({ onEnquire }) {
           <div className="solutions__visual">
             <div className="solutions__img">
               <img
-                src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=80"
-                alt="Shipping containers representing international export and supply operations"
+                src={sectionImages.export}
+                alt="Gray zip-up hoodie tracksuit model representing supply operations"
                 loading="lazy"
               />
             </div>

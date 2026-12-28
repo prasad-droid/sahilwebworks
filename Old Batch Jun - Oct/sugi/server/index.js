@@ -34,7 +34,21 @@ const PORT = process.env.PORT || 4000;
 
 // DATA_DIR lets a host mount persistent storage outside the code directory.
 // Locally it defaults to server/ so nothing changes for npm run dev.
-const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : __dirname;
+const DATA_DIR = (() => {
+  if (!process.env.DATA_DIR) return __dirname;
+  const dir = path.resolve(process.env.DATA_DIR);
+  try {
+    fs.mkdirSync(dir, { recursive: true });
+    fs.accessSync(dir, fs.constants.W_OK);
+    return dir;
+  } catch (err) {
+    console.warn(
+      `[sugi-admin] DATA_DIR "${dir}" is not usable (${err.code || err.message}). ` +
+        `Falling back to ${__dirname}. Data will NOT persist across deploys/restarts.`
+    );
+    return __dirname;
+  }
+})();
 const DB_FILE = path.join(DATA_DIR, "db.json");
 const UPLOAD_DIR = path.join(DATA_DIR, "uploads");
 const BUNDLED_DB = path.join(__dirname, "db.json");

@@ -1,5 +1,5 @@
-// ==========================================================================
-// SUGI ADMIN API — JSON file database
+﻿// ==========================================================================
+// SUGI ADMIN API JSON file database
 // --------------------------------------------------------------------------
 // Run with:   npm run server          (API on http://localhost:4000)
 // Data file:  server/db.json         (created automatically, human-editable)
@@ -70,7 +70,7 @@ const SEED = {
   settings: {
     siteName: "SUGI INTERNATIONAL PVT. LTD.",
     siteSub: "",
-    tagline: "Let’s Grow Together",
+    tagline: "Let's Grow Together",
     contact: {
       phone: "+91 9405000111",
       whatsapp: "919405000111",
@@ -90,7 +90,7 @@ const SEED = {
     whatsappIntro:
       "Hello SUGI INTERNATIONAL PVT. LTD., I would like to discuss an agro commodity requirement.",
     seo: {
-      title: "SUGI INTERNATIONAL PVT. LTD. — Agro Commodity Exporter & Importer from India",
+      title: "SUGI INTERNATIONAL PVT. LTD. ” Agro Commodity Exporter & Importer from India",
       description:
         "Indian agro-commodity export company connecting quality products with international B2B markets.",
     },
@@ -131,8 +131,8 @@ const SEED = {
       { id: "heroSlider", label: "Hero Slider", visible: true },
       { id: "homeIntro", label: "Home Intro (headline)", visible: true },
       { id: "about", label: "About Us (homepage)", visible: true },
-      { id: "productsIndian", label: "Products — Indian Origin", visible: true },
-      { id: "productsImported", label: "Products — Imported", visible: true },
+      { id: "productsIndian", label: "Products Indian Origin", visible: true },
+      { id: "productsImported", label: "Products Imported", visible: true },
       { id: "services", label: "Services", visible: true },
       { id: "categories", label: "Categories", visible: true },
       { id: "gallery", label: "Gallery", visible: true },
@@ -201,14 +201,20 @@ function loadDb() {
     if (saved.auth?.salt && saved.auth?.hash) db.auth = saved.auth;
   }
 
-  if (!db.auth) {
+  if (process.env.ADMIN_PASSWORD) {
+    // Explicit env override: lets the owner set/reset the password on any deploy.
+    const salt = crypto.randomBytes(16).toString('hex');
+    db.auth = { salt, hash: hashPassword(process.env.ADMIN_PASSWORD, salt) };
+    saveDb();
+    console.log('[sugi-admin] Admin password set from ADMIN_PASSWORD env var.');
+  } else if (!db.auth) {
     // First run: create the admin password (change it from Settings after login).
-    const salt = crypto.randomBytes(16).toString("hex");
-    const password = process.env.ADMIN_PASSWORD || "sugi@2026";
+    const salt = crypto.randomBytes(16).toString('hex');
+    const password = 'sugi@2026';
     db.auth = { salt, hash: hashPassword(password, salt) };
     saveDb();
-    console.log(`[sugi-admin] First run — admin password set to: ${password}`);
-    console.log("[sugi-admin] Change it from Admin Panel > Settings > Security after logging in.");
+    console.log(`[sugi-admin] First run - admin password set to: ${password}`);
+    console.log('[sugi-admin] Change it from Admin Panel > Settings > Security after logging in.');
   }
   saveDb();
 }
@@ -228,7 +234,7 @@ function verifyPassword(password) {
 }
 
 // --------------------------------------------------------------------------
-// Tokens — HMAC signed, embed a password-version so password change logs
+// Tokens HMAC signed, embed a password-version so password change logs
 // every existing session out.
 // --------------------------------------------------------------------------
 

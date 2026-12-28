@@ -40,11 +40,10 @@ export default function CertificationsSlider({ id }) {
             if (!logo && !cert.name) return null;
             return (
               <div className="certs__item" key={`${cert.name}-${i}`}>
-                {logo ? (
+                {logo && (
                   <img src={logo} alt={`${cert.name} logo`} loading="lazy" className="certs__logo" />
-                ) : (
-                  <span className="certs__name">{cert.name}</span>
                 )}
+                {cert.name && <span className="certs__name">{cert.name}</span>}
               </div>
             );
           })}

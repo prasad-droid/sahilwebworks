@@ -5,14 +5,6 @@
 .showcase-card {
   display: flex;
   flex-direction: column;
-<<<<<<< HEAD
-=======
-  background: var(--white);
-  border: 1px solid rgba(140, 123, 107, 0.18);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   height: 100%;
   overflow: hidden;
   background: #9E574E;
@@ -42,10 +34,14 @@
 }
 
 .showcase-card__name {
-  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-size: clamp(0.9rem, 1.1vw, 1.05rem);
   font-weight: 600;
   color: #E0DBD0;
   line-height: 1.2;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .showcase-card__group {
@@ -58,10 +54,6 @@
 
 .showcase-card__meta {
   margin-top: 0.5rem;
-<<<<<<< HEAD
-=======
-  border-top: 1px solid rgba(140, 123, 107, 0.15);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding-top: 0.85rem;
   border-top: 1px solid rgba(224, 219, 208, 0.35);
 }
@@ -97,36 +89,30 @@
 /* ---------- specifications table (Products page) ---------- */
 .showcase-card__specs {
   margin-top: 1rem;
+  background: var(--moon-mist);
+  border-radius: 0.25rem;
+  padding: 0.85rem;
 }
 
 .showcase-card__specs-title {
   font-family: var(--font-heading);
   font-size: 1.05rem;
-  font-weight: 600;
-  color: #E0DBD0;
+  font-weight: 700;
+  color: var(--copper-rust);
   margin-bottom: 0.6rem;
 }
 
 .showcase-card__spec-table {
   width: 100%;
   border-collapse: collapse;
-<<<<<<< HEAD
-  border: 1px solid rgba(224, 219, 208, 0.35);
+  border: 1px solid rgba(158, 87, 78, 0.3);
   font-size: 0.9rem;
-=======
-  border: 1px solid rgba(140, 123, 107, 0.3);
-  font-size: 0.88rem;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .showcase-card__spec-table th,
 .showcase-card__spec-table td {
-<<<<<<< HEAD
-=======
-  border: 1px solid rgba(140, 123, 107, 0.24);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: 0.48rem 0.7rem;
-  border: 1px solid rgba(224, 219, 208, 0.35);
+  border: 1px solid rgba(158, 87, 78, 0.3);
   text-align: left;
   vertical-align: top;
   line-height: 1.55;
@@ -134,22 +120,17 @@
 
 .showcase-card__spec-table th {
   width: 34%;
-<<<<<<< HEAD
-  background: rgba(224, 219, 208, 0.16);
-  color: #E0DBD0;
-=======
-  background: rgba(140, 123, 107, 0.07);
-  color: var(--charcoal);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
-  font-weight: 600;
+  background: rgba(158, 87, 78, 0.1);
+  color: var(--copper-rust);
+  font-weight: 700;
 }
 
 .showcase-card__spec-table td {
-  color: #E0DBD0;
+  color: var(--copper-rust);
 }
 
 .showcase-card__spec-table tbody tr:nth-child(even) td {
-  background: rgba(224, 219, 208, 0.1);
+  background: rgba(158, 87, 78, 0.05);
 }
 
 .showcase-card__actions {

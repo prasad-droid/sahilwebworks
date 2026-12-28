@@ -62,10 +62,10 @@ export default function QuotePage() {
               <h3 className="quote-form__panel-title">{panel.contactTitle}</h3>
               <ul className="quote-form__contacts">
                 <li>
-                  <a href={phoneTel}>{phoneDisplay}</a>
+                  <a href={phoneTel}>Call / WhatsApp : {phoneDisplay}</a>
                 </li>
                 <li>
-                  <a href={`mailto:${email}`}>{email}</a>
+                  <a href={`mailto:${email}`}>Email : {email}</a>
                 </li>
               </ul>
               {contact.hours && (() => {

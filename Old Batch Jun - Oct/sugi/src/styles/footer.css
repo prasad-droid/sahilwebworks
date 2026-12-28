@@ -41,7 +41,7 @@
   margin-top: 4px;
   margin-bottom: 1.2rem;
   font-size: 0.66rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold);
@@ -50,8 +50,9 @@
 .footer__desc {
   max-width: 42ch;
   font-size: 0.94rem;
+  font-weight: 600;
   line-height: 1.9;
-  color: rgba(224, 219, 208, 0.66);
+  color: rgba(224, 219, 208, 0.82);
 }
 
 /* ---------- social ---------- */
@@ -68,37 +69,45 @@
   width: 38px;
   height: 38px;
   border-radius: 3px;
-  background: rgba(224, 219, 208, 0.06);
+  background: rgba(224, 219, 208, 0.08);
   border: 1px solid rgba(224, 219, 208, 0.16);
   color: var(--white);
-  transition: background 0.3s var(--ease), color 0.3s var(--ease),
-    border-color 0.3s var(--ease);
+  transition: background 0.3s var(--ease), border-color 0.3s var(--ease),
+    transform 0.3s var(--ease);
 }
 
 .footer__social a:hover {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--white);
+  background: rgba(224, 219, 208, 0.16);
+  border-color: rgba(224, 219, 208, 0.35);
+  transform: translateY(-2px);
 }
 
-.social-icon--linkedin,
-.social-icon--facebook,
-.social-icon--instagram,
-.social-icon--x,
+.social-icon--linkedin {
+  color: #0A66C2;
+}
+
+.social-icon--facebook {
+  color: #1877F2;
+}
+
+.social-icon--instagram {
+  color: #E4405F;
+}
+
+.social-icon--x {
+  color: #FFFFFF;
+}
+
 .social-icon--youtube {
-  color: inherit;
-}
-
-.footer__social a:hover .social-icon {
-  color: var(--copper-rust);
+  color: #FF0000;
 }
 
 /* ---------- columns ---------- */
 .footer__heading {
   margin-bottom: 1.2rem;
   font-family: var(--font-body);
-  font-size: 0.74rem;
-  font-weight: 600;
+  font-size: 0.9rem;
+  font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--white);
@@ -112,7 +121,8 @@
 
 .footer__link {
   font-size: 0.94rem;
-  color: rgba(224, 219, 208, 0.72);
+  font-weight: 600;
+  color: rgba(224, 219, 208, 0.82);
   transition: color 0.3s var(--ease);
 }
 
@@ -121,13 +131,28 @@
 }
 
 .footer__link--static:hover {
-  color: rgba(224, 219, 208, 0.72);
+  color: rgba(224, 219, 208, 0.82);
   cursor: default;
+}
+
+.footer__contact-label {
+  font-weight: 700;
+  color: rgba(224, 219, 208, 0.92);
+}
+
+.footer__contact-address {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.footer__link--inline {
+  display: inline;
 }
 
 /* ---------- map ---------- */
 .footer__map {
-  aspect-ratio: 4 / 3;
+  min-height: 280px;
+  height: 280px;
   overflow: hidden;
   border: 1px solid rgba(224, 219, 208, 0.16);
   border-radius: 3px;
@@ -150,7 +175,8 @@
 
 .footer__bottom p {
   font-size: 0.82rem;
-  color: rgba(224, 219, 208, 0.56);
+  font-weight: 700;
+  color: rgba(224, 219, 208, 0.82);
   letter-spacing: 0.02em;
 }
 

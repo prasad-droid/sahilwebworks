@@ -24,20 +24,15 @@
 
 .quote-form__intro {
   color: var(--muted);
+  text-align: center;
   margin: 0.9rem 0 0;
   line-height: 1.7;
 }
 
 .quote-form__card {
   grid-area: card;
-<<<<<<< HEAD
-=======
-  background: var(--white);
-  border: 1px solid rgba(140, 123, 107, 0.16);
-  border-radius: var(--radius);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: clamp(1.3rem, 3vw, 2.2rem);
-  background: var(--white);
+  background: var(--copper-rust);
   border: 1px solid rgba(202, 202, 202, 0.65);
   border-radius: var(--radius);
 }
@@ -51,15 +46,10 @@
 }
 
 .quote-form__panel {
-<<<<<<< HEAD
-=======
-  background: var(--white);
-  border: 1px solid rgba(140, 123, 107, 0.16);
-  border-radius: var(--radius);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding: 1.6rem 1.5rem;
   background: var(--white);
-  border: 1px solid rgba(202, 202, 202, 0.65);
+  border: 1px solid var(--copper-rust);
+  border-left: 5px solid var(--copper-rust);
   border-radius: var(--radius);
 }
 
@@ -103,11 +93,7 @@
 
 .quote-form__hours {
   margin-top: 1.2rem;
-<<<<<<< HEAD
   border-top: 1px solid rgba(158, 87, 78, 0.14);
-=======
-  border-top: 1px solid rgba(140, 123, 107, 0.14);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   padding-top: 0.9rem;
   display: flex;
   flex-direction: column;
@@ -122,6 +108,7 @@
 }
 
 .quote-form__hours dt {
+  font-weight: 500;
   color: var(--muted);
 }
 

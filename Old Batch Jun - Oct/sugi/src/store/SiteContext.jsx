@@ -30,7 +30,6 @@ const DEFAULT = {
       email: EMAIL,
       address: ADDRESS,
       city: "",
-      country: "India",
       hours: "Monday - Saturday · 9:00 AM - 6:00 PM (IST)",
     },
     social: {},

@@ -23,11 +23,11 @@
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: var(--heading);
+  color: var(--moon-mist);
 }
 
 .enquiry-form__field .req {
-  color: var(--gold);
+  color: var(--moon-mist);
 }
 
 .enquiry-form__field input,
@@ -36,13 +36,8 @@
   width: 100%;
   padding: 0.85rem 1rem;
   background: var(--white);
-<<<<<<< HEAD
   border: 1px solid rgba(202, 202, 202, 0.8);
   border-radius: 3px;
-=======
-  border: 1.5px solid rgba(140, 123, 107, 0.28);
-  border-radius: 0.7rem;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-family: var(--font-body);
   font-size: 1rem;
   color: var(--heading);
@@ -75,6 +70,21 @@
   gap: 1rem;
   margin-top: 1.6rem;
 }
+.enquiry-form__actions button{
+  background: var(--moon-mist);
+  color: var(--copper-mist);
+}
+
+.enquiry-form__actions button:hover{
+  border: 1px solid var(--moon-mist);
+  background: var(--copper-mist);
+  color: var(--moon-mist);
+}
+
+.enquiry-form__actions a{
+  color: var(--moon-mist);
+  border: 1px solid ;
+}
 
 @media (max-width: 640px) {
   .enquiry-form__grid {
@@ -105,12 +115,12 @@
 .enquiry-products__title {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--heading);
+  color: var(--moon-mist);
 }
 
 .enquiry-products__hint {
   font-size: 0.82rem;
-  color: var(--muted);
+  color: var(--moon-mist);
 }
 
 .enquiry-product-row {
@@ -173,6 +183,8 @@
 
 .enquiry-products__add {
   align-self: flex-start;
+  color: var(--moon-mist);
+  border: 1px solid var(--moon-mist);
 }
 
 @media (max-width: 980px) {

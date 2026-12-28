@@ -17,7 +17,7 @@ const FIELDS = [
   { name: "fullName", label: "Full Name", type: "text", required: true },
   { name: "company", label: "Company Name", type: "text", required: true },
   { name: "email", label: "Email", type: "email", required: true },
-  { name: "phone", label: "Phone / WhatsApp", type: "tel", required: true },
+  { name: "phone", label: "Contact Number / WhatsApp", type: "tel", required: true },
   { name: "country", label: "Country", type: "text", required: true },
 ];
 
@@ -136,9 +136,6 @@ export default function EnquiryForm() {
           Your enquiry has been received. Our team will get back to you
           regarding your sourcing requirement.
         </p>
-        <button className="btn btn-dark-outline" onClick={() => { setStatus("idle"); setValues({}); setItems([emptyItem()]); }}>
-          Send Another Enquiry
-        </button>
       </div>
     );
   }

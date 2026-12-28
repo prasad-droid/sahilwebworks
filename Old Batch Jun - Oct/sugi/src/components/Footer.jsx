@@ -26,9 +26,10 @@ export default function Footer() {
   const phoneDisplay = contact.phone || PHONE_DISPLAY;
   const phoneTel = `tel:${String(phoneDisplay).replace(/[^\d+]/g, "")}`;
   const email = contact.email || EMAIL;
-  const address = contact.address || contact.city
+  const rawAddress = contact.address || contact.city
     ? [contact.address, contact.city, contact.country].filter(Boolean).join(", ")
     : ADDRESS;
+  const address = rawAddress.replace(/,?\s*India,?\s*India\s*\.?$/i, ", India.").trim();
   const socialLinks = socialFromSettings(settings?.social);
   const description = footer.description || settings?.footerNote || "";
 
@@ -78,14 +79,24 @@ export default function Footer() {
           <div className="footer__col">
             <h3 className="footer__heading">{footer.contactHeading || "Contact"}</h3>
             <ul className="footer__contact">
-              <li>
-                <a href={`mailto:${email}`} className="footer__link">{email}</a>
+              <li className="footer__contact-item">
+                <span className="footer__contact-label">Email : </span>
+                <a href={`mailto:${email}`} className="footer__link footer__link--inline">{email}</a>
               </li>
-              <li>
-                <a href={phoneTel} className="footer__link">{phoneDisplay}</a>
+              <li className="footer__contact-item">
+                <span className="footer__contact-label">Call/WhatsApp : </span>
+                <a href={phoneTel} className="footer__link footer__link--inline">{phoneDisplay}</a>
               </li>
-              <li>
-                <span className="footer__link footer__link--static">{address}</span>
+              <li className="footer__contact-item footer__contact-item--address">
+                <span className="footer__contact-label">Address :</span>
+                <span className="footer__contact-address footer__link footer__link--static">
+                  {address.split(/,\s*(?=Pune\b)/i).map((part, i, arr) => (
+                    <span key={i}>
+                      {part}{i < arr.length - 1 ? "," : ""}
+                      {i < arr.length - 1 && <br />}
+                    </span>
+                  ))}
+                </span>
               </li>
             </ul>
           </div>

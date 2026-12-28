@@ -9,13 +9,8 @@
   position: sticky;
   top: 0;
   z-index: 900;
-<<<<<<< HEAD
   background: #9d574f;
   border-bottom: 1px solid rgba(224, 219, 208, 0.25);
-=======
-  background: var(--white);
-  border-bottom: 1px solid rgba(107, 76, 59, 0.12);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .header__inner {
@@ -26,31 +21,33 @@
   padding-bottom: 0;
 }
 
-.header_row_one{
+.header_row_one {
   width: 100%;
   display: flex;
   justify-content: space-around;
-  padding: 20px 10px;
+  align-items: center;
+  padding: 22px 10px 30px;
 }
 
 .header__brand {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 1.1rem;
   min-width: 0;
 }
 
 .header__logo {
-  width: 48px;
-  height: 48px;
+  width: 62px;
+  height: 62px;
   flex-shrink: 0;
   border-radius: 3px;
   object-fit: cover;
-<<<<<<< HEAD
   background: transparent;
-=======
-  background: #2C2420;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
+  transition: transform 0.3s ease;
+}
+
+.header__logo:hover {
+  transform: scale(1.08);
 }
 
 .header__brand-text {
@@ -58,26 +55,30 @@
   flex-direction: column;
   min-width: 0;
   line-height: 1.15;
+  position: relative;
 }
 
 .header__brand-name {
   font-family: var(--font-heading);
-  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #e0dbd0;
   white-space: nowrap;
 }
 
-<<<<<<< HEAD
 .header__brand-tag {
-  margin-top: 4px;
-  font-size: clamp(0.62rem, 1.2vw, 0.72rem);
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  font-family: "Open Sans", var(--font-body);
+  font-size: clamp(0.58rem, 0.95vw, 0.7rem);
   font-weight: 600;
   font-style: italic;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #e0dbd0;
+  white-space: nowrap;
 }
 
 .header__actions {
@@ -93,6 +94,7 @@
 .header__cta {
   padding: 0.68rem 1.25rem;
   font-size: 0.88rem;
+  font-weight: 700;
   white-space: nowrap;
 }
 
@@ -131,18 +133,10 @@
 }
 
 /* Second row: centered navigation */
-.header__nav {  
+.header__nav {
   width: 100%;
   background: #e0dbd0;
   border-top: 1px solid rgba(157, 87, 79, 0.18);
-=======
-.header__nav {
-  position: sticky;
-  top: 0;
-  z-index: 900;
-  border-top: 1px solid rgba(193, 154, 107, 0.28);
-  background: #6B4C3B;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .header__links {
@@ -156,15 +150,11 @@
 .header__link {
   position: relative;
   display: inline-block;
-  padding: 0.85rem 0;
+  padding: 0.55rem 0;
   font-size: 0.95rem;
   font-weight: 500;
-<<<<<<< HEAD
   color: #9d574f;
   white-space: nowrap;
-=======
-  color: #EAE1D6;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   transition: color 0.3s var(--ease);
 }
 
@@ -172,23 +162,15 @@
   content: "";
   position: absolute;
   left: 0;
-  bottom: 0.7rem;
+  bottom: 0.42rem;
   width: 0;
   height: 2px;
-<<<<<<< HEAD
   background: #9d574f;
-=======
-  background: #DCC9AE;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   transition: width 0.3s var(--ease);
 }
 
 .header__link:hover {
-<<<<<<< HEAD
   color: #7d3f38;
-=======
-  color: #DCC9AE;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
 }
 
 .header__link:hover::after,
@@ -197,11 +179,7 @@
 }
 
 .header__link.is-active {
-<<<<<<< HEAD
   color: #7d3f38;
-=======
-  color: #DCC9AE;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   font-weight: 600;
 }
 
@@ -228,16 +206,9 @@
   .header__nav {
     order: 3;
     display: none;
-<<<<<<< HEAD
     margin-top: 0.65rem;
     background: #e0dbd0;
     border-top: 1px solid rgba(157, 87, 79, 0.18);
-=======
-    position: static;
-    background: #6B4C3B;
-    border-top: none;
-    box-shadow: var(--shadow-lg);
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   }
 
   .header__nav--open {
@@ -253,7 +224,6 @@
   }
 
   .header__link {
-<<<<<<< HEAD
     padding: 0.9rem 0;
     border-bottom: 1px solid rgba(157, 87, 79, 0.15);
     color: #9d574f;
@@ -267,16 +237,6 @@
   .header__link.is-active {
     color: #7d3f38;
     border-bottom-color: rgba(157, 87, 79, 0.4);
-=======
-    color: #EAE1D6;
-    font-size: 1.05rem;
-    padding: 0.85rem 0;
-    border-bottom: 1px solid rgba(234, 225, 214, 0.18);
-  }
-
-  .header__link.is-active {
-    color: #DCC9AE;
->>>>>>> 254ee7fe51daf28e4ca0c83cee7e5a2b06488257
   }
 
   .header__link-cta {
@@ -299,16 +259,16 @@
 
 @media (max-width: 560px) {
   .header__logo {
-    width: 42px;
-    height: 42px;
+    width: 52px;
+    height: 52px;
   }
 
   .header__brand {
-    gap: 0.6rem;
+    gap: 0.75rem;
   }
 
   .header__brand-name {
-    font-size: clamp(0.8rem, calc(6.2vw - 8px), 1.12rem);
+    font-size: clamp(0.9rem, calc(6.5vw - 8px), 1.2rem);
     letter-spacing: 0.02em;
     white-space: nowrap;
   }

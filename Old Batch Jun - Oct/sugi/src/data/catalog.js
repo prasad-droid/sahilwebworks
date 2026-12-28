@@ -98,7 +98,7 @@ const NAMES = {
   "fennel-seeds": "Fennel Seeds",
   "sweet-corn": "Sweet Corn",
   maize: "Maize",
-  "semi-husked-coconut": "Semi Husked Coconut",
+  "semi-husked-coconut": "Coconut (Semi Husked)",
   raisins: "Raisins",
   "cashew-in-shell": "Cashew (In Shell)",
   "cashew-kernels": "Cashew (Kernels - Whole)",

@@ -55,7 +55,7 @@ const EXPORT_LIST = [
   "Okra",
   "Sweet Corn",
   "Maize",
-  "Semi-Husked Coconuts",
+  "Coconut (Semi Husked)",
   "Fresh Vegetables",
   "Fresh Fruits",
   "Indian Spices",
@@ -71,7 +71,7 @@ const EXPORT_GROUPS = [
       "Fresh Vegetables — Onions, Ginger, Green Chilli, Tomatoes, Okra",
       "Fresh Fruits — Bananas, Pomegranates, Mangoes, Grapes",
       "Spices — Green Cardamom, Cloves, Cinnamon, Turmeric, Black Pepper, Red Chilli, Cumin Seeds, Fennel Seeds",
-      "Other Products —  Sweet Corn, Maize, Semi Husked Coconut, Raisins"
+      "Other Products —  Sweet Corn, Maize, Coconut (Semi Husked), Raisins"
     ],
   },
   {
@@ -274,7 +274,7 @@ export const DEFAULT_CONTENT = {
     badgeBottom: "WORLD",
     ctaLabel: "Discover More About Us",
     paragraphs: [
-      "Sugi International Pvt. Ltd. is a leading exporter of Indian origin fresh fruits, vegetables, spices, Sweet Corn, Maize, Semi Husked Coconuts & Raisins and other agricultural products from India.",
+      "Sugi International Pvt. Ltd. is a leading exporter of Indian origin fresh fruits, vegetables, spices, Sweet Corn, Maize, Coconuts (Semi Husked) & Raisins and other agricultural products from India.",
       "We also import premium dry fruits from worldwide suppliers and process them in our world class processing units and export to the global market.",
       "We specialize in supplying premium-quality products to wholesalers, supermarkets, distributors, retailers, and importers across the world. We distribute our imported dry fruits in the PAN India market.",
       "With a strong network of experienced farmers, modern packing facilities, and efficient logistics, we ensure every shipment meets international quality and food safety standards. Our commitment to freshness, reliability, and customer satisfaction has made us a trusted export partner in the global agricultural industry.",

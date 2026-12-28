@@ -30,7 +30,7 @@ export default function ContactPage() {
   const waTel = contact.whatsapp || WHATSAPP_TEL;
   const waHref = `https://wa.me/${String(waTel).replace(/[^\d]/g, "")}`;
   const address =
-    [contact.address, contact.city, contact.country].filter(Boolean).join(", ") ||
+    [contact.address, contact.city].filter(Boolean).join(", ") ||
     ADDRESS;
   const socials = socialLinks(settings?.social);
   const hoursRaw = contact.hours || "Monday - Saturday | 9:00 AM \u2013 6:00 PM (IST)";
@@ -81,14 +81,11 @@ export default function ContactPage() {
                   />
                 </svg>
               </span>
-              <span className="contact-card__label">Call/WhatsApp</span>
+              <span className="contact-card__label">Call</span>
               <span className="contact-card__value">
                 <a href={phoneTel}>{phoneDisplay}</a>
-                {" | "}
-                <a href={waHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
               </span>
             </div>
-
             <div className="contact-card reveal">
               <span className="contact-card__icon" aria-hidden="true">
                 <svg
@@ -154,7 +151,6 @@ export default function ContactPage() {
       <section className="contact-body section-pad">
         <div className="container contact-body__grid">
           <div className="contact-body__form reveal">
-            <p className="eyebrow">{form.eyebrow}</p>
             <h2 className="section-title">{form.title}</h2>
             <p className="contact-body__intro">
               {form.text}
@@ -202,12 +198,12 @@ export default function ContactPage() {
             <p className="contact-partner__text">{partner.text}</p>
           </div>
           <div className="contact-partner__actions">
-            <Link to="/contact" className="btn btn-primary">
+            <a href="https://wa.me/+917498703011" className="btn btn-primary">
               {partner.primaryLabel}
               <span className="btn-arrow" aria-hidden="true">
                 &rarr;
               </span>
-            </Link>
+            </a>
             <a href={`mailto:${email}`} className="btn btn-dark-outline">
               {partner.secondaryLabel}
             </a>

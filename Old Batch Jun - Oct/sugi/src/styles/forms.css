@@ -4,13 +4,13 @@
    ========================================================================== */
 
 .req {
-  color: #b3453a;
+  color: var(--moon-mist);
   font-weight: 700;
 }
 
 .form-error {
   font-size: 0.78rem;
-  color: #b3453a;
+  color: var(--moon-mist);
   line-height: 1.4;
 }
 
@@ -46,11 +46,11 @@
 .form-success__title {
   font-size: 1.8rem;
   margin-bottom: 0.6rem;
-  color: var(--heading);
+  color: var(--moon-mist);
 }
 
 .form-success__text {
-  color: var(--muted);
+  color: var(--moon-mist);
   margin-bottom: 1.5rem;
   line-height: 1.7;
 }

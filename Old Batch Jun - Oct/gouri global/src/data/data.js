@@ -37,11 +37,11 @@ export const about = {
 export const products = [
   {
     id: 'gir-cow-ghee',
-    name: 'Gir Cow Ghee',
+    name: 'Ghee',
     description:
-      'GOURISH Premium Gir Cow Ghee is crafted from carefully selected Gir cow milk and processed with a focus on purity, quality and authentic Indian tradition. Our ghee is suitable for domestic and international markets and is offered in convenient retail and bulk packaging options.',
-    image: '/images/gir-cow-ghee-featured.jpeg',
-    imageAlt: 'Gir Cow Ghee in a premium jar',
+      'GOURISH Premium Ghee is crafted from carefully selected milk and processed with a focus on purity, quality and authentic Indian tradition. Our ghee is suitable for domestic and international markets and is offered in convenient retail and bulk packaging options.',
+    image: '/images/ghee-product.jpeg',
+    imageAlt: 'Ghee in a premium jar',
     hsCode: '04059020',
     sizes: '250 ml, 500 ml, 1000 ml',
     packaging: 'Hygienically packed in Glass Jar containers designed to help maintain product quality during storage and transportation. Export and bulk packaging options are available based on buyer requirements.',
@@ -244,4 +244,4 @@ export const targetCustomers = [
     title: 'International Buyers',
     description: 'For buyers looking to source Indian products.',
   },
-]
+]

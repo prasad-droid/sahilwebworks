@@ -26,7 +26,7 @@ export default function ProductSection() {
             <span className="section-eyebrow">Our Range</span>
             <h2 className="section-title">Our Featured Product</h2>
             <p className="section-subtitle">
-              Gir Cow Ghee — Bringing the richness of Indian tradition to global markets.
+              Ghee — Bringing the richness of Indian tradition to global markets.
             </p>
           </Reveal>
         </div>
@@ -36,7 +36,7 @@ export default function ProductSection() {
           <div className="product__featured">
             <div className="product__featured-media">
               <img
-                src="/images/gir-cow-ghee-featured.jpeg"
+                src="/images/ghee-product.jpeg"
                 alt="Gir Cow Ghee and the GOURI GLOBAL TRADE product range"
                 className="product__featured-image"
                 loading="lazy"

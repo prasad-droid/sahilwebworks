@@ -22,9 +22,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 20px;
   height: var(--header-height);
   width: 100%;
+  padding: 0 4px;
 }
 
 .logo {
@@ -158,6 +159,7 @@
   }
   .header-inner {
     gap: 12px;
+    padding: 0 4px;
   }
 }
 

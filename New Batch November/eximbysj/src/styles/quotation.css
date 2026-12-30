@@ -1,0 +1,181 @@
+/* ========================================
+   Quotation Section Styles
+   ======================================== */
+
+.quotation {
+  background: var(--color-white);
+}
+
+.quotation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  align-items: start;
+}
+
+.quotation-info h2 {
+  font-size: 2.25rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.quotation-info p {
+  font-size: 1.0625rem;
+  color: var(--color-dark-charcoal);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.quotation-features {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quotation-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.quotation-feature-icon {
+  width: 40px;
+  height: 40px;
+  background: var(--color-warm-beige);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-deep-forest-green);
+  flex-shrink: 0;
+}
+
+.quotation-feature-text h4 {
+  font-size: 1.0625rem;
+  color: var(--color-deep-forest-green);
+  margin-bottom: 0.25rem;
+}
+
+.quotation-feature-text p {
+  font-size: 0.95rem;
+  color: var(--color-dark-charcoal);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.quotation-form-wrapper {
+  background: var(--color-off-white);
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid #f0f0e8;
+}
+
+.quotation-form-wrapper h3 {
+  font-size: 1.5rem;
+  color: var(--color-deep-forest-green);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.quotation-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.quotation-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.quotation-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.quotation-form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-deep-forest-green);
+}
+
+.quotation-form-group input,
+.quotation-form-group select,
+.quotation-form-group textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e8e8e0;
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  font-size: 0.95rem;
+  color: var(--color-dark-charcoal);
+  transition: all var(--transition-fast);
+}
+
+.quotation-form-group input:focus,
+.quotation-form-group select:focus,
+.quotation-form-group textarea:focus {
+  border-color: var(--color-deep-forest-green);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(24, 63, 53, 0.1);
+}
+
+.quotation-form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.quotation-checkbox-group {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.quotation-checkbox-group input {
+  width: auto;
+  margin-top: 0.15rem;
+}
+
+.quotation-checkbox-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-dark-charcoal);
+  margin: 0;
+  cursor: pointer;
+}
+
+.quotation-submit {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+}
+
+.quotation-whatsapp {
+  margin-top: var(--spacing-lg);
+  text-align: center;
+}
+
+.quotation-whatsapp p {
+  font-size: 0.95rem;
+  color: var(--color-dark-charcoal);
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 992px) {
+  .quotation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .quotation-form {
+    grid-template-columns: 1fr;
+  }
+  .quotation-form-wrapper {
+    padding: 1.5rem;
+  }
+  .quotation-info h2 {
+    font-size: 1.75rem;
+  }
+}

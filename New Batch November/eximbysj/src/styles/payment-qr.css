@@ -1,0 +1,121 @@
+/* ========================================
+   Payment QR Section Styles
+   ======================================== */
+
+.payment-qr {
+  background: var(--color-white);
+  padding: var(--spacing-xl) 0;
+}
+
+.payment-qr-hidden {
+  display: none;
+}
+
+.payment-qr-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+  text-align: center;
+}
+
+.payment-qr-content {
+  background: var(--color-off-white);
+  padding: 3rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid #f0f0e8;
+}
+
+.payment-qr-content h2 {
+  font-size: 2rem;
+  color: var(--color-deep-forest-green);
+  margin-bottom: var(--spacing-md);
+}
+
+.payment-qr-content p {
+  font-size: 1rem;
+  color: var(--color-dark-charcoal);
+  margin-bottom: var(--spacing-lg);
+}
+
+.payment-qr-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.payment-qr-image-wrapper {
+  display: inline-block;
+  background: var(--color-white);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  border: 1px solid #e8e8e0;
+}
+
+.payment-qr-image-wrapper img {
+  max-width: 220px;
+  height: auto;
+  display: block;
+}
+
+.payment-qr-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.payment-qr-download,
+.payment-qr-enlarge {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all var(--transition-base);
+}
+
+.payment-qr-download {
+  background: var(--color-deep-forest-green);
+  color: var(--color-white);
+  border: 2px solid var(--color-deep-forest-green);
+}
+
+.payment-qr-download:hover {
+  background: var(--color-dark-charcoal);
+  transform: translateY(-2px);
+}
+
+.payment-qr-enlarge {
+  background: transparent;
+  color: var(--color-deep-forest-green);
+  border: 2px solid var(--color-deep-forest-green);
+}
+
+.payment-qr-enlarge:hover {
+  background: var(--color-deep-forest-green);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.payment-qr-note {
+  margin-top: var(--spacing-lg);
+  font-size: 0.875rem;
+  color: var(--color-olive-green);
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .payment-qr-content {
+    padding: 2rem 1.5rem;
+  }
+  .payment-qr-content h2 {
+    font-size: 1.5rem;
+  }
+  .payment-qr-image-wrapper img {
+    max-width: 180px;
+  }
+  .payment-qr-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" role="img" aria-label="KARVY ENGINEERING - Infinite Solutions">
+  <defs>
+    <linearGradient id="kg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F08A55"/>
+      <stop offset="100%" style="stop-color:#D95E24"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon mark -->
+  <rect x="0" y="10" width="58" height="58" rx="10" fill="#14233C"/>
+  <path d="M12 56 L12 24 L20 24 L20 37 L30 24 L40 24 L27 40 L41 56 L31 56 L20 42 L20 56 Z" fill="url(#kg)"/>
+  <path d="M36 56 L36 24 L50 24 L50 30 L43 30 L43 37 L49 37 L49 43 L43 43 L43 50 L50 50 L50 56 Z" fill="#E8EDF2"/>
+  <rect x="12" y="60" width="38" height="2.5" rx="1" fill="#E86A2C"/>
+  <!-- Wordmark -->
+  <text x="72" y="40" font-family="Barlow, Arial Black, sans-serif" font-size="34" font-weight="800" letter-spacing="2" fill="#14233C">KARVY</text>
+  <text x="72" y="62" font-family="Barlow, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="5.5" fill="#5A6778">ENGINEERING</text>
+  <text x="73" y="79" font-family="DM Sans, Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="4.2" fill="#D95E24">INFINITE SOLUTIONS</text>
+</svg>

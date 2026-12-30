@@ -6,13 +6,13 @@
   position: relative;
   overflow: hidden;
   padding: clamp(3.5rem, 6vw, 5rem) 0;
-  color: var(--white);
-  background: var(--copper-rust);
+  color: var(--copper-rust);
+  background: radial-gradient(circle at 18% 15%, rgba(158, 87, 78, 0.24), rgba(0, 0, 0, 0) 55%), linear-gradient(120deg, rgb(249, 251, 251) 0%, rgb(231, 240, 242) 55%, rgb(224, 219, 208) 100%);
 }
 
 .quote-cta__title,
 .quote-cta__text {
-  color: var(--on-highlight);
+  color: var(--copper-rust);
   font-weight: 600;
 }
 
@@ -36,7 +36,7 @@
 
 .quote-cta__title {
   margin-bottom: 1rem;
-  color: var(--on-highlight);
+  color: var(--copper-rust);
   font-size: clamp(1.8rem, 4vw, 2.75rem);
   font-weight: 700;
   line-height: 1.2;
@@ -44,7 +44,7 @@
 }
 
 .quote-cta__text {
-  color: var(--on-highlight);
+  color: var(--copper-rust);
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.9;
@@ -61,18 +61,23 @@
 }
 
 .quote-cta .btn-gold {
-  background: var(--on-highlight);
-  color: var(--copper-rust);
+  background: var(--copper-rust);
+  color: var(--on-highlight);
 }
 
 .quote-cta .btn-gold:hover {
-  background: #d6cfc2;
+  background: #7F453E;
+}
+
+.quote-cta .btn-outline {
+  border-color: var(--copper-rust);
+  color: var(--copper-rust);
 }
 
 .quote-cta .btn-outline:hover {
-  background: var(--moon-mist);
-  color: var(--copper-rust);
-  border-color: var(--moon-mist);
+  background: var(--copper-rust);
+  color: var(--on-highlight);
+  border-color: var(--copper-rust);
 }
 
 @media (max-width: 860px) {

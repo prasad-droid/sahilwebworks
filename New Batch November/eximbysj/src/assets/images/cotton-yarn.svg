@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F3EFE5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FAFAF7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+  <!-- Cotton yarn cones -->
+  <path d="M200 200 L200 400 Q200 440 240 440 L280 440 Q320 440 320 400 L320 200 Q320 160 280 160 L240 160 Q200 160 200 200 Z" fill="#FAFAF7" stroke="#202A28" stroke-width="4" />
+  <path d="M260 220 L260 380 Q260 420 220 420 L180 420 Q140 420 140 380 L140 220 Q140 180 180 180 L220 180 Q260 180 260 220 Z" fill="#F3EFE5" stroke="#183F35" stroke-width="3" />
+  <path d="M450 180 L450 380 Q450 420 490 420 L530 420 Q570 420 570 380 L570 180 Q570 140 530 140 L490 140 Q450 140 450 180 Z" fill="#FAFAF7" stroke="#202A28" stroke-width="4" />
+  <path d="M510 200 L510 360 Q510 400 550 400 L590 400 Q630 400 630 360 L630 200 Q630 160 590 160 L550 160 Q510 160 510 200 Z" fill="#F3EFE5" stroke="#183F35" stroke-width="3" />
+  <text x="400" y="560" font-family="serif" font-size="28" fill="#183F35" text-anchor="middle" font-weight="bold">Cotton Yarn</text>
+  <text x="400" y="590" font-family="sans-serif" font-size="16" fill="#74866A" text-anchor="middle">Textile Products</text>
+</svg>

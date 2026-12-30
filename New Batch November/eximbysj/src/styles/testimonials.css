@@ -1,0 +1,64 @@
+/* ========================================
+   Testimonials Section Styles
+   ======================================== */
+
+.testimonials {
+  background: var(--color-off-white);
+}
+
+.testimonials-hidden {
+  display: none;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.testimonial-card {
+  background: var(--color-white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #f0f0e8;
+}
+
+.testimonial-rating {
+  color: var(--color-gold-accent);
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+
+.testimonial-text {
+  font-size: 1rem;
+  color: var(--color-dark-charcoal);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testimonial-author img {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-circle);
+  object-fit: cover;
+}
+
+.testimonial-author-info h4 {
+  font-size: 1rem;
+  color: var(--color-deep-forest-green);
+  margin-bottom: 0.25rem;
+}
+
+.testimonial-author-info p {
+  font-size: 0.875rem;
+  color: var(--color-dark-charcoal);
+  margin: 0;
+}

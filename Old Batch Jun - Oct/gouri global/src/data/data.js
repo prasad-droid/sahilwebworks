@@ -203,7 +203,7 @@ export const socialLinks = [
   { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/gouri-global-trade-undefined-58045b428' },
 ];
 
-// Online store link — used by the "Buy Online" buttons.
+// Online store link — used by the footer marketplace links.
 export const onlineStoreLink = 'https://dealdosti.co.in/store/gouri-global-trade-146';
 
 // Marketplace product links shown in the footer.

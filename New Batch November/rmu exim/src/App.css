@@ -1,0 +1,15 @@
+﻿/* App-level */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Shared section spacing */
+section {
+  scroll-margin-top: 88px;
+}

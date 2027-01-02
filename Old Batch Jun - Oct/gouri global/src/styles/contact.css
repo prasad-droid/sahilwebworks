@@ -209,6 +209,13 @@
   font-size: 0.95rem;
 }
 
+.quote-form__success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .contact__grid {

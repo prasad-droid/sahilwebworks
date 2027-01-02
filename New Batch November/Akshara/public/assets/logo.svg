@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="AKSHARA NOVAA EXIM logo">
+  <rect x="2" y="2" width="92" height="92" rx="20" fill="#172D46"/>
+  <rect x="2" y="2" width="92" height="92" rx="20" fill="none" stroke="#C6A15A" stroke-width="3"/>
+  <!-- Letter A formed like woven thread -->
+  <path d="M48 18 L72 74 L61 74 L48 42 L35 74 L24 74 Z" fill="#C6A15A"/>
+  <rect x="37" y="56" width="22" height="5" rx="2.5" fill="#287C78"/>
+  <!-- Thread swoosh -->
+  <path d="M20 78 C34 68, 62 68, 76 78 C62 84, 34 84, 20 78 Z" fill="#287C78" opacity="0.95"/>
+  <circle cx="48" cy="26" r="3.2" fill="#FFFFFF"/>
+</svg>

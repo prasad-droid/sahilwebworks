@@ -21,19 +21,14 @@ const heroSlides = [
     alt: 'GOURI GLOBAL TRADE product — slide 2',
   },
   {
-    src: '/images/slide-3.jpeg',
-    label: 'Product 3',
-    alt: 'GOURI GLOBAL TRADE product — slide 3',
+    src: '/images/ghee-product.jpeg',
+    label: 'Gir Cow Ghee',
+    alt: 'GOURISH Premium Gir Cow Ghee jar',
   },
   {
     src: '/images/slide-4.jpeg',
     label: 'Product 4',
     alt: 'GOURI GLOBAL TRADE product — slide 4',
-  },
-  {
-    src: '/images/slide-5.jpeg',
-    label: 'Product 5',
-    alt: 'GOURI GLOBAL TRADE product — slide 5',
   },
 ];
 

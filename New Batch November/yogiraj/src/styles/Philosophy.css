@@ -1,0 +1,87 @@
+.philosophy {
+  background: linear-gradient(180deg, #f7fbff 0%, #fffef9 100%);
+}
+
+.philo-blue { color: var(--blue); }
+.philo-green { color: #6aaa61; }
+.philo-peach { color: #e08a5f; }
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.philo-card {
+  border-radius: 28px;
+  padding: 34px 26px;
+  text-align: center;
+  border: 1px solid rgba(36,54,80,0.06);
+  box-shadow: 0 8px 24px rgba(36, 54, 80, 0.05);
+  transition: transform var(--transition), box-shadow var(--transition);
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.philo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.philo-blue { background: #f0f6ff; }
+.philo-yellow { background: #fffbee; }
+.philo-green { background: #f3faf2; }
+.philo-peach { background: #fff7f2; }
+
+/* fix heading color spans not affected by card bg */
+.section-heading .philo-blue { background: none; }
+.section-heading .philo-yellow { background: none; }
+.section-heading .philo-green { background: none; }
+.section-heading .philo-peach { background: none; }
+
+.philo-icon {
+  width: 74px;
+  height: 74px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(36,54,80,0.06);
+}
+
+.philo-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.philo-card.philo-blue .philo-icon { color: var(--blue); }
+.philo-card.philo-yellow .philo-icon { color: #d8a90f; }
+.philo-card.philo-green .philo-icon { color: #5da054; }
+.philo-card.philo-peach .philo-icon { color: #df865a; }
+
+.philo-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 2rem;
+  color: var(--navy);
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.philo-text {
+  color: var(--navy-soft);
+  line-height: 1.75;
+  font-size: 0.97rem;
+  max-width: 240px;
+}
+
+@media (max-width: 1100px) {
+  .philosophy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .philosophy-grid { grid-template-columns: 1fr; }
+  .philo-card { min-height: auto; padding: 30px 24px; }
+}

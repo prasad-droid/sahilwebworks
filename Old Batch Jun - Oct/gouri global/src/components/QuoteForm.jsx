@@ -1,7 +1,15 @@
 import { useState } from 'react';
-import { products } from '../data/data';
+import { business } from '../data/data';
 import Icon from './Icon';
 import '../styles/contact.css';
+
+const productLabels = {
+  'gir-cow-ghee': 'Gir Cow Ghee',
+  'wheat-flour': 'Wheat Flour',
+  spices: 'Spices',
+  'peanut-jaggery-laddu': 'Peanut Jaggery Ladoo',
+  other: 'Other Products',
+};
 
 const initialForm = {
   name: '',
@@ -9,15 +17,35 @@ const initialForm = {
   email: '',
   phone: '',
   country: '',
-  product: 'Gir Cow Ghee',
+  product: '',
   quantity: '',
   message: '',
+};
+
+const buildMailto = (form) => {
+  const product = productLabels[form.product] || form.product;
+  const subject = `Enquiry: ${product} - ${business.name}`;
+  const body = [
+    `Name: ${form.name.trim()}`,
+    `Company: ${form.company.trim() || 'Not provided'}`,
+    `Email: ${form.email.trim()}`,
+    `Phone / WhatsApp: ${form.phone.trim()}`,
+    `Country: ${form.country.trim()}`,
+    `Product Interested In: ${product}`,
+    `Required Quantity: ${form.quantity.trim() || 'Not provided'}`,
+    '',
+    'Message:',
+    form.message.trim(),
+  ].join('\n');
+
+  return `mailto:${business.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 };
 
 export default function QuoteForm() {
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
+  const [mailtoLink, setMailtoLink] = useState('');
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -44,9 +72,12 @@ export default function QuoteForm() {
     e.preventDefault();
     const next = validate();
     setErrors(next);
-    if (Object.keys(next).length === 0) {
-      setSubmitted(true);
-    }
+    if (Object.keys(next).length > 0) return;
+
+    const link = buildMailto(form);
+    setMailtoLink(link);
+    setSubmitted(true);
+    window.location.href = link;
   };
 
   return (
@@ -56,21 +87,27 @@ export default function QuoteForm() {
           <span className="quote-form__success-icon">
             <Icon name="check" size={36} />
           </span>
-          <h3 className="quote-form__success-title">Enquiry Received</h3>
+          <h3 className="quote-form__success-title">Your Enquiry Is Ready to Send</h3>
           <p className="quote-form__success-text">
-            Thank you, {form.name.split(' ')[0]}. Your enquiry has been noted and our
-            team will get back to you shortly. For faster assistance, reach us on
-            WhatsApp — we&apos;d love to connect.
+            Thank you, {form.name.split(' ')[0]}. Your email app should open with your
+            enquiry addressed to <strong>{business.email}</strong>. Please press send
+            there to deliver it. If it didn&apos;t open, use the button below.
           </p>
-          <button
-            className="btn btn--primary"
-            onClick={() => {
-              setSubmitted(false);
-              setForm(initialForm);
-            }}
-          >
-            Send Another Enquiry
-          </button>
+          <div className="quote-form__success-actions">
+            <a className="btn btn--primary" href={mailtoLink}>
+              Open Email App
+            </a>
+            <button
+              className="btn btn--outline"
+              onClick={() => {
+                setSubmitted(false);
+                setForm(initialForm);
+                setErrors({});
+              }}
+            >
+              Send Another Enquiry
+            </button>
+          </div>
         </div>
       ) : (
         <form className="quote-form__form" onSubmit={handleSubmit} noValidate>
@@ -237,8 +274,9 @@ export default function QuoteForm() {
             Send Enquiry
           </button>
           <p className="quote-form__note">
-            By submitting, you agree to be contacted regarding your enquiry. This form is
-            client-side only and can be connected to a form service later.
+            Submitting opens your email app with your enquiry ready to send to{' '}
+            {business.email}. By sending, you agree to be contacted regarding your
+            enquiry.
           </p>
         </form>
       )}

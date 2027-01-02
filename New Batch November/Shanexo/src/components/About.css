@@ -1,0 +1,138 @@
+/* ============================================================
+   About SHANEXO
+   ============================================================ */
+.about__inner {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: clamp(2.75rem, 6vw, 5rem);
+}
+
+/* Media: brand banner presented on a deep green plate -------- */
+.about__media {
+  position: relative;
+}
+
+/* Gold offset frame — sits behind the plate, above the section bg */
+.about__accent {
+  position: absolute;
+  top: 26px;
+  left: 26px;
+  right: -16px;
+  bottom: -16px;
+  border: 1.5px solid rgba(197, 161, 90, 0.75);
+  border-radius: var(--radius-lg);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about__plate {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(150deg, var(--green) 0%, var(--green-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  box-shadow: var(--shadow-lg);
+}
+
+.about__frame {
+  margin: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.about__frame img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.8s var(--ease);
+}
+
+.about__frame:hover img {
+  transform: scale(1.04);
+}
+
+.about__tag {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.3rem;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.92rem;
+}
+
+.about__tag::before {
+  content: '';
+  width: 26px;
+  height: 2px;
+  flex-shrink: 0;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+.about__tag strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* Content ---------------------------------------------------- */
+.about__body {
+  margin-top: 1.4rem;
+  display: grid;
+  gap: 1.05rem;
+}
+
+.about__body p {
+  color: var(--text-soft);
+  font-size: 1.02rem;
+}
+
+.about__body strong {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.about__highlights {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.about__highlights li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--charcoal);
+}
+
+.about__check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(197, 161, 90, 0.18);
+  color: var(--gold-deep);
+}
+
+.about__cta {
+  margin-top: 2.1rem;
+}
+
+/* Responsive ------------------------------------------------- */
+@media (max-width: 900px) {
+  .about__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .about__accent {
+    right: -10px;
+    bottom: -12px;
+  }
+}
